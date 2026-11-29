@@ -1,26 +1,10 @@
-600 scanned, 31 need a real image, 3 coupon posts skipped
+600 scanned, 15 need a real image, 4 coupon posts skipped
 
-  + Freedom Finger Triggers Taurus TX22 Forced Reset — 112595b 1381x1138 sha=566cf280a00e
-  + 14.5" 5.56 NATO M4 Carbine 1:7 Parkerized FSB/Ca — 252871b 1000x666 sha=d216259b1658
-  + Magpul PMAG 10 AR/M4 GEN M3 5.56x45mm/.223 10 Ro — 162808b 1500x1390 sha=e35e2d6718fc
-  + AR Detachable Carry Handle - A2 Style w/ Windage — 36293b 1000x853 sha=a75f25032bbf
-  + UTG AR308 A2 Style Fixed Buttstock Complete Asse — 10784b 600x326 sha=ed663e8315e4
-  + Odin Works Adjustable Heavy AR-15 Buffer - Carbi — 45244b 1033x650 sha=88be72b52f5c
-  + BCM Gunfighter MCMR-SM Quick Detachable Sling Mo — 57204b 1141x715 sha=aafc2a2000d6
-  + DPMS Kitty Kat DP-15 .338 ARC 8.5" 10rd AR Pisto — 102316b 814x326 sha=5bdd9dea810c
-  + Burris Droptine Rifle Scope 3-9x-50mm 1" SFP Bal — 126922b 708x620 sha=85135a437bc0
-  + ohhunt Friday Sale Starts Now! Up to 20% Off Sid — 50818b 600x400 sha=491764bf6ad5
-  + Mauser Rimfire M-15 *CA Compliant .22 LR 16.5" 1 — 18995b 776x255 sha=eb3e0da39b4f
-  + Factory REBUILT Glock G17M 9mm 4.5" 17rd Semi-Au — 167277b 800x600 sha=d680688c8591
-  + JK armament 105 RFX 22 Rimfire System, with 1/2x — 12584b 209x630 sha=a53657377076
-  x Glock 44 22 LR 15rd Magazine - $17.83 — image not downloadable
-  + IWI Galil Rock-N-Lock .223 / 5.56 35-Round Magaz — 448902b 630x945 sha=5ee06b5004f5
-  + Sig Sauer P226 XFive STAS 9mm 5" 20rd OR Pistol, — 28416b 500x357 sha=1fd20ce53d85
-  + S&W Volunteer XV CA Compliant .223/5.56 16" Barr — 59445b 757x253 sha=f25ad6f7ac70
-  + Federal Ammunition Gold Medal Premium Small Pist — 82609b 1000x666 sha=91bda2e45006
-  + BCA / NBS 20" 5.56 NATO CHF Government Rifle 1:8 — 239690b 1000x666 sha=4c09cb80980e
-  + 11.5" 5.56 NATO M4 Carbine 1:7 Parkerized M-LOK  — 244062b 1000x666 sha=383477bce44b
-  + Backorder - Geissele Super Duty MOD1-A 5.56mm Am — 13302b 593x276 sha=756264d61717
+  + Browning BLR Lightweight '81 Stainless Takedown  — 11653b 800x150 sha=ea203e4eef86
+  + Arlo Essential 2K Indoor Pan/Tilt Wired Security — 12230b 500x500 sha=57bcd0627b9f
+  + ARKEN Optics TARGETLOCK TL3000 Weapon Mounted Ba — 229266b 990x990 sha=2508ccb6a529
+  + Glock 45C V 9mm 4.02" Barrel 3- 10rd Magazines - — 83742b 1500x918 sha=2e4f646d9516
+  + Primary Weapons Systems, Black Diamond Series, R — 8917b 510x217 sha=336f286735a4
   x Tasco World Class Rifle Scope 3-9x 1" Black - $5 — image not downloadable
   x BREDA B3 5SM 12ga MOBL 3.5" 26" - $1802.99 — image not downloadable
   x Derya DY9Z.BS.TR DY9Z 9mm 3.5 15R BLK/SIL - $204 — unreachable after retries
@@ -32,6 +16,6 @@
   x SIPAX B66 Ecko Pump Action Shotgun 18" Barrel 12 — image not downloadable
   x Tuna Cans FAT9 9mm Silencer 6 Baffle - $239.99 — image not downloadable
 
-fixed 20, failed 11  (64% success)
-distinct images: 20 across 20 deals
+fixed 5, failed 10  (33% success)
+distinct images: 5 across 5 deals
 PASS — no image shared between products
