@@ -495,9 +495,9 @@ export default async function BlogPage({ searchParams }) {
       {/* ── STICKY NAV BAR — matches News pattern ── */}
       <div style={{ background:'var(--bg2)', borderBottom:'1px solid var(--border)', position:'sticky', top:'60px', zIndex:20 }}>
         <div className="container">
-          <div style={{ display:'flex', alignItems:'stretch', overflowX:'auto' }}>
+          <div className="blog-bar" style={{ display:'flex', alignItems:'stretch', overflowX:'auto' }}>
             {/* Category tabs */}
-            <div style={{ display:'flex', gap:0, flex:1, overflowX:'auto' }}>
+            <div className="blog-bar-tabs" style={{ display:'flex', gap:0, flex:1, overflowX:'auto' }}>
               {CATS.map(c => (
                 <a key={c.val || 'all'} href={buildUrl({ cat: c.val || undefined, page: undefined })}
                   style={{ display:'inline-flex', alignItems:'center', padding:'12px 16px',
@@ -510,7 +510,7 @@ export default async function BlogPage({ searchParams }) {
               ))}
             </div>
             {/* Sort */}
-            <div style={{ display:'flex', gap:'5px', alignItems:'center', padding:'0 8px', borderLeft:'1px solid var(--border)', flexShrink:0 }}>
+            <div className="blog-bar-sort" style={{ display:'flex', gap:'5px', alignItems:'center', padding:'0 8px', borderLeft:'1px solid var(--border)', flexShrink:0 }}>
               <span style={{ fontFamily:"'IBM Plex Mono',monospace", fontSize:'10px', color:'#4B5563' }}>SORT:</span>
               {SORT_OPTS.map(({ val, label }) => (
                 <a key={val} href={buildUrl({ sort: val, page: undefined })}
@@ -524,7 +524,7 @@ export default async function BlogPage({ searchParams }) {
               ))}
             </div>
             {/* Search */}
-            <form action="/blog" method="get" style={{ display:'flex', alignItems:'center', gap:6, padding:'0 0 0 8px', borderLeft:'1px solid var(--border)' }}>
+            <form className="blog-bar-search" action="/blog" method="get" style={{ display:'flex', alignItems:'center', gap:6, padding:'0 0 0 8px', borderLeft:'1px solid var(--border)' }}>
               {cat && <input type="hidden" name="cat" value={cat} />}
               {sort && sort !== 'newest' && <input type="hidden" name="sort" value={sort} />}
               <input
@@ -565,15 +565,15 @@ export default async function BlogPage({ searchParams }) {
               {/* ── FEATURED ARTICLE (only on page 1, no search) ── */}
               {featured && (
                 <Link href={'/blog/' + featured.slug} style={{ textDecoration:'none', display:'block', marginBottom:40 }} className="blog-card">
-                  <div style={{ display:'grid', gridTemplateColumns:'1fr 480px', gap:0, border:'1px solid var(--border)', overflow:'hidden', borderRadius:4 }}>
-                    <div style={{ padding:'40px 44px', background:'var(--bg2)', display:'flex', flexDirection:'column', justifyContent:'center' }}>
+                  <div className="blog-featured-split" style={{ display:'grid', gridTemplateColumns:'1fr 480px', gap:0, border:'1px solid var(--border)', overflow:'hidden', borderRadius:4 }}>
+                    <div className="blog-featured-copy" style={{ padding:'40px 44px', background:'var(--bg2)', display:'flex', flexDirection:'column', justifyContent:'center' }}>
                       <div style={{ display:'flex', gap:8, marginBottom:14, alignItems:'center' }}>
                         <span style={{ fontFamily:"'IBM Plex Mono',monospace", fontSize:9, fontWeight:700, color: featured.catColor === '#C8922A' ? '#000' : '#fff', background:featured.catColor, padding:'2px 10px', letterSpacing:'0.08em' }}>
                           {featured.category}
                         </span>
                         {page === 1 && !search && <span style={{ fontFamily:"'IBM Plex Mono',monospace", fontSize:9, color:'#475569' }}>FEATURED</span>}
                       </div>
-                      <h2 style={{ fontFamily:"'Bebas Neue',cursive", fontSize:'2.4rem', color:'var(--foreground)', letterSpacing:'0.02em', lineHeight:1, marginBottom:14 }}>
+                      <h2 className="blog-featured-title" style={{ fontFamily:"'Bebas Neue',cursive", fontSize:'2.4rem', color:'var(--foreground)', letterSpacing:'0.02em', lineHeight:1, marginBottom:14 }}>
                         {featured.title}
                       </h2>
                       <p style={{ fontFamily:"'IBM Plex Mono',monospace", fontSize:11, color:'#64748b', lineHeight:1.7, marginBottom:20 }}>
@@ -597,7 +597,7 @@ export default async function BlogPage({ searchParams }) {
                         </span>
                       </div>
                     </div>
-                    <div style={{ overflow:'hidden', position:'relative', minHeight:420 }}>
+                    <div className="blog-featured-img" style={{ overflow:'hidden', position:'relative', minHeight:420 }}>
                       <img src={featured.img} alt={featured.title} className="blog-img"
                         style={{ width:'100%', height:'100%', objectFit:'cover', display:'block', minHeight:420 }} />
                       <div style={{ position:'absolute', inset:0, background:'linear-gradient(90deg, rgba(9,9,11,0.3) 0%, transparent 60%)' }} />
@@ -607,7 +607,7 @@ export default async function BlogPage({ searchParams }) {
               )}
 
               {/* ── ARTICLE GRID ── */}
-              <div style={{ display:'grid', gridTemplateColumns:'repeat(auto-fill, minmax(340px,1fr))', gap:20 }} className="blog-grid">
+              <div style={{ display:'grid', gridTemplateColumns:'repeat(auto-fill, minmax(min(340px,100%),1fr))', gap:20 }} className="blog-grid">
                 {rest.map(post => (
                   <Link key={post.slug} href={'/blog/' + post.slug} style={{ textDecoration:'none' }} className="blog-card">
                     <div style={{ border:'1px solid var(--border)', borderRadius:4, overflow:'hidden', height:'100%', display:'flex', flexDirection:'column', background:'var(--bg2)' }}>

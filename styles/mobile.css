@@ -72,8 +72,50 @@
     grid-template-columns: 1fr !important;
   }
   .blog-featured-img {
-    min-height: 240px !important;
-    height: 240px !important;
+    min-height: 0 !important;
+    height: auto !important;
+    aspect-ratio: 16 / 10;
+    order: -1;
+  }
+  .blog-featured-img img {
+    min-height: 0 !important;
+    height: 100% !important;
+  }
+  .blog-featured-copy {
+    padding: 20px 16px 22px !important;
+  }
+  .blog-featured-title {
+    font-size: clamp(1.6rem, 7vw, 2rem) !important;
+    line-height: 1.05 !important;
+    overflow-wrap: anywhere;
+  }
+  /* Blog filter bar: tabs on row 1, sort + search on row 2 */
+  .blog-bar {
+    flex-wrap: wrap !important;
+    overflow-x: visible !important;
+  }
+  .blog-bar-tabs {
+    flex: 1 1 100% !important;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .blog-bar-tabs::-webkit-scrollbar { display: none; }
+  .blog-bar-sort {
+    border-left: none !important;
+    border-top: 1px solid var(--border);
+    padding: 8px 12px !important;
+  }
+  .blog-bar-search {
+    flex: 1 1 200px !important;
+    border-left: none !important;
+    border-top: 1px solid var(--border);
+    padding: 8px 12px !important;
+  }
+  .blog-bar-search input {
+    flex: 1 1 auto;
+    width: 100% !important;
+    min-width: 0;
+    font-size: 16px !important; /* stops iOS zoom on focus */
   }
 }
 
@@ -298,4 +340,23 @@
     flex-direction: column !important;
     align-items: flex-start !important;
   }
+}
+
+/* ── Fixed-width inline grids that don't fit a phone (precision, guns, video, canada ammo) ── */
+@media (max-width: 768px) {
+  [style*="grid-template-columns: 1fr 300px"],
+  [style*="grid-template-columns: 1fr 340px"],
+  [style*="grid-template-columns: 1fr 260px"],
+  [style*="grid-template-columns: 1fr 480px"] {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 20px !important;
+  }
+  [style*="grid-template-columns: 200px 100px 90px 90px 1fr"],
+  [style*="grid-template-columns: 140px 110px 110px 90px 1fr"] {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 10px 14px !important;
+  }
+  /* Never let a stray wide element scroll the whole page sideways */
+  html, body { max-width: 100%; overflow-x: hidden; }
+  img, video, iframe { max-width: 100%; }
 }
