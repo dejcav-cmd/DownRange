@@ -1,10 +1,28 @@
-600 scanned, 15 need a real image, 4 coupon posts skipped
+600 scanned, 33 need a real image, 4 coupon posts skipped
 
-  + Browning BLR Lightweight '81 Stainless Takedown  — 11653b 800x150 sha=ea203e4eef86
-  + Arlo Essential 2K Indoor Pan/Tilt Wired Security — 12230b 500x500 sha=57bcd0627b9f
-  + ARKEN Optics TARGETLOCK TL3000 Weapon Mounted Ba — 229266b 990x990 sha=2508ccb6a529
-  + Glock 45C V 9mm 4.02" Barrel 3- 10rd Magazines - — 83742b 1500x918 sha=2e4f646d9516
-  + Primary Weapons Systems, Black Diamond Series, R — 8917b 510x217 sha=336f286735a4
+  + Strike Industries Carbon Fiber Suppressor Alignm — 33949b 518x508 sha=2934ba67b415
+  + PSA Dagger Compact 9mm Pistol With Extreme Carry — 65507b 1000x1000 sha=aa073dac374c
+  + Holosun HS407A3 PSA Exclusive ODG 3MOA Reflex Si — 112690b 635x485 sha=466f63fb6f47
+  + Korea RWB .45 Cal 40 Round Drum Magazine For .45 — 90772b 800x600 sha=06588031cfce
+  + KAK Industry 1/2-28 Slimline Extended Flash Can  — 24789b 1000x666 sha=b1a68d9e6120
+  + Trinity Force AR-15 Upper & Lower Vice Block Com — 34226b 1000x853 sha=f01fe0f89d63
+  + Strike Industries Stabilizer for AR Pistol - $28 — 25142b 510x435 sha=0fd783e4c170
+  + Tisas 1911 Night Stalker SF 45 ACP 5″ 8rd Pistol — 264121b 858x582 sha=dfa58e68e6b2
+  x Kimber Tac-Mag Compact 1911 45 ACP 7rd Magazine  — image not downloadable
+  + Mossberg 590S Compact 12 Gauge 9rd 3in Chamber B — 79398b 927x319 sha=fa8175e48b97
+  + GForce Arms GF3P 12 Gauge 18.5" Bbl 7rd Pump Act — 182093b 1500x313 sha=b4efac487926
+  + Radian Weapons Talon-GI 45/90 Safety Radian OD A — 29034b 401x307 sha=7b76181d57a4
+  + Shadow Systems DR920 ELT 9mm 5" Threaded Barrel  — 724884b 1306x946 sha=45005b3eba2c
+  + GLOCK 48 9mm 4.17" Black 10-Round Pistol with 2  — 71613b 609x446 sha=5b4683bb55f8
+  x LEO Trade-In Colt EPR 14.5IN .223/5.56 AR15 Comp — rejected: too small (712x103)
+  + Speer Lawman 9mm 135gr TMJ 50-Round Box - $14.99 — 201711b 600x600 sha=ce502a0a3108
+  + ODIN Works Zulu Adjustable Stock w/ Padded Pisto — 187955b 844x662 sha=6016c58b96ef
+  + LEO Trade-In Smith & Wesson M&P9 1.0 9mm Handgun — 283566b 641x462 sha=a4cca9f38927
+  + Blue Line Solutions Remington 870 28" 12 Gauge B — 12934b 544x220 sha=f67fd4b8f900
+  + Atlas Gunworks 2011 Slidelock Stainless Steel 9m — 566142b 1045x718 sha=e9aad23474b9
+  + Panzer Arms MKA 1919 / AR-12 12-Gauge 10-Round S — 189753b 485x801 sha=2e7dbf5842d3
+  + FMK 9C1 G2 9MM 3.87" 10RD Pistol, Gray/Titanium  — 117506b 781x575 sha=3753dc4e3b43
+  + Vortex Strike Eagle 1-8x24mm FFP EBR-8 MOA LPVO  — 199429b 1000x666 sha=5896eba5f045
   x Tasco World Class Rifle Scope 3-9x 1" Black - $5 — image not downloadable
   x BREDA B3 5SM 12ga MOBL 3.5" 26" - $1802.99 — image not downloadable
   x Derya DY9Z.BS.TR DY9Z 9mm 3.5 15R BLK/SIL - $204 — unreachable after retries
@@ -16,6 +34,6 @@
   x SIPAX B66 Ecko Pump Action Shotgun 18" Barrel 12 — image not downloadable
   x Tuna Cans FAT9 9mm Silencer 6 Baffle - $239.99 — image not downloadable
 
-fixed 5, failed 10  (33% success)
-distinct images: 5 across 5 deals
+fixed 21, failed 12  (63% success)
+distinct images: 21 across 21 deals
 PASS — no image shared between products
