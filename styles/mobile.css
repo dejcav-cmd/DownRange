@@ -360,3 +360,27 @@
   html, body { max-width: 100%; overflow-x: hidden; }
   img, video, iframe { max-width: 100%; }
 }
+
+/* ── Search inputs / search rows that were wider than the screen (deals, ranges) ── */
+@media (max-width: 640px) {
+  input[type="search"] {
+    width: auto !important;
+    flex: 1 1 120px !important;
+    min-width: 0 !important;
+    font-size: 16px !important; /* stops iOS zoom on focus */
+  }
+  form:has(> input[type="search"]) {
+    flex-wrap: wrap;
+    max-width: 100%;
+  }
+  /* Ranges finder: input and button stack full-width */
+  [style*="display: flex"][style*="margin-bottom: 18px"] {
+    flex-wrap: wrap !important;
+  }
+  [style*="display: flex"][style*="margin-bottom: 18px"] > input,
+  [style*="display: flex"][style*="margin-bottom: 18px"] > button {
+    flex: 1 1 100% !important;
+    min-width: 0 !important;
+    font-size: 16px !important;
+  }
+}
