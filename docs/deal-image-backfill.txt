@@ -1,28 +1,54 @@
-600 scanned, 33 need a real image, 4 coupon posts skipped
+600 scanned, 55 need a real image, 4 coupon posts skipped
 
-  + Strike Industries Carbon Fiber Suppressor Alignm — 33949b 518x508 sha=2934ba67b415
-  + PSA Dagger Compact 9mm Pistol With Extreme Carry — 65507b 1000x1000 sha=aa073dac374c
-  + Holosun HS407A3 PSA Exclusive ODG 3MOA Reflex Si — 112690b 635x485 sha=466f63fb6f47
-  + Korea RWB .45 Cal 40 Round Drum Magazine For .45 — 90772b 800x600 sha=06588031cfce
-  + KAK Industry 1/2-28 Slimline Extended Flash Can  — 24789b 1000x666 sha=b1a68d9e6120
-  + Trinity Force AR-15 Upper & Lower Vice Block Com — 34226b 1000x853 sha=f01fe0f89d63
-  + Strike Industries Stabilizer for AR Pistol - $28 — 25142b 510x435 sha=0fd783e4c170
-  + Tisas 1911 Night Stalker SF 45 ACP 5″ 8rd Pistol — 264121b 858x582 sha=dfa58e68e6b2
-  x Kimber Tac-Mag Compact 1911 45 ACP 7rd Magazine  — image not downloadable
-  + Mossberg 590S Compact 12 Gauge 9rd 3in Chamber B — 79398b 927x319 sha=fa8175e48b97
-  + GForce Arms GF3P 12 Gauge 18.5" Bbl 7rd Pump Act — 182093b 1500x313 sha=b4efac487926
-  + Radian Weapons Talon-GI 45/90 Safety Radian OD A — 29034b 401x307 sha=7b76181d57a4
-  + Shadow Systems DR920 ELT 9mm 5" Threaded Barrel  — 724884b 1306x946 sha=45005b3eba2c
-  + GLOCK 48 9mm 4.17" Black 10-Round Pistol with 2  — 71613b 609x446 sha=5b4683bb55f8
-  x LEO Trade-In Colt EPR 14.5IN .223/5.56 AR15 Comp — rejected: too small (712x103)
-  + Speer Lawman 9mm 135gr TMJ 50-Round Box - $14.99 — 201711b 600x600 sha=ce502a0a3108
-  + ODIN Works Zulu Adjustable Stock w/ Padded Pisto — 187955b 844x662 sha=6016c58b96ef
-  + LEO Trade-In Smith & Wesson M&P9 1.0 9mm Handgun — 283566b 641x462 sha=a4cca9f38927
-  + Blue Line Solutions Remington 870 28" 12 Gauge B — 12934b 544x220 sha=f67fd4b8f900
-  + Atlas Gunworks 2011 Slidelock Stainless Steel 9m — 566142b 1045x718 sha=e9aad23474b9
-  + Panzer Arms MKA 1919 / AR-12 12-Gauge 10-Round S — 189753b 485x801 sha=2e7dbf5842d3
-  + FMK 9C1 G2 9MM 3.87" 10RD Pistol, Gray/Titanium  — 117506b 781x575 sha=3753dc4e3b43
-  + Vortex Strike Eagle 1-8x24mm FFP EBR-8 MOA LPVO  — 199429b 1000x666 sha=5896eba5f045
+  + Magpul DAKA Grid Gun Case Organizer Foam Insert  — 28604b 500x500 sha=4c1a1330c426
+  + Daniel Defense V7K Barreled AR-15 Upper Receiver — 40091b 1100x591 sha=766adef8dd56
+  + Foxtrot Mike Products MIKE-9 VFM-9 Dual Charging — 34375b 1042x623 sha=1fe3df189ca0
+  + KAER Gun Safe for Rifles and Pistols, Large Biom — 35008b 500x471 sha=b38340e1ae5f
+  + Boker Plus Exskelibur I Olive 3.5in Plain Black  — 101009b 1200x1007 sha=03e656487372
+  + Magpul Rifle Bipod Gun Rest for Hunting and Shoo — 15185b 500x500 sha=e905bb0d45ca
+  + Tipton Ultra Gun Vise with Heavy-Duty, Customiza — 19140b 500x500 sha=485cb32e11a3
+  + ORARAER Biometric Gun Safe, 3 Quick Access Modes — 27977b 500x500 sha=195c2fcfd527
+  + BOG DeathGrip Infinite Carbon Fiber Tripod with  — 11018b 500x500 sha=0352b17c1117
+  + Vortex Ranger HD 3000 10x42 Laser Rangefinding B — 25934b 500x500 sha=c2c797c6ce6d
+  + KAER 13-16 Biometric Gun Safe for Rifles and Pis — 34618b 500x500 sha=a8854e227ea7
+  + Fiocchi 57FMJ40 Range Dynamics 5.7x28mm 40gr Ful — 207812b 380x380 sha=efbbbb13fb54
+  + Anker Portable Power Station SOLIX C300, 288Wh L — 149813b 947x1303 sha=c7f8f8ab8c4c
+  + Walther PDP 9mm Pistol, 5" Barrel, 10 Rounds, 3  — 29819b 945x630 sha=09d165a2219a
+  + Shooting Targets USA Spinner Target, Rifle / Pis — 25346b 511x375 sha=f3b480e10abc
+  + Shooting Targets USA Rifle Spinner - $65 w/ Code — 32236b 753x1000 sha=798241eb4c23
+  + Shooting Targets USA AR500 Bullseye Torso 3/8" - — 70605b 520x549 sha=869a3d12e799
+  + Shooting Targets USA Elite Series Popper - $74.7 — 16855b 597x1000 sha=bb6644fdb818
+  + CZ 75 D PCR Compact 9mm 3.75" Barrel 14 Rnd Blac — 10992b 300x236 sha=aecdeeb33716
+  + Sabre AK-47 GF4 7.62x39mm 30rd Rifle Non-matchin — 297664b 1500x529 sha=457396dcc0de
+  + Glock Gen 4 Glock 21 / 21SF .45 ACP 10-Round Fac — 15258b 700x700 sha=0092ba08591d
+  + Shooting Targets USA Speed Rack Without Swinger  — 121614b 792x632 sha=9452cacb5cde
+  + Shooting Targets USA Boar SR500 Silhouette Targe — 24316b 1000x666 sha=4fffe4e959d5
+  + Oclip Pro Clip on Flashlight with Floodlight Spo — 303836b 730x493 sha=859f856f626e
+  + Springfield Armory Echelon Drop-In Threaded Barr — 17038b 1024x394 sha=3874d24e420e
+  ... 25/55  ok=25 fail=0
+  + Sig Sauer Tango MSR 1-6x24mm Illuminated MSR-BDC — 51198b 1000x586 sha=ea67d8e82551
+  + Renogy 12 Volt 100Ah Deep Cycle AGM Battery, Lea — 14252b 500x500 sha=71df4ec99f97
+  + Renogy 100Ah LiFePO4 Lithium Battery, 12V Mini S — 22778b 500x500 sha=f880aac5776c
+  + Renogy 100W Flexible Monocrystalline Solar Panel — 24110b 500x500 sha=4195614ee247
+  + DEWALT 20V MAX 7-Tool Cordless Combo Kit w/ 5.0A — 26674b 500x500 sha=cbcb001940f2
+  + eufy Security SoloCam S340 3K Dual-Lens Solar Se — 14604b 500x500 sha=0c47280be4ab
+  + Hornady Critical Defense FTX 115g 125ct 9mm 125  — 39537b 525x382 sha=1861c6a53281
+  + Sig Sauer P322 .22 LR 4" 10rd Optic-Ready Pistol — 135719b 656x517 sha=0e470537b7da
+  + Walther PDP Pro Full Size 9mm 4.5" 20RD Pistol,  — 20388b 517x426 sha=fb7448c8e761
+  + ODIN Works Zulu Adjustable Stock w/ Padded Pisto — 66186b 571x370 sha=5443ddc77399
+  + ODIN Works Ambidextrous Modular Safety - Coyote  — 44209b 421x304 sha=702a4becbc66
+  x ATN ThOR 4 Smart HD Thermal Rifle Scope 4.5-18x, — image not downloadable
+  + Benchmade Turret Axis Lug 3.7" Drop Point Black  — 35742b 495x333 sha=fa57529a0e35
+  + Federal Tactical Bonded 5.56 NATO Ammo 64gr SP 2 — 50016b 758x402 sha=a57df3150daf
+  + Smith & Wesson Extreme Ops Pocket Knife - $15.99 — 16843b 675x118 sha=9c5500c568f2
+  + Dirty Bird 16" 5.56 NATO Govt M-LOK Quad Rail Co — 19462b 800x211 sha=a65ae1681758
+  + North American Arms Ranger II Stainless .22 Mag  — 20722b 799x407 sha=0e84deb644c7
+  + Girsan Witness 2311 Brat 9mm Tackle Box Package  — 41494b 578x479 sha=a457dbea5bf3
+  + Cyber Monday Deals! @Ar15Discounts — 58932b 591x458 sha=301a5b00cc7a
+  + TMP Suppressors Wylde 556 SS S, 5.56mm, Black, S — 10061b 201x494 sha=4ff5359884ac
+  + Cyber Monday Sale! @GunBuyer — 20259b 325x283 sha=132f83218b84
+  + Cyber Sale! @Midway USA — 41236b 854x381 sha=5531c7269e53
+  + Ridgeback Defense Co Rhodie 6K - $775 (Email Pri — 9536b 338x340 sha=6a03320e4471
   x Tasco World Class Rifle Scope 3-9x 1" Black - $5 — image not downloadable
   x BREDA B3 5SM 12ga MOBL 3.5" 26" - $1802.99 — image not downloadable
   x Derya DY9Z.BS.TR DY9Z 9mm 3.5 15R BLK/SIL - $204 — unreachable after retries
@@ -30,10 +56,7 @@
   x Amend2 AR-15 Mod A 5.56/.223 30rd Magazine, Blac — image not downloadable
   x ATN X-Sight 5 Ultra HD 4K+ 3-15x Smart Day/Night — image not downloadable
   x G-Force Refuge Turkish Walnut 12 GA-3" 28" Barre — image not downloadable
-  x Dirty Bird 16" 5.56 M4 Carbine Phosphate/Chrome- — image not downloadable
-  x SIPAX B66 Ecko Pump Action Shotgun 18" Barrel 12 — image not downloadable
-  x Tuna Cans FAT9 9mm Silencer 6 Baffle - $239.99 — image not downloadable
 
-fixed 21, failed 12  (63% success)
-distinct images: 21 across 21 deals
+fixed 47, failed 8  (85% success)
+distinct images: 47 across 47 deals
 PASS — no image shared between products
