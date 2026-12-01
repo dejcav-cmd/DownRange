@@ -1,62 +1,43 @@
-600 scanned, 55 need a real image, 4 coupon posts skipped
+600 scanned, 36 need a real image, 4 coupon posts skipped
 
-  + Magpul DAKA Grid Gun Case Organizer Foam Insert  — 28604b 500x500 sha=4c1a1330c426
-  + Daniel Defense V7K Barreled AR-15 Upper Receiver — 40091b 1100x591 sha=766adef8dd56
-  + Foxtrot Mike Products MIKE-9 VFM-9 Dual Charging — 34375b 1042x623 sha=1fe3df189ca0
-  + KAER Gun Safe for Rifles and Pistols, Large Biom — 35008b 500x471 sha=b38340e1ae5f
-  + Boker Plus Exskelibur I Olive 3.5in Plain Black  — 101009b 1200x1007 sha=03e656487372
-  + Magpul Rifle Bipod Gun Rest for Hunting and Shoo — 15185b 500x500 sha=e905bb0d45ca
-  + Tipton Ultra Gun Vise with Heavy-Duty, Customiza — 19140b 500x500 sha=485cb32e11a3
-  + ORARAER Biometric Gun Safe, 3 Quick Access Modes — 27977b 500x500 sha=195c2fcfd527
-  + BOG DeathGrip Infinite Carbon Fiber Tripod with  — 11018b 500x500 sha=0352b17c1117
-  + Vortex Ranger HD 3000 10x42 Laser Rangefinding B — 25934b 500x500 sha=c2c797c6ce6d
-  + KAER 13-16 Biometric Gun Safe for Rifles and Pis — 34618b 500x500 sha=a8854e227ea7
-  + Fiocchi 57FMJ40 Range Dynamics 5.7x28mm 40gr Ful — 207812b 380x380 sha=efbbbb13fb54
-  + Anker Portable Power Station SOLIX C300, 288Wh L — 149813b 947x1303 sha=c7f8f8ab8c4c
-  + Walther PDP 9mm Pistol, 5" Barrel, 10 Rounds, 3  — 29819b 945x630 sha=09d165a2219a
-  + Shooting Targets USA Spinner Target, Rifle / Pis — 25346b 511x375 sha=f3b480e10abc
-  + Shooting Targets USA Rifle Spinner - $65 w/ Code — 32236b 753x1000 sha=798241eb4c23
-  + Shooting Targets USA AR500 Bullseye Torso 3/8" - — 70605b 520x549 sha=869a3d12e799
-  + Shooting Targets USA Elite Series Popper - $74.7 — 16855b 597x1000 sha=bb6644fdb818
-  + CZ 75 D PCR Compact 9mm 3.75" Barrel 14 Rnd Blac — 10992b 300x236 sha=aecdeeb33716
-  + Sabre AK-47 GF4 7.62x39mm 30rd Rifle Non-matchin — 297664b 1500x529 sha=457396dcc0de
-  + Glock Gen 4 Glock 21 / 21SF .45 ACP 10-Round Fac — 15258b 700x700 sha=0092ba08591d
-  + Shooting Targets USA Speed Rack Without Swinger  — 121614b 792x632 sha=9452cacb5cde
-  + Shooting Targets USA Boar SR500 Silhouette Targe — 24316b 1000x666 sha=4fffe4e959d5
-  + Oclip Pro Clip on Flashlight with Floodlight Spo — 303836b 730x493 sha=859f856f626e
-  + Springfield Armory Echelon Drop-In Threaded Barr — 17038b 1024x394 sha=3874d24e420e
-  ... 25/55  ok=25 fail=0
-  + Sig Sauer Tango MSR 1-6x24mm Illuminated MSR-BDC — 51198b 1000x586 sha=ea67d8e82551
-  + Renogy 12 Volt 100Ah Deep Cycle AGM Battery, Lea — 14252b 500x500 sha=71df4ec99f97
-  + Renogy 100Ah LiFePO4 Lithium Battery, 12V Mini S — 22778b 500x500 sha=f880aac5776c
-  + Renogy 100W Flexible Monocrystalline Solar Panel — 24110b 500x500 sha=4195614ee247
-  + DEWALT 20V MAX 7-Tool Cordless Combo Kit w/ 5.0A — 26674b 500x500 sha=cbcb001940f2
-  + eufy Security SoloCam S340 3K Dual-Lens Solar Se — 14604b 500x500 sha=0c47280be4ab
-  + Hornady Critical Defense FTX 115g 125ct 9mm 125  — 39537b 525x382 sha=1861c6a53281
-  + Sig Sauer P322 .22 LR 4" 10rd Optic-Ready Pistol — 135719b 656x517 sha=0e470537b7da
-  + Walther PDP Pro Full Size 9mm 4.5" 20RD Pistol,  — 20388b 517x426 sha=fb7448c8e761
-  + ODIN Works Zulu Adjustable Stock w/ Padded Pisto — 66186b 571x370 sha=5443ddc77399
-  + ODIN Works Ambidextrous Modular Safety - Coyote  — 44209b 421x304 sha=702a4becbc66
+  + Outdoor Vest Quick Release Molle Vest Adjustable — 20797b 500x500 sha=f036b0299152
+  + 40% off CVLIFE Hexcore 6" Fixed Blade Knife with — 20621b 500x500 sha=17c234041a77
+  + 44% off CVLIFE Rechargeable Laser Bore Sight Kit — 41348b 500x500 sha=af084daa3ee2
+  + 48% off EZshoot 800 Lumens Compact Pistol Light  — 20882b 500x500 sha=63bf93277d0c
+  + 20% off CVLIFE FoxSpook Rechargeable red dot wit — 24362b 500x500 sha=ece89b7270c5
+  + 50% off CVLIFE Bipod with Tiltable Head 8-11 Inc — 17145b 500x500 sha=e8674b5a69b8
+  + Rost Martin RM1C 9mm 4" BBL 10rd Pistol, Black / — 193719b 767x533 sha=e1a405f0151d
+  + Crimson Trace LaserSaddle Red Laser Sight for Re — 75328b 767x342 sha=a60922f9da3a
+  + Grand Power ARAQ-S 7.62x39mm 11" Barrel 20-Round — 20237b 801x308 sha=786baaa1e89c
+  + MRE Case 12 Meals - $69.69 — 167910b 921x921 sha=7bafe7091e5f
+  + 35% off CVLIFE Rechargeable Green/Red Laser Bore — 20426b 406x500 sha=51d2fc29b457
+  + SAKO S20 Hunter Buttstock - $121.99 — 14049b 529x220 sha=f91cc9f12b52
+  + ZEV Fulcrum Adjustable Trigger Upgrade Bar Kit S — 20326b 689x453 sha=6e50b47cdd2f
+  + Smith & Wesson M&P Bodyguard 6.25in Ti-N S.S. Ul — 17576b 565x600 sha=bc844563f049
+  + CANIK TP9SF Elite 9mm Compact Size 26rd Magazine — 19748b 323x800 sha=ff1f6d3ae546
+  + Browning Rechargeable Flashlights & Spotlights @ — 58627b 597x600 sha=fb8f4f68aa32
+  + BCA 18" .223 Wylde Straight Fluted 1:8 Stainless — 22312b 1117x118 sha=185efbf7aeed
+  + 14.5" 5.56 NATO M4 Carbine 1:7 Parkerized Comple — 19391b 973x194 sha=3e57e9a1e0af
+  + READYWISE 64 Piece Survival Back Pack (Camo) - $ — 33780b 450x369 sha=fc0e2588b256
+  + Glock 19 V 9mm 4.02" Barrel 15-Rounds RMR Cut -  — 24325b 665x486 sha=473deca0a410
+  + Kel-Tec SDP9BLK SUB SDP 9mm Luger 17+1 Threaded  — 99435b 624x323 sha=5fc5faa2147e
+  + Cyber Monday Deals! @Classic Firearms — 26811b 370x220 sha=8da4ffb7f7e1
+  x Kel-Tec SUB-SDP, 9mm, 6.00" Threaded Barrel, 17  — image not downloadable
+  + US Palm EOS-556 5.56 718 Inconel 3D-Printed HUB  — 18969b 884x350 sha=6c276ec127f0
+  + Combat Armory CA15 5.56 16" Barrel 30-Rds - $369 — 18219b 852x303 sha=f4a7f93f4044
+  ... 25/36  ok=24 fail=1
+  + Voidspec AR-15 Active Cam Reset Device + 3-Posit — 16880b 396x586 sha=7cfd7f9508b2
+  + Savage Arms 64 FV-SR .22 LR 16.5" 20rd Semi Auto — 21924b 1038x356 sha=4162edbc74ee
+  + Kel-Tec Sub-SDPT 9mm 6" 27rd Semi Auto Pistol, B — 64490b 1127x758 sha=2a5f6719d6d1
+  + DPMS Panther Arms DR-10 308 Win 18" Barrel 20rd  — 23093b 1000x250 sha=9abc7d10688b
   x ATN ThOR 4 Smart HD Thermal Rifle Scope 4.5-18x, — image not downloadable
-  + Benchmade Turret Axis Lug 3.7" Drop Point Black  — 35742b 495x333 sha=fa57529a0e35
-  + Federal Tactical Bonded 5.56 NATO Ammo 64gr SP 2 — 50016b 758x402 sha=a57df3150daf
-  + Smith & Wesson Extreme Ops Pocket Knife - $15.99 — 16843b 675x118 sha=9c5500c568f2
-  + Dirty Bird 16" 5.56 NATO Govt M-LOK Quad Rail Co — 19462b 800x211 sha=a65ae1681758
-  + North American Arms Ranger II Stainless .22 Mag  — 20722b 799x407 sha=0e84deb644c7
-  + Girsan Witness 2311 Brat 9mm Tackle Box Package  — 41494b 578x479 sha=a457dbea5bf3
-  + Cyber Monday Deals! @Ar15Discounts — 58932b 591x458 sha=301a5b00cc7a
-  + TMP Suppressors Wylde 556 SS S, 5.56mm, Black, S — 10061b 201x494 sha=4ff5359884ac
-  + Cyber Monday Sale! @GunBuyer — 20259b 325x283 sha=132f83218b84
-  + Cyber Sale! @Midway USA — 41236b 854x381 sha=5531c7269e53
-  + Ridgeback Defense Co Rhodie 6K - $775 (Email Pri — 9536b 338x340 sha=6a03320e4471
   x Tasco World Class Rifle Scope 3-9x 1" Black - $5 — image not downloadable
   x BREDA B3 5SM 12ga MOBL 3.5" 26" - $1802.99 — image not downloadable
   x Derya DY9Z.BS.TR DY9Z 9mm 3.5 15R BLK/SIL - $204 — unreachable after retries
   x Amend2 AR-15 Mod A 5.56/.223 30rd Magazine, Coyo — image not downloadable
   x Amend2 AR-15 Mod A 5.56/.223 30rd Magazine, Blac — image not downloadable
   x ATN X-Sight 5 Ultra HD 4K+ 3-15x Smart Day/Night — image not downloadable
-  x G-Force Refuge Turkish Walnut 12 GA-3" 28" Barre — image not downloadable
 
-fixed 47, failed 8  (85% success)
-distinct images: 47 across 47 deals
+fixed 28, failed 8  (77% success)
+distinct images: 28 across 28 deals
 PASS — no image shared between products
