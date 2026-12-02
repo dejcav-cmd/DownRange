@@ -1,29 +1,47 @@
 {
   "roberts": {
-    "error": "no imageinfo for Official_roberts_CJ.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    "url": "https://cdn.sanity.io/images/vbnsqnkg/production/e63bc5ae908312ca93bbcf2785e12053181f4a4d-2400x3000.jpg",
+    "file": "Official_roberts_CJ.jpg",
+    "license": "public domain false"
   },
   "thomas": {
-    "error": "no imageinfo for Clarence_Thomas_official_SCOTUS_portrait_(3x4_cropped).jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    "url": "https://cdn.sanity.io/images/vbnsqnkg/production/9c8476fe52b537050f5a5e10ba62dc5d2847fb2d-2139x2849.jpg",
+    "file": "Clarence_Thomas_official_SCOTUS_portrait_(3x4_cropped).jpg",
+    "license": "public domain false"
   },
   "alito": {
-    "error": "no imageinfo for Samuel_Alito_official_photo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    "url": "https://cdn.sanity.io/images/vbnsqnkg/production/aaf0f5f20831c94f6a04809ced2ab200aa0fcc5b-2400x3000.jpg",
+    "file": "Samuel_Alito_official_photo.jpg",
+    "license": "public domain false"
   },
   "sotomayor": {
-    "error": "no imageinfo for Sonia_Sotomayor_in_SCOTUS_robe.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    "url": "https://cdn.sanity.io/images/vbnsqnkg/production/ef009bf14325842a7f7c38e96d269f2d9c0b8fcb-2400x3000.jpg",
+    "file": "Sonia_Sotomayor_in_SCOTUS_robe.jpg",
+    "license": "public domain false"
   },
   "kagan": {
-    "error": "no imageinfo for Elena_Kagan_Official_SCOTUS_Portrait_(2013).jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    "url": "https://cdn.sanity.io/images/vbnsqnkg/production/dbb077a767638daa6c4cc7cd5e8f17707bef5e3a-2400x3600.jpg",
+    "file": "Elena_Kagan_Official_SCOTUS_Portrait_(2013).jpg",
+    "license": "public domain false"
   },
   "gorsuch": {
-    "error": "no imageinfo for Associate_Justice_Neil_Gorsuch_Official_Portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    "url": "https://cdn.sanity.io/images/vbnsqnkg/production/fdd211e949a0cef60141791e92590abaf207e7b6-1200x1500.jpg",
+    "file": "Associate_Justice_Neil_Gorsuch_Official_Portrait.jpg",
+    "license": "public domain false"
   },
   "kavanaugh": {
-    "error": "no imageinfo for Associate_Justice_Brett_Kavanaugh_Official_Portrait_(full_length).jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    "url": "https://cdn.sanity.io/images/vbnsqnkg/production/fb8e522993cc5d0415e2c14efdd9af29642b9846-1316x1600.jpg",
+    "file": "Associate_Justice_Brett_Kavanaugh_Official_Portrait_(full_length).jpg",
+    "license": "public domain false"
   },
   "barrett": {
-    "error": "no imageinfo for Official_Amy_Barrett_photo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    "url": "https://cdn.sanity.io/images/vbnsqnkg/production/072a596f6b31e75c419ef918131b2d13bbd1ca56-2400x3000.jpg",
+    "file": "Official_Amy_Barrett_photo.jpg",
+    "license": "public domain false"
   },
   "jackson": {
-    "error": "no imageinfo for Ketanji_Brown_Jackson_official_SCOTUS_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    "url": "https://cdn.sanity.io/images/vbnsqnkg/production/fb88e33c47c9322f28f484626654974c8a9f6166-2400x3000.jpg",
+    "file": "Ketanji_Brown_Jackson_official_SCOTUS_portrait.jpg",
+    "license": "public domain false"
   }
 }
