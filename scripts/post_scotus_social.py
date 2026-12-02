@@ -10,6 +10,10 @@ while datetime.datetime.utcnow() < target:
     time.sleep(10)
 url = "https://www.downrangeco.com/blog/supreme-court-ar-15-ban-cases-december-2-whats-at-stake-2026"
 img = "https://www.downrangeco.com/img/blog-hero.jpg"
+try:
+    img = json.load(open("scripts/scotus_image_result.json"))["url"]
+except Exception:
+    pass
 posts = [
  {"platform": "bluesky", "content": f"TODAY, 10 a.m. ET: the Supreme Court hears the AR-15 ban cases (Viramontes v. Cook County & Grant v. Higgins). 11 states + DC have laws on the line. What's at stake: {url}"[:295]},
  {"platform": "facebook", "content": f"TODAY at 10 a.m. ET, the Supreme Court hears the AR-15 ban cases, Viramontes v. Cook County and Grant v. Higgins. The question: does the Second Amendment protect the AR-15 and similar semiautomatic rifles?\n\nEleven states and D.C. have laws that could be affected, and the ruling is expected by June 2027. Our interactive guide covers what's at stake, both sides' arguments, and what to listen for in the courtroom:\n\n{url}"},

@@ -7,6 +7,10 @@ TOKEN = os.environ.get("SANITY_API_TOKEN", "").strip()
 if TOKEN.startswith("ST="): TOKEN = TOKEN[3:]
 MUTATE = f"https://{PID}.api.sanity.io/v2024-01-01/data/mutate/production"
 HERO = "https://www.downrangeco.com/img/blog-hero.jpg"
+try:
+    HERO = json.load(open("scotus_image_result.json"))["url"]
+except Exception:
+    pass
 SLUG = "supreme-court-ar-15-ban-cases-december-2-whats-at-stake-2026"
 
 CARD = 'style="background:#111318;border:1px solid #2a2e31;border-radius:8px;padding:14px 16px;margin:10px 0"'
@@ -73,7 +77,7 @@ BODY = f"""
 </ol></details>
 <p>Follow along: the Second Amendment Foundation, which brought both cases, plans to livestream real-time analysis of the argument on its X page. We'll publish a breakdown of what happened once the hour is over.</p>
 
-<p style="font-size:13px;opacity:.75"><strong>Sources:</strong> <a href="https://www.scotusblog.com/2026/07/the-courts-big-gun-cases-and-whats-next/">SCOTUSblog on the term's gun cases</a>; <a href="https://fedsoc.org/case/viramontes-v-cook-county-illinois">Federalist Society case page</a>; <a href="https://www.everytown.org/supreme-court-assault-weapons-ban-case-summary-oral-argument/">Everytown case summary</a>; <a href="https://www.guns.com/news/2026/09/08/arguments-in-supreme-court-assault-weapon-ban-case-set-for-december">Guns.com</a>; <a href="https://www.guntalktv.com/post/ar-15-case-goes-to-oral-argument-december-2">Gun Talk Media</a>; <a href="https://theintelligent.us/society/2026/supreme-court-hear-arguments-december-2-assault-weapons-restrictions">The Intelligent</a>; <a href="https://www.thetruthaboutguns.com/mark-smith-supreme-court-ar15-ban-prediction/">The Truth About Guns</a>; <a href="https://www.shootingnewsweekly.com/gun-control/heres-a-great-tool-for-understanding-next-weeks-supreme-court-assault-weapons-ban-arguments/">Shooting News Weekly</a>. Statistics from advocacy groups are attributed to them. This is a news preview, not legal advice.</p>
+<p style="font-size:13px;opacity:.75"><strong>Sources:</strong> <a href="https://www.scotusblog.com/2026/07/the-courts-big-gun-cases-and-whats-next/">SCOTUSblog on the term's gun cases</a>; <a href="https://fedsoc.org/case/viramontes-v-cook-county-illinois">Federalist Society case page</a>; <a href="https://www.everytown.org/supreme-court-assault-weapons-ban-case-summary-oral-argument/">Everytown case summary</a>; <a href="https://www.guns.com/news/2026/09/08/arguments-in-supreme-court-assault-weapon-ban-case-set-for-december">Guns.com</a>; <a href="https://www.guntalktv.com/post/ar-15-case-goes-to-oral-argument-december-2">Gun Talk Media</a>; <a href="https://theintelligent.us/society/2026/supreme-court-hear-arguments-december-2-assault-weapons-restrictions">The Intelligent</a>; <a href="https://www.thetruthaboutguns.com/mark-smith-supreme-court-ar15-ban-prediction/">The Truth About Guns</a>; <a href="https://www.shootingnewsweekly.com/gun-control/heres-a-great-tool-for-understanding-next-weeks-supreme-court-assault-weapons-ban-arguments/">Shooting News Weekly</a>. Statistics from advocacy groups are attributed to them. Photo of the U.S. Supreme Court building: Daderot via Wikimedia Commons (public domain). This is a news preview, not legal advice.</p>
 """.strip()
 
 def main():
