@@ -1,0 +1,29 @@
+name: Republish SCOTUS Recap (no social)
+on:
+  push:
+    paths: ['.github/workflows/republish-scotus-recap.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Republish article (read-time fix; keeps the same hero and URL)
+        env:
+          SANITY_API_TOKEN: ${{ secrets.SANITY_TOKEN }}
+          NEXT_PUBLIC_SANITY_PROJECT_ID: vbnsqnkg
+        working-directory: scripts
+        run: python3 publish_scotus_recap.py
+      - name: Commit result
+        if: always()
+        run: |
+          git config user.name "dr-bot"; git config user.email "bot@downrangeco.com"
+          git add scripts/scotus_recap_result.json || true
+          git commit -m "chore: SCOTUS recap republish result" || true
+          git pull --rebase -q || true; git push || true

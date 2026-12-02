@@ -214,7 +214,7 @@ BODY = f"""
 def main():
     if not TOKEN:
         print(json.dumps({"ok": False, "error": "no token"})); return
-    words = len(re.sub("<[^>]+>", " ", BODY).split())
+    words = len(re.sub("<[^>]+>", " ", re.sub(r"<style.*?</style>", " ", BODY, flags=re.S)).split())
     doc = {
         "_id": "blog-" + SLUG, "_type": "blogPost",
         "title": TITLE, "slug": {"_type": "slug", "current": SLUG},
