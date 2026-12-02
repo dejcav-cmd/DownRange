@@ -1,0 +1,38 @@
+name: Publish SCOTUS Argument Recap
+on:
+  push:
+    paths: ['.github/workflows/publish-scotus-recap.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Upload official group portrait of the nine justices
+        env:
+          SANITY_API_TOKEN: ${{ secrets.SANITY_TOKEN }}
+        working-directory: scripts
+        run: python3 upload_scotus_group_photo.py
+      - name: Publish article
+        env:
+          SANITY_API_TOKEN: ${{ secrets.SANITY_TOKEN }}
+          NEXT_PUBLIC_SANITY_PROJECT_ID: vbnsqnkg
+        working-directory: scripts
+        run: python3 publish_scotus_recap.py
+      - name: Post to social once live
+        env:
+          ADMIN_KEY: ${{ secrets.ADMIN_KEY }}
+        run: python3 scripts/post_scotus_recap_social.py
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "dr-bot"; git config user.email "bot@downrangeco.com"
+          git add scripts/scotus_group_result.json scripts/scotus_recap_result.json scripts/scotus_recap_social_result.json || true
+          git commit -m "chore: SCOTUS recap publish result" || true
+          git pull --rebase -q || true; git push || true
