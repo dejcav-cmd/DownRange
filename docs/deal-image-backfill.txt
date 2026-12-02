@@ -1,43 +1,39 @@
-600 scanned, 36 need a real image, 4 coupon posts skipped
+600 scanned, 32 need a real image, 6 coupon posts skipped
 
-  + Outdoor Vest Quick Release Molle Vest Adjustable — 20797b 500x500 sha=f036b0299152
-  + 40% off CVLIFE Hexcore 6" Fixed Blade Knife with — 20621b 500x500 sha=17c234041a77
-  + 44% off CVLIFE Rechargeable Laser Bore Sight Kit — 41348b 500x500 sha=af084daa3ee2
-  + 48% off EZshoot 800 Lumens Compact Pistol Light  — 20882b 500x500 sha=63bf93277d0c
-  + 20% off CVLIFE FoxSpook Rechargeable red dot wit — 24362b 500x500 sha=ece89b7270c5
-  + 50% off CVLIFE Bipod with Tiltable Head 8-11 Inc — 17145b 500x500 sha=e8674b5a69b8
-  + Rost Martin RM1C 9mm 4" BBL 10rd Pistol, Black / — 193719b 767x533 sha=e1a405f0151d
-  + Crimson Trace LaserSaddle Red Laser Sight for Re — 75328b 767x342 sha=a60922f9da3a
-  + Grand Power ARAQ-S 7.62x39mm 11" Barrel 20-Round — 20237b 801x308 sha=786baaa1e89c
-  + MRE Case 12 Meals - $69.69 — 167910b 921x921 sha=7bafe7091e5f
-  + 35% off CVLIFE Rechargeable Green/Red Laser Bore — 20426b 406x500 sha=51d2fc29b457
-  + SAKO S20 Hunter Buttstock - $121.99 — 14049b 529x220 sha=f91cc9f12b52
-  + ZEV Fulcrum Adjustable Trigger Upgrade Bar Kit S — 20326b 689x453 sha=6e50b47cdd2f
-  + Smith & Wesson M&P Bodyguard 6.25in Ti-N S.S. Ul — 17576b 565x600 sha=bc844563f049
-  + CANIK TP9SF Elite 9mm Compact Size 26rd Magazine — 19748b 323x800 sha=ff1f6d3ae546
-  + Browning Rechargeable Flashlights & Spotlights @ — 58627b 597x600 sha=fb8f4f68aa32
-  + BCA 18" .223 Wylde Straight Fluted 1:8 Stainless — 22312b 1117x118 sha=185efbf7aeed
-  + 14.5" 5.56 NATO M4 Carbine 1:7 Parkerized Comple — 19391b 973x194 sha=3e57e9a1e0af
-  + READYWISE 64 Piece Survival Back Pack (Camo) - $ — 33780b 450x369 sha=fc0e2588b256
-  + Glock 19 V 9mm 4.02" Barrel 15-Rounds RMR Cut -  — 24325b 665x486 sha=473deca0a410
-  + Kel-Tec SDP9BLK SUB SDP 9mm Luger 17+1 Threaded  — 99435b 624x323 sha=5fc5faa2147e
-  + Cyber Monday Deals! @Classic Firearms — 26811b 370x220 sha=8da4ffb7f7e1
+  + TekMat Handgun Cleaning Mat 1911 Gray - $8.99 — 165311b 1187x759 sha=62228bfaacd8
+  + Winchester XPR Hunter 30-06 Springfield Bolt-Act — 35083b 1322x209 sha=1c07e74bed38
+  + Winchester Ammo WLR 120 Large Rifle Primers 5000 — 100436b 968x782 sha=a10115c7c1aa
+  + Real Avid AR-15 Armorer's Master Hammer - $59.99 — 19147b 425x600 sha=50f9d7771e5a
+  + (1) One USED Restricted Marked Colt CRB Tactical — 93714b 1283x822 sha=c47750fe7588
+  + Bundle* VKTR VK-1, 5.56mm, 16" A2, Black, Comple — 34491b 859x264 sha=bc64ebbf5c61
+  + Sulun Arms SPAS-12 Shotgun 12 Ga 21.5" 5rd Shotg — 63760b 1498x558 sha=73bafddd531f
+  + Vortex Strike Eagle 4-24x50 with EBR-4 MOA Rifle — 18511b 644x422 sha=3e80efd3b34e
+  + Streamlight TLR-7X Flex LED Tactical Weapon Ligh — 30774b 558x349 sha=ad424ed1204e
+  + US MFG Threaded Barrel for Glock 19 9mm - $35.99 — 8047b 500x260 sha=df3862722fdc
+  + Federal Premium LE556DMR — 5.56x45mm 77 Grain Si — 16226b 367x359 sha=d9c2ae4de34a
+  + HECKLER & KOCH LE Contract Overrun - H&K VP9-B - — 15952b 390x251 sha=598978084a2c
+  + Backorder - Taurus 2TX22 .22 LR 4.1" BK/BK TORO  — 30726b 593x446 sha=ec524247a722
+  + ZEV Z17 Duty Stripped Slide With 509T Cut For Gl — 14236b 613x360 sha=4a5a9a319ebd
+  x Nano Roni, Glock 17/19/19X/22/23/25/31/32/45 - F — image not downloadable
+  + Ruger Mark IV 22/45 250th Anniversary Edition 22 — 48790b 800x571 sha=c79b7d5115cc
+  + Olight PL X Tactical Weapon Light 1,200 Lumens D — 147261b 1480x1358 sha=575e3d5ddde4
+  + Koah 53-Inch Weatherproof Protective Roller Rifl — 15640b 584x322 sha=a5f5725993c5
+  + Olight Baldr S Rail Mounted Light 800 Lumens w/B — 101706b 957x657 sha=6b8d80f85388
+  + ADE Advanced Optics RD3-028 Ares Pro Motion Awak — 46006b 900x641 sha=b4204610dd6a
+  + ADE Advanced Optics RD3-009-2 Waterproof Red Dot — 107299b 692x443 sha=22dc0492f0d7
+  + Pelican Storm iM2400 Case With Foam (Black) - $1 — 643398b 1500x1012 sha=9379ae515f94
+  + Kimber Mountain Ascent Peak Tan .243 Win 22" Bar — 13005b 745x124 sha=238518f9a6a4
+  + Browning BLR Lightweight Stainless .243 WIN 20"  — 47647b 527x508 sha=9ea47bd98dec
+  + Kimber Mountain Ascent 308 Win 22" Barrel 4rd Ri — 89946b 938x277 sha=7d0cf0c18335
+  ... 25/32  ok=24 fail=1
+  x MAGNUM RESEARCH BFR 350 Legend 7.5" 6rd Revolver — image not downloadable
+  + Mec-Gar Beretta 92FS / M9 Magazine 9mm 18-Rounds — 18075b 656x656 sha=55f41ae4aa38
+  + Heckler and Koch VP9K A1 Magazine 9mm 15-Rounds  — 16694b 381x625 sha=abc88ae164be
+  x KCI 30 Carbine Magazine 15-Rounder KCI-MZ025 (Bl — image not downloadable
   x Kel-Tec SUB-SDP, 9mm, 6.00" Threaded Barrel, 17  — image not downloadable
-  + US Palm EOS-556 5.56 718 Inconel 3D-Printed HUB  — 18969b 884x350 sha=6c276ec127f0
-  + Combat Armory CA15 5.56 16" Barrel 30-Rds - $369 — 18219b 852x303 sha=f4a7f93f4044
-  ... 25/36  ok=24 fail=1
-  + Voidspec AR-15 Active Cam Reset Device + 3-Posit — 16880b 396x586 sha=7cfd7f9508b2
-  + Savage Arms 64 FV-SR .22 LR 16.5" 20rd Semi Auto — 21924b 1038x356 sha=4162edbc74ee
-  + Kel-Tec Sub-SDPT 9mm 6" 27rd Semi Auto Pistol, B — 64490b 1127x758 sha=2a5f6719d6d1
-  + DPMS Panther Arms DR-10 308 Win 18" Barrel 20rd  — 23093b 1000x250 sha=9abc7d10688b
   x ATN ThOR 4 Smart HD Thermal Rifle Scope 4.5-18x, — image not downloadable
   x Tasco World Class Rifle Scope 3-9x 1" Black - $5 — image not downloadable
-  x BREDA B3 5SM 12ga MOBL 3.5" 26" - $1802.99 — image not downloadable
-  x Derya DY9Z.BS.TR DY9Z 9mm 3.5 15R BLK/SIL - $204 — unreachable after retries
-  x Amend2 AR-15 Mod A 5.56/.223 30rd Magazine, Coyo — image not downloadable
-  x Amend2 AR-15 Mod A 5.56/.223 30rd Magazine, Blac — image not downloadable
-  x ATN X-Sight 5 Ultra HD 4K+ 3-15x Smart Day/Night — image not downloadable
 
-fixed 28, failed 8  (77% success)
-distinct images: 28 across 28 deals
+fixed 26, failed 6  (81% success)
+distinct images: 26 across 26 deals
 PASS — no image shared between products
