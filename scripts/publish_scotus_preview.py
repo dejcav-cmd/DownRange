@@ -13,8 +13,75 @@ except Exception:
     pass
 SLUG = "supreme-court-ar-15-ban-cases-december-2-whats-at-stake-2026"
 
+try:
+    PHOTOS = json.load(open("scotus_justices_result.json"))
+except Exception:
+    PHOTOS = {}
+
 CARD = 'style="background:#111318;border:1px solid #2a2e31;border-radius:8px;padding:14px 16px;margin:10px 0"'
 SUM = 'style="cursor:pointer;font-weight:700;color:#C8922A;font-size:1.02em"'
+
+JUSTICES = [
+ ("roberts","Chief Justice John G. Roberts, Jr.","George W. Bush","2005",
+  "Joined the 6-3 majority in <em>Wolford</em> and the unanimous <em>Hemani</em> ruling. In 2025 he voted to turn away the Maryland rifle-ban case (<em>Snope</em>) without writing anything, so he has not said where he stands on AR-15s.",
+  "A key vote to watch. His questions about how far <em>Bruen</em>'s history test should reach may say the most."),
+ ("thomas","Justice Clarence Thomas","George H.W. Bush","1991",
+  "Dissented from the denial of the Maryland case in 2025, writing that he would not wait to decide whether the government can ban the most popular rifle in America.",
+  "Strongest signal for the challengers."),
+ ("alito","Justice Samuel A. Alito, Jr.","George W. Bush","2006",
+  "Would have taken the Maryland rifle-ban case in 2025, and wrote the <em>Wolford</em> majority opinion striking down Hawaii's carry restriction.",
+  "Strong signal for the challengers."),
+ ("sotomayor","Justice Sonia Sotomayor","Barack Obama","2009",
+  "Joined Justice Jackson's dissent in <em>Wolford</em> and voted not to take the Maryland case in 2025.",
+  "Likely to favor the states, based on her recent votes. She has not written on AR-15s."),
+ ("kagan","Justice Elena Kagan","Barack Obama","2010",
+  "Wrote her own dissent in <em>Wolford</em>, arguing Hawaii's law matched historical laws. In <em>Hemani</em> she agreed with the result on narrower grounds.",
+  "Likely to favor the states, based on her recent votes."),
+ ("gorsuch","Justice Neil M. Gorsuch","Donald Trump","2017",
+  "Would have taken the Maryland case in 2025, wrote the unanimous <em>Hemani</em> opinion, and joined the <em>Wolford</em> majority.",
+  "Strong signal for the challengers."),
+ ("kavanaugh","Justice Brett M. Kavanaugh","Donald Trump","2018",
+  "In 2025 wrote that there is a strong argument AR-15s are in common use and protected, and that the Court should and presumably will take up the issue soon. As an appeals judge he reached a similar view on D.C.'s ban.",
+  "Signals lean toward the challengers, in his own words."),
+ ("barrett","Justice Amy Coney Barrett","Donald Trump","2020",
+  "Joined the <em>Wolford</em> majority and wrote a concurrence on text-first analysis. She voted not to take the Maryland case in 2025 and wrote nothing.",
+  "Hard to read. Watch how she treats history versus text."),
+ ("jackson","Justice Ketanji Brown Jackson","Joe Biden","2022",
+  "Wrote the <em>Wolford</em> dissent, said <em>Bruen</em> was wrongly decided, and argued the Court's approach lets judges strike down modern laws too easily.",
+  "Likely to favor the states, based on her recent votes."),
+]
+
+def justice_cards(photos):
+    cards = []
+    for key, name, pres, yr, record, signal in JUSTICES:
+        url = (photos.get(key) or {}).get("url")
+        if url:
+            img = f'<img src="{url}?w=240&h=300&fit=crop&crop=top&auto=format" alt="{name}" width="64" height="80" loading="lazy" style="width:64px;height:80px;object-fit:cover;object-position:top;border-radius:6px;flex-shrink:0"/>'
+        else:
+            ini = "".join(w[0] for w in name.replace("Chief Justice ","").replace("Justice ","").split()[:2])
+            img = f'<div style="width:64px;height:80px;border-radius:6px;background:#C8922A;color:#000;font-weight:800;display:flex;align-items:center;justify-content:center;flex-shrink:0">{ini}</div>'
+        cards.append(f'<details {CARD}><summary style="cursor:pointer;list-style:none;display:flex;gap:14px;align-items:center">{img}<span><strong style="color:#fff;display:block">{name}</strong><span style="font-size:13px;opacity:.8">Appointed by {pres}, {yr}</span></span></summary>'
+                     f'<p style="margin:12px 0 6px"><strong style="color:#C8922A">Track record:</strong> {record}</p>'
+                     f'<p style="margin:0"><strong style="color:#C8922A">What to watch tomorrow:</strong> {signal}</p></details>')
+    return "\n".join(cards)
+
+TABS = """
+<style>
+.sc-tabs{margin:14px 0}.sc-tabs input{position:absolute;opacity:0;pointer-events:none}
+.sc-tabs .sc-lbl{display:inline-block;margin:0 6px 8px 0;padding:8px 14px;border:1px solid #2a2e31;border-radius:999px;cursor:pointer;font:600 14px system-ui,sans-serif;color:#9a9890;background:#111318}
+.sc-tabs .sc-pane{display:none;background:#111318;border:1px solid #2a2e31;border-radius:8px;padding:14px 16px}
+#sc1:checked~.sc-l1,#sc2:checked~.sc-l2,#sc3:checked~.sc-l3{background:#C8922A;color:#000;border-color:#C8922A}
+#sc1:checked~.sc-p1,#sc2:checked~.sc-p2,#sc3:checked~.sc-p3{display:block}
+.sc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px}
+</style>
+<div class="sc-tabs">
+<input type="radio" name="sc" id="sc1" checked><input type="radio" name="sc" id="sc2"><input type="radio" name="sc" id="sc3">
+<label for="sc1" class="sc-lbl sc-l1">Bans struck down</label><label for="sc2" class="sc-lbl sc-l2">Narrow ruling</label><label for="sc3" class="sc-lbl sc-l3">Bans upheld</label>
+<div class="sc-pane sc-p1"><p style="margin-top:0"><strong>How it could line up:</strong> The <em>Wolford</em> majority is the obvious template: Roberts, Thomas, Alito, Gorsuch, Kavanaugh and Barrett on one side, with Sotomayor, Kagan and Jackson dissenting. Five votes are needed to win.</p><p><strong>What changes:</strong> Similar laws in Illinois, Connecticut and other states would face immediate challenges, and Virginia's ban, now on hold, would be affected. Lawmakers would need new strategies, and magazine limits and other features would be tested in later cases.</p></div>
+<div class="sc-pane sc-p2"><p style="margin-top:0"><strong>How it could line up:</strong> The Court could decide only this category of rifle, or set a new standard and send the cases back. Votes could split in new ways, since justices who agree on the result may not agree on the reasoning, as happened in <em>Hemani</em>.</p><p><strong>What changes:</strong> Big questions would be left to lower courts for years, including how much history is enough and whether 1791 or 1868 is the right yardstick.</p></div>
+<div class="sc-pane sc-p3"><p style="margin-top:0"><strong>How it could line up:</strong> This would take five votes: Sotomayor, Kagan and Jackson plus two of the six justices who sided with gun owners in <em>Wolford</em>. None of those six has signaled that, and Thomas, Alito, Gorsuch and Kavanaugh have each said or written things pointing the other way.</p><p><strong>What changes:</strong> States could keep and expand their laws, and "common use" would be redefined. It would be a major shift from the Court's recent direction.</p></div>
+</div>
+"""
 
 BODY = f"""
 <p><strong>Tomorrow at 10 a.m. Eastern, nine justices will spend one hour on a question that millions of American gun owners have waited years to see answered:</strong> does the Second Amendment protect the AR-15 and similar semiautomatic rifles? The answer will reach far past two courtrooms in Illinois and Connecticut.</p>
@@ -61,11 +128,14 @@ BODY = f"""
 <li>Defenders warn the test the Court has used may be too rigid for new technology.</li>
 </ul></details>
 
+<h2>Meet the Nine Justices</h2>
+<p>Five votes decide this case. Tap a justice to see who appointed them, how they have voted on recent Second Amendment questions, and what to watch for tomorrow. These are readings of past votes and written opinions, not predictions, and justices have surprised observers before.</p>
+{justice_cards(PHOTOS)}
+<p style="font-size:13px;opacity:.75">Six of the nine were appointed by Republican presidents and three by Democratic presidents. Official portraits via Wikimedia Commons.</p>
+
 <h2>Three Ways This Could Go</h2>
-<p>These are scenarios, not predictions. Legal commentators on the gun-rights side are confident, one telling a policy conference the only way gun owners lose is if the Court overturns <em>Heller</em> and <em>Bruen</em>. Opponents of the challenge point out that the justices have never had to apply their test to this kind of ban.</p>
-<details {CARD}><summary {SUM}>1. The bans are struck down</summary><p>States with similar laws would face immediate challenges, Virginia's ban, now on hold, would be affected, and lawmakers would need new strategies. The Court's reasoning would also be tested on magazines and other features in later cases.</p></details>
-<details {CARD}><summary {SUM}>2. The bans are upheld</summary><p>States could keep, and expand, their laws. A ruling this way would be a major shift in direction after the Court's recent decisions, and it would redefine how "common use" works.</p></details>
-<details {CARD}><summary {SUM}>3. A narrow ruling</summary><p>The Court could rule on this specific category or send it back with a new standard, leaving big questions for lower courts to sort out over the next several years.</p></details>
+<p>These are scenarios, not predictions. Legal commentators on the gun-rights side are confident, one telling a policy conference the only way gun owners lose is if the Court overturns <em>Heller</em> and <em>Bruen</em>. Opponents of the challenge point out that the justices have never had to apply their test to this kind of ban. Pick a scenario to see how the vote could line up and what would change.</p>
+{TABS}
 
 <h2>What to Listen for Tomorrow</h2>
 <details {CARD}><summary {SUM}>Five questions that will tell you where the justices are leaning</summary><ol>
@@ -77,7 +147,7 @@ BODY = f"""
 </ol></details>
 <p>Follow along: the Second Amendment Foundation, which brought both cases, plans to livestream real-time analysis of the argument on its X page. We'll publish a breakdown of what happened once the hour is over.</p>
 
-<p style="font-size:13px;opacity:.75"><strong>Sources:</strong> <a href="https://www.scotusblog.com/2026/07/the-courts-big-gun-cases-and-whats-next/">SCOTUSblog on the term's gun cases</a>; <a href="https://fedsoc.org/case/viramontes-v-cook-county-illinois">Federalist Society case page</a>; <a href="https://www.everytown.org/supreme-court-assault-weapons-ban-case-summary-oral-argument/">Everytown case summary</a>; <a href="https://www.guns.com/news/2026/09/08/arguments-in-supreme-court-assault-weapon-ban-case-set-for-december">Guns.com</a>; <a href="https://www.guntalktv.com/post/ar-15-case-goes-to-oral-argument-december-2">Gun Talk Media</a>; <a href="https://theintelligent.us/society/2026/supreme-court-hear-arguments-december-2-assault-weapons-restrictions">The Intelligent</a>; <a href="https://www.thetruthaboutguns.com/mark-smith-supreme-court-ar15-ban-prediction/">The Truth About Guns</a>; <a href="https://www.shootingnewsweekly.com/gun-control/heres-a-great-tool-for-understanding-next-weeks-supreme-court-assault-weapons-ban-arguments/">Shooting News Weekly</a>. Statistics from advocacy groups are attributed to them. Photo of the U.S. Supreme Court building: Daderot via Wikimedia Commons (public domain). This is a news preview, not legal advice.</p>
+<p style="font-size:13px;opacity:.75"><strong>Sources:</strong> <a href="https://www.supremecourt.gov/about/members_text.aspx">Supreme Court member list</a>; <a href="https://www.scotusblog.com/2026/06/supreme-court-strikes-hawaii-gun-restriction/">SCOTUSblog on Wolford</a>; <a href="https://www.law.cornell.edu/supremecourt/text/24-203">Snope v. Brown (Cornell LII)</a>; <a href="https://reason.com/volokh/2026/06/25/second-amendment-roundup-supreme-court-decides-wolford/">Volokh Conspiracy</a>; <a href="https://www.scotusblog.com/2026/07/the-courts-big-gun-cases-and-whats-next/">SCOTUSblog on the term's gun cases</a>; <a href="https://fedsoc.org/case/viramontes-v-cook-county-illinois">Federalist Society case page</a>; <a href="https://www.everytown.org/supreme-court-assault-weapons-ban-case-summary-oral-argument/">Everytown case summary</a>; <a href="https://www.guns.com/news/2026/09/08/arguments-in-supreme-court-assault-weapon-ban-case-set-for-december">Guns.com</a>; <a href="https://www.guntalktv.com/post/ar-15-case-goes-to-oral-argument-december-2">Gun Talk Media</a>; <a href="https://theintelligent.us/society/2026/supreme-court-hear-arguments-december-2-assault-weapons-restrictions">The Intelligent</a>; <a href="https://www.thetruthaboutguns.com/mark-smith-supreme-court-ar15-ban-prediction/">The Truth About Guns</a>; <a href="https://www.shootingnewsweekly.com/gun-control/heres-a-great-tool-for-understanding-next-weeks-supreme-court-assault-weapons-ban-arguments/">Shooting News Weekly</a>. Statistics from advocacy groups are attributed to them. Photo of the U.S. Supreme Court building: Daderot via Wikimedia Commons (public domain). This is a news preview, not legal advice.</p>
 """.strip()
 
 def main():
