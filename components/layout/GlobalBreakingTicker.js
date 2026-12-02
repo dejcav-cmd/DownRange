@@ -1,14 +1,17 @@
 'use client'
-import { useState, useEffect, useRef } from 'react'
+import { useState, useEffect, useLayoutEffect, useRef } from 'react'
 import { usePathname } from 'next/navigation'
 
 const POLL_INTERVAL = 3 * 60 * 1000 // 3 min
+const SPEED_PX_S = 90 // constant scroll speed on every screen size
 
 export default function GlobalBreakingTicker() {
   const pathname = usePathname()
   const [alerts, setAlerts] = useState([])
   const [flash,  setFlash]  = useState(false)
   const prevIds              = useRef(new Set())
+  const trackRef             = useRef(null)
+  const [dur, setDur]        = useState(null)
 
   // Don't render on admin pages — admin has its own fixed header layout
   const isAdmin = pathname?.startsWith('/admin')
@@ -35,6 +38,16 @@ export default function GlobalBreakingTicker() {
     return () => clearInterval(t)
   }, [])
 
+  // Duration from real content width so px/s is identical on mobile and desktop
+  useLayoutEffect(() => {
+    const el = trackRef.current
+    if (!el) return
+    const measure = () => setDur(Math.max(8, (el.scrollWidth / 2) / SPEED_PX_S))
+    measure()
+    window.addEventListener('resize', measure)
+    return () => window.removeEventListener('resize', measure)
+  }, [alerts])
+
   // Never render on admin pages
   if (isAdmin) return null
 
@@ -58,8 +71,8 @@ export default function GlobalBreakingTicker() {
     }}>
       <style dangerouslySetInnerHTML={{ __html: `
         @keyframes scrollLeft {
-          0%   { transform: translateX(0); }
-          100% { transform: translateX(-50%); }
+          0%   { transform: translate3d(0,0,0); }
+          100% { transform: translate3d(-50%,0,0); }
         }
         @keyframes flashPulse {
           0%, 100% { opacity: 1; }
@@ -84,10 +97,12 @@ export default function GlobalBreakingTicker() {
         </div>
         <div style={{ overflow:'hidden', flex:1 }}>
           <div
+            ref={trackRef}
             style={{
-              display:'flex',
-              animation: `scrollLeft ${Math.max(16, doubled.length * 4)}s linear infinite`,
+              display:'flex', width:'max-content',
+              animation: `scrollLeft ${dur || Math.max(16, doubled.length * 4)}s linear infinite`,
               whiteSpace:'nowrap', paddingLeft:'40px',
+              willChange:'transform', backfaceVisibility:'hidden', WebkitBackfaceVisibility:'hidden',
             }}
             onMouseEnter={e => e.currentTarget.style.animationPlayState = 'paused'}
             onMouseLeave={e => e.currentTarget.style.animationPlayState = 'running'}
