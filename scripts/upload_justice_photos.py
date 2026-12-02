@@ -10,7 +10,7 @@ for key, page in PAGES.items():
     try:
         s = json.loads(get("https://en.wikipedia.org/api/rest_v1/page/summary/" + page))
         src = (s.get("originalimage") or s.get("thumbnail"))["source"]
-        fname = urllib.parse.unquote(src.rstrip("/").split("/")[-1])
+        fname = urllib.parse.unquote(src.split("?")[0].rstrip("/").split("/")[-1])
         if fname[:1].isdigit() and "px-" in fname: fname = fname.split("px-", 1)[1]
         em = None
         for host in ("https://commons.wikimedia.org", "https://en.wikipedia.org"):
