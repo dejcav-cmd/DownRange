@@ -1,0 +1,43 @@
+{
+  "url": "https://cdn.sanity.io/images/vbnsqnkg/production/e403736f22010d7685432a66910bb19f4a0c6425-1500x1000.jpg",
+  "file": "File:Supreme Court of the United States - Roberts Court 2022.jpg",
+  "license": "public domain false",
+  "credit": "Fred Schilling",
+  "bytes": 269215,
+  "width": 1500,
+  "height": 1000,
+  "tried": [
+    {
+      "title": "File:Roberts Court 2022.jpg",
+      "error": "'imageinfo'"
+    },
+    {
+      "title": "File:Roberts Court (2005-2006).jpg",
+      "ok": false,
+      "lic": "public domain false",
+      "w": 3000,
+      "h": 2400
+    },
+    {
+      "title": "File:Roberts Court (2009-2010).jpg",
+      "ok": false,
+      "lic": "public domain false",
+      "w": 1920,
+      "h": 1080
+    },
+    {
+      "title": "File:Roberts Court (2018-2020).png",
+      "ok": false,
+      "lic": "public domain false",
+      "w": 1984,
+      "h": 1296
+    },
+    {
+      "title": "File:Supreme Court of the United States - Roberts Court 2022.jpg",
+      "ok": true,
+      "lic": "public domain false",
+      "w": 1500,
+      "h": 1000
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "ok": true,
+  "results": [
+    {
+      "platform": "bluesky",
+      "ok": true,
+      "postId": "at://did:plc:foglakvv2bev6skq6uzecqrl/app.bsky.feed.post/3n3pj7aprbj2z",
+      "postUrl": "https://bsky.app/profile/did:plc:foglakvv2bev6skq6uzecqrl/post/3n3pj7aprbj2z",
+      "hasImage": true
+    },
+    {
+      "platform": "twitter",
+      "ok": true,
+      "postId": "6b1073c4c42f7a2d618cc0ae",
+      "postUrl": null,
+      "hasImage": true
+    },
+    {
+      "platform": "threads",
+      "ok": false,
+      "error": "Missing THREADS_ACCESS_TOKEN or THREADS_USER_ID."
+    },
+    {
+      "platform": "facebook",
+      "ok": true,
+      "postId": "122150569959341798",
+      "postUrl": "https://www.facebook.com/photo?fbid=122150569959341798",
+      "hasImage": true
+    },
+    {
+      "platform": "instagram",
+      "ok": true,
+      "postId": "18082887056411435",
+      "postUrl": "https://www.instagram.com/p/DgdUxwVDfZY/",
+      "hasImage": true
+    }
+  ]
+}
