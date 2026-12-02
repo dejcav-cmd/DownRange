@@ -130,6 +130,7 @@ SRC = [
  ("Bearing Arms, Feb. 19, 2026 (headline only; pro-gun outlet)","https://bearingarms.com/camedwards/2026/02/19/new-mexico-gun-ban-bill-fails-to-reach-house-floor-before-session-adjourns-n1231621","New Mexico gun ban bill fails to reach House floor before session adjourns"),
  ("NRA-ILA, Mar. 9, 2026 (advocacy)","https://www.nraila.org/articles/20260309/the-incremental-assault-on-the-second-amendment-continues-in-the-states","The Incremental Assault on the Second Amendment Continues in the States"),
  ("The Firearm Blog, Feb. 11, 2026 (pro-gun outlet)","https://www.thefirearmblog.com/blog/from-east-to-west-states-double-down-on-gun-restrictions-in-2026-44826298","From East to West, States Double Down on Gun Restrictions in 2026"),
+ ("Supreme Court of the United States, docket for No. 25-238 (read Dec. 2, 2026; latest entry Nov. 24)","https://www.supremecourt.gov/docket/docketfiles/html/public/25-238.html","Khaya v. Cook County, Illinois (consolidated with No. 25-566)"),
 ]
 def sources():
     return '<ol style="font-size:13px;opacity:.85">' + "".join(f'<li id="rs{i+1}">{who}: <a href="{u}" rel="noopener nofollow">{t}</a></li>' for i,(who,u,t) in enumerate(SRC)) + "</ol>"
@@ -142,11 +143,11 @@ MAP = build_map()
 
 BODY = f"""
 {CAP}<p><strong>Oral argument is not the ruling.</strong> The Supreme Court heard the AR-15 ban cases on December 2 and decided nothing. A decision normally comes at the end of the term, around late June or early July 2027.{S(1)} Every ban discussed here stays in effect unless a court has already blocked it. Virginia is the main example, covered in the map below.</p>
-<p style="font-size:13px;opacity:.8"><em>Editor&rsquo;s note: this recap is built from press accounts published on argument day. We will update it after reviewing the Court&rsquo;s official transcript.</em></p>
+<p style="font-size:13px;opacity:.8"><em>Editor&rsquo;s note: this recap is built from press accounts published on argument day, plus the Court&rsquo;s docket. The official transcript was not yet posted when we last checked. We will update the recap after reviewing it.</em></p>
 
 <h2>The 60-Second Version</h2>
 <ul>
-<li><strong>What was argued:</strong> <em>Viramontes v. Cook County</em> (Illinois; now captioned <em>Khaya v. Cook County</em> after a plaintiff dropped out) and <em>Grant v. Higgins</em> (Connecticut). Both challenge bans on AR-15-style semiautomatic rifles.</li>
+<li><strong>What was argued:</strong> <em>Viramontes v. Cook County</em> (Illinois; the docket now captions it <em>Khaya v. Cook County</em> after a plaintiff dropped out){S(14)} and <em>Grant v. Higgins</em> (Connecticut). Both challenge bans on AR-15-style semiautomatic rifles.</li>
 <li><strong>Who argued:</strong> Peter Patterson for the challengers, Elizabeth Prelogar for the governments defending the bans, and Solicitor General D. John Sauer for the Trump administration, which urged the Court to strike the bans down.{S(1,2)}</li>
 <li><strong>The fight:</strong> is an AR-15 a protected arm in common use, like a handgun, or a rifle the government can ban like a machine gun? Several justices pressed both sides on what &ldquo;common use&rdquo; even measures.</li>
 <li><strong>The read:</strong> AP described a Court that &ldquo;seems split,&rdquo; with Barrett and Roberts key to the result.{S(1)} A pro-gun outlet sees a majority leaning toward striking outright bans but possibly leaving room for other limits.{S(3)} That is commentary, not a count.</li>
@@ -155,7 +156,7 @@ BODY = f"""
 
 <h2>What Happened in the Courtroom</h2>
 <p>The Court heard the two cases together. Patterson went first for the gun owners. He said AR-15s are owned by millions of Americans and are legal in most states.{S(1)} Prelogar, who served as Solicitor General under President Biden, argued for Connecticut and the Chicago-area ban. She argued the rifle is technically different from a handgun: sustained fire, limited recoil, extended-magazine design and accuracy at range.{S(1)}</p>
-<p>Sauer, speaking for the Justice Department, backed the challengers. He argued there is no historical tradition of banning arms in common use and said the state cannot decide a popular arm is too dangerous. He also said some limits would survive, including felon-possession bans, school carry limits and red-flag laws with due process, and likely bump-stock bans.{S(1,3)} Reports did not say whether the government spoke as a party or as a friend of the court. A pro-gun preview said the Solicitor General had been granted permission to take part in the argument.{S(4)}</p>
+<p>Sauer, speaking for the Justice Department, backed the challengers. He argued there is no historical tradition of banning arms in common use and said the state cannot decide a popular arm is too dangerous. He also said some limits would survive, including felon-possession bans, school carry limits and red-flag laws with due process, and likely bump-stock bans.{S(1,3)} The Court&rsquo;s docket shows the United States took part as a friend of the court: it filed an amicus brief on September 4, and the Court granted its motion to take part in oral argument and divide the time on November 9.{S(14)}</p>
 
 <h3>The &ldquo;common use&rdquo; fight</h3>
 <p>The challengers lean on the idea that arms in common use for lawful purposes are protected. Challengers cited roughly 40 million AR-type rifles from a 2026 survey, a figure that comes from the advocates, not the Court.{S(1)} Justice Sotomayor put the number of owners at 20 to 30 million, out of about 90 million gun owners.{S(1)}</p>
@@ -168,7 +169,7 @@ BODY = f"""
 <p>Magazine limits got little airtime in the mainstream reports we could access. A pro-gun account, relaying live posts from the Second Amendment Foundation, says Gorsuch asked Sauer about magazine bans and Sauer said they would likely implicate common use, and that Kavanaugh noted Connecticut still allows fixed-magazine ARs.{S(3)} Treat that as secondhand until we review the transcript. The author&rsquo;s read is that a ruling could leave room for magazine-capacity limits.{S(3)}</p>
 
 <h3>Mootness</h3>
-<p>Before argument, the Court dismissed the case as to one named challenger, Cutberto Viramontes, and deferred Cook County&rsquo;s motion to dismiss on mootness until argument, according to a pro-gun preview.{S(4)} None of the argument coverage we could read described how that came up. If the Court rules on mootness, it could affect the Cook County case without touching Connecticut&rsquo;s.</p>
+<p>The Court&rsquo;s docket shows how this unfolded. Cutberto Viramontes asked to leave the case on October 29, and Cook County filed a suggestion of mootness on November 5. On November 23 the Court dismissed the case only as to Viramontes, and on November 24 it deferred Cook County&rsquo;s request to dismiss the case as moot until oral argument.{S(14)} None of the argument coverage we could read described how that came up. If the Court rules on mootness, it could affect the Cook County case without touching Connecticut&rsquo;s.</p>
 
 <h2>Justice by Justice</h2>
 <p>This is analysis of reported questions, not a prediction. Questions probe both sides, reporters&rsquo; accounts differ, and Thomas and Jackson did not appear in AP&rsquo;s account.{S(1)} Tap a justice to open.</p>
