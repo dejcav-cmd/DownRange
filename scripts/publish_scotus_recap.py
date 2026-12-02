@@ -138,6 +138,8 @@ CAP = ""
 if GROUP.get("url"):
     CAP = '<p style="font-size:12px;opacity:.7;margin:0 0 14px">Photo: official group portrait of the nine justices, ' + E(GROUP.get("credit") or "Collection of the Supreme Court of the United States") + ', via Wikimedia Commons.</p>'
 
+MAP = build_map()
+
 BODY = f"""
 {CAP}<p><strong>Oral argument is not the ruling.</strong> The Supreme Court heard the AR-15 ban cases on December 2 and decided nothing. A decision normally comes at the end of the term, around late June or early July 2027.{S(1)} Every ban discussed here stays in effect unless a court has already blocked it. Virginia is the main example, covered in the map below.</p>
 <p style="font-size:13px;opacity:.8"><em>Editor&rsquo;s note: this recap is built from press accounts published on argument day. We will update it after reviewing the Court&rsquo;s official transcript.</em></p>
@@ -193,7 +195,7 @@ BODY = f"""
 
 <h2>State Map: Where AR-15-Style Rifle Laws Stand</h2>
 <p>Tap a state to see its current law and what a ruling could change. These are scenarios, not predictions or legal advice. Several statuses could not be fully verified and are flagged on each state.</p>
-{build_map()}
+{MAP}
 
 <h2>What to Watch Now If You Own One</h2>
 <ul>
@@ -214,7 +216,7 @@ BODY = f"""
 def main():
     if not TOKEN:
         print(json.dumps({"ok": False, "error": "no token"})); return
-    words = len(re.sub("<[^>]+>", " ", re.sub(r"<style.*?</style>", " ", BODY, flags=re.S)).split())
+    words = len(re.sub("<[^>]+>", " ", BODY.replace(MAP, " ")).split())
     doc = {
         "_id": "blog-" + SLUG, "_type": "blogPost",
         "title": TITLE, "slug": {"_type": "slug", "current": SLUG},
