@@ -1,0 +1,27 @@
+name: Post SCOTUS Preview Social NOW
+on:
+  push:
+    paths: ['.github/workflows/post-scotus-social-now.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Post heads-up now
+        env:
+          ADMIN_KEY: ${{ secrets.ADMIN_KEY }}
+        run: python3 scripts/post_scotus_social_now.py
+      - name: Commit result
+        if: always()
+        run: |
+          git config user.name "dr-bot"; git config user.email "bot@downrangeco.com"
+          git add scripts/scotus_social_now_result.json || true
+          git commit -m "chore: SCOTUS social now result" || true
+          git pull --rebase -q || true; git push || true
