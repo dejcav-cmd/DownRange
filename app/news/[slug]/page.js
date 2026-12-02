@@ -241,7 +241,7 @@ export default async function ArticlePage({ params }) {
 
         {/* ── HEADER ── */}
         <div style={{ background: 'transparent', borderBottom: '1px solid var(--border)', marginTop: '-80px', position: 'relative', zIndex: 1 }}>
-          <div style={{ maxWidth: 900, margin: '0 auto', padding: '2rem 1.5rem 2.5rem' }}>
+          <div style={{ maxWidth: 'min(1280px, 100%)', margin: '0 auto', padding: '2rem clamp(1rem, 4vw, 3rem) 2.5rem' }}>
 
             {/* Breadcrumb */}
             <div style={{ display: 'flex', gap: 6, alignItems: 'center', marginBottom: '1.5rem', fontSize: '0.72rem', fontFamily: "'IBM Plex Mono',monospace" }}>
@@ -271,7 +271,7 @@ export default async function ArticlePage({ params }) {
 
             {/* Summary lede */}
             {(article.summary || article.excerpt) && (
-              <p style={{ fontSize: '1.1rem', lineHeight: 1.7, color: '#94A3B8', marginBottom: '1.5rem', borderLeft: '3px solid #C8922A', paddingLeft: '1rem', maxWidth: 700 }}>
+              <p style={{ fontSize: '1.1rem', lineHeight: 1.7, color: '#94A3B8', marginBottom: '1.5rem', borderLeft: '3px solid #C8922A', paddingLeft: '1rem', maxWidth: 900 }}>
                 {article.summary || article.excerpt}
               </p>
             )}
@@ -299,7 +299,7 @@ export default async function ArticlePage({ params }) {
         </div>
 
         {/* ── BODY + SIDEBAR ── */}
-        <div className="dr-article-layout" style={{ maxWidth: 900, margin: '0 auto', padding: '2rem 1.5rem', display: 'grid', gridTemplateColumns: '1fr 280px', gap: '2.5rem' }}>
+        <div className="dr-article-layout" style={{ maxWidth: 'min(1280px, 100%)', margin: '0 auto', padding: '2rem clamp(1rem, 4vw, 3rem)', display: 'grid', gridTemplateColumns: 'minmax(0,1fr) 280px', gap: 'clamp(1.5rem, 3vw, 2.5rem)' }}>
 
           {/* Main */}
           <div>
@@ -464,7 +464,7 @@ export default async function ArticlePage({ params }) {
         </div>
 
         {/* ── RELATED GRID ── */}
-        <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem 4rem' }}>
+        <div style={{ maxWidth: 'min(1280px, 100%)', margin: '0 auto', padding: '0 clamp(1rem, 4vw, 3rem) 4rem' }}>
           <div className="dr-related-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '1rem' }}>
             {related.filter(a => a.slug?.current !== params.slug).slice(0, 3).map(a => (
               <NewsCard key={a._id} article={a} />

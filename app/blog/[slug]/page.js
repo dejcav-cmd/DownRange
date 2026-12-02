@@ -249,7 +249,7 @@ export default async function BlogArticlePage({ params }) {
 
         {/* Hero text overlay */}
         <div className="blog-hero-text" style={{ position:'relative', width:'100%' }}>
-          <div style={{ maxWidth:900, margin:'0 auto', padding:'3rem 1.5rem' }}>
+          <div style={{ maxWidth:'min(1280px, 100%)', margin:'0 auto', padding:'3rem clamp(1rem, 4vw, 3rem)' }}>
             <div style={{ display:'flex', gap:8, marginBottom:14, alignItems:'center' }}>
               <span style={{ fontFamily:"'IBM Plex Mono',monospace", fontSize:9, fontWeight:700, color: post.catColor === '#C8922A' || post.catColor === '#22c55e' ? '#000' : '#fff', background:post.catColor, padding:'3px 12px', letterSpacing:'0.1em' }}>
                 {post.category}
@@ -258,7 +258,7 @@ export default async function BlogArticlePage({ params }) {
                 ← THE RANGE REPORT
               </Link>
             </div>
-            <h1 style={{ fontFamily:"'Bebas Neue',cursive", fontSize:'clamp(2rem, 5vw, 3.2rem)', lineHeight:1.0, color:'#F5F5F3', letterSpacing:'0.02em', marginBottom:14, maxWidth:800 }}>
+            <h1 style={{ fontFamily:"'Bebas Neue',cursive", fontSize:'clamp(2rem, 5vw, 3.2rem)', lineHeight:1.0, color:'#F5F5F3', letterSpacing:'0.02em', marginBottom:14, maxWidth:1000 }}>
               {post.title}
             </h1>
             <p className="blog-hero-sub" style={{ fontFamily:"'IBM Plex Mono',monospace", fontSize:12, color:'rgba(203,213,225,0.8)', maxWidth:680, lineHeight:1.65, marginBottom:20 }}>
@@ -291,8 +291,8 @@ export default async function BlogArticlePage({ params }) {
 
       {/* ── ARTICLE BODY ── */}
       <main style={{ background:'var(--bg)' }}>
-        <div style={{ maxWidth:900, margin:'0 auto', padding:'3rem 1.5rem' }}>
-          <div className="dr-article-layout" style={{ display:'grid', gridTemplateColumns:'1fr 240px', gap:'3rem', alignItems:'start' }}>
+        <div style={{ maxWidth:'min(1280px, 100%)', margin:'0 auto', padding:'3rem clamp(1rem, 4vw, 3rem)' }}>
+          <div className="dr-article-layout" style={{ display:'grid', gridTemplateColumns:'minmax(0,1fr) 260px', gap:'clamp(1.5rem, 3vw, 3rem)', alignItems:'start' }}>
 
             {/* Main content */}
             <article>

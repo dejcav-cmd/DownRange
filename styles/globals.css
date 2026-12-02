@@ -842,7 +842,7 @@ table.data-table tr:hover td { background: #111318; color: #F0EDE6; }
   font-size: 17px;
   line-height: 1.75;
   color: #E5E5E5;
-  max-width: 72ch;
+  max-width: none;
 }
 
 /* ── ARTICLE BODY HEADING IMPROVEMENTS ── */
@@ -932,4 +932,13 @@ table.data-table tr:hover td { background: #111318; color: #F0EDE6; }
 @media (pointer: coarse) {
   .mast-search { display:inline-flex !important; align-items:center; justify-content:center; min-width:44px; min-height:44px; }
   .footer-link { display:inline-flex; align-items:center; min-height:44px; padding:0 6px; }
+}
+
+/* ── Fluid article typography: use available width, stay readable ── */
+.blog-article-body, .dr-article-body, .article-body { max-width: 100%; overflow-wrap: anywhere; }
+.blog-article-body p, .dr-article-body p, .article-body p { font-size: clamp(16px, 0.9vw + 12px, 19px); }
+.blog-article-body img, .blog-article-body table, .blog-article-body svg { max-width: 100%; height: auto; }
+.blog-article-body table { display: block; overflow-x: auto; }
+@media (max-width: 640px) {
+  .blog-article-body p, .dr-article-body p, .article-body p { text-align: left; hyphens: manual; }
 }
