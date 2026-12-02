@@ -12,9 +12,16 @@ for key, page in PAGES.items():
         src = (s.get("originalimage") or s.get("thumbnail"))["source"]
         fname = urllib.parse.unquote(src.rstrip("/").split("/")[-1])
         if fname[:1].isdigit() and "px-" in fname: fname = fname.split("px-", 1)[1]
-        meta = json.loads(get("https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=extmetadata&titles=" + urllib.parse.quote("File:" + fname)))
-        pg = list(meta["query"]["pages"].values())[0]
-        em = pg["imageinfo"][0]["extmetadata"]
+        em = None
+        for host in ("https://commons.wikimedia.org", "https://en.wikipedia.org"):
+            try:
+                meta = json.loads(get(host + "/w/api.php?action=query&format=json&prop=imageinfo&iiprop=extmetadata&titles=" + urllib.parse.quote("File:" + fname)))
+                pg = list(meta["query"]["pages"].values())[0]
+                if "imageinfo" in pg:
+                    em = pg["imageinfo"][0]["extmetadata"]; break
+            except Exception:
+                continue
+        if em is None: raise Exception("no imageinfo for " + fname)
         lic = (em.get("LicenseShortName", {}).get("value", "") + " " + em.get("Copyrighted", {}).get("value", "")).lower()
         if not any(t in lic for t in ("public domain", "pd", "cc0")) or "not public" in lic:
             out[key] = {"skipped": "license: " + lic.strip(), "file": fname}; print(key, "skipped", lic); continue
