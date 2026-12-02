@@ -1,29 +1,29 @@
 {
   "roberts": {
-    "error": "'imageinfo'"
+    "error": "no imageinfo for Official_roberts_CJ.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "thomas": {
-    "error": "'imageinfo'"
+    "error": "no imageinfo for Clarence_Thomas_official_SCOTUS_portrait_(3x4_cropped).jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "alito": {
-    "error": "'imageinfo'"
+    "error": "no imageinfo for Samuel_Alito_official_photo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "sotomayor": {
-    "error": "'imageinfo'"
+    "error": "no imageinfo for Sonia_Sotomayor_in_SCOTUS_robe.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "kagan": {
-    "error": "'imageinfo'"
+    "error": "no imageinfo for Elena_Kagan_Official_SCOTUS_Portrait_(2013).jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "gorsuch": {
-    "error": "'imageinfo'"
+    "error": "no imageinfo for Associate_Justice_Neil_Gorsuch_Official_Portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "kavanaugh": {
-    "error": "'imageinfo'"
+    "error": "no imageinfo for Associate_Justice_Brett_Kavanaugh_Official_Portrait_(full_length).jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "barrett": {
-    "error": "'imageinfo'"
+    "error": "no imageinfo for Official_Amy_Barrett_photo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "jackson": {
-    "error": "'imageinfo'"
+    "error": "no imageinfo for Ketanji_Brown_Jackson_official_SCOTUS_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   }
 }
