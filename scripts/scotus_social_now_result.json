@@ -1,0 +1,33 @@
+{
+  "ok": true,
+  "results": [
+    {
+      "platform": "bluesky",
+      "ok": true,
+      "postId": "at://did:plc:foglakvv2bev6skq6uzecqrl/app.bsky.feed.post/3n3nk6vgtzb2y",
+      "postUrl": "https://bsky.app/profile/did:plc:foglakvv2bev6skq6uzecqrl/post/3n3nk6vgtzb2y",
+      "hasImage": true
+    },
+    {
+      "platform": "facebook",
+      "ok": true,
+      "postId": "122150427165341798",
+      "postUrl": "https://www.facebook.com/photo?fbid=122150427165341798",
+      "hasImage": true
+    },
+    {
+      "platform": "instagram",
+      "ok": true,
+      "postId": "18003073910823144",
+      "postUrl": "https://www.instagram.com/p/DgbTuxYjdWi/",
+      "hasImage": true
+    },
+    {
+      "platform": "twitter",
+      "ok": true,
+      "postId": "6b0f6b8886e01341a3e023f9",
+      "postUrl": null,
+      "hasImage": true
+    }
+  ]
+}
