@@ -1,0 +1,27 @@
+name: Post SCOTUS Preview Social
+on:
+  schedule:
+    - cron: '35 11 2 12 *'   # 11:35 UTC Dec 2; script waits until 12:00 UTC (7:00 a.m. EST)
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Post to social at 7:00 a.m. EST
+        env:
+          ADMIN_KEY: ${{ secrets.ADMIN_KEY }}
+        run: python3 scripts/post_scotus_social.py
+      - name: Commit result
+        if: always()
+        run: |
+          git config user.name "dr-bot"; git config user.email "bot@downrangeco.com"
+          git add scripts/scotus_social_result.json || true
+          git commit -m "chore: SCOTUS social result" || true
+          git pull --rebase -q || true; git push || true
