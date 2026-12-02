@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "replaced_sentence": true,
+  "res": {
+    "transactionId": "V3APz6WVFwIUNOlJeT2Kt1",
+    "results": [
+      {
+        "operation": "update"
+      }
+    ]
+  }
+}
