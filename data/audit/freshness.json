@@ -1,0 +1,686 @@
+{
+ "sanity_types": {
+  "ammoPrice": {
+   "latestCreated": "2026-05-25T20:39:11Z",
+   "latestUpdated": "2026-05-25T20:39:11Z",
+   "n": 7
+  },
+  "blogPost": {
+   "latestCreated": "2026-12-02T19:38:40Z",
+   "latestUpdated": "2026-12-02T23:06:11Z",
+   "n": 73
+  },
+  "brazilContent": {
+   "latestCreated": "2026-12-02T20:04:20Z",
+   "latestUpdated": "2026-12-03T04:04:39Z",
+   "n": 119
+  },
+  "breakingAlert": {
+   "latestCreated": "2026-12-03T00:01:23Z",
+   "latestUpdated": "2026-12-03T04:03:12Z",
+   "n": 698
+  },
+  "canadaContent": {
+   "latestCreated": "2026-12-03T02:03:33Z",
+   "latestUpdated": "2026-12-03T04:04:02Z",
+   "n": 116
+  },
+  "cleanupSettings": {
+   "latestCreated": "2026-09-30T23:49:56Z",
+   "latestUpdated": "2026-12-01T09:21:43Z",
+   "n": 1
+  },
+  "competition": {
+   "latestCreated": "2026-05-28T14:29:43Z",
+   "latestUpdated": "2026-05-31T03:26:39Z",
+   "n": 5
+  },
+  "cronRun": {
+   "latestCreated": "2026-12-03T05:20:30Z",
+   "latestUpdated": "2026-12-03T05:20:30Z",
+   "n": 4540
+  },
+  "cronRunStore": {
+   "latestCreated": "2026-09-28T06:30:03Z",
+   "latestUpdated": "2026-09-28T06:30:03Z",
+   "n": 122
+  },
+  "dailyBriefing": {
+   "latestCreated": "2026-09-28T01:00:12Z",
+   "latestUpdated": "2026-09-28T01:00:48Z",
+   "n": 126
+  },
+  "fflState": {
+   "latestCreated": "2026-12-03T05:14:21Z",
+   "latestUpdated": "2026-12-03T05:14:21Z",
+   "n": 54
+  },
+  "firearmRelease": {
+   "latestCreated": "2026-10-12T06:51:40Z",
+   "latestUpdated": "2026-12-01T20:01:08Z",
+   "n": 35
+  },
+  "giveaway": {
+   "latestCreated": "2026-12-02T20:00:46Z",
+   "latestUpdated": "2026-12-02T20:00:46Z",
+   "n": 378
+  },
+  "gunDeal": {
+   "latestCreated": "2026-12-03T05:00:24Z",
+   "latestUpdated": "2026-12-03T05:00:24Z",
+   "n": 7462
+  },
+  "huntingContent": {
+   "latestCreated": "2026-11-30T09:10:39Z",
+   "latestUpdated": "2026-11-30T09:10:39Z",
+   "n": 27
+  },
+  "imageAsset": {
+   "latestCreated": "2026-05-28T01:12:54Z",
+   "latestUpdated": "2026-05-28T01:12:54Z",
+   "n": 115
+  },
+  "legalCase": {
+   "latestCreated": "2026-12-02T06:20:12Z",
+   "latestUpdated": "2026-12-02T06:20:12Z",
+   "n": 77
+  },
+  "legalRadarState": {
+   "latestCreated": "2026-10-15T06:20:16Z",
+   "latestUpdated": "2026-12-02T06:20:14Z",
+   "n": 1
+  },
+  "legislation": {
+   "latestCreated": "2026-12-03T00:00:45Z",
+   "latestUpdated": "2026-12-03T00:04:12Z",
+   "n": 466
+  },
+  "newsArticle": {
+   "latestCreated": "2026-12-03T04:00:53Z",
+   "latestUpdated": "2026-12-03T05:15:18Z",
+   "n": 3666
+  },
+  "newsletterDraft": {
+   "latestCreated": "2026-07-04T06:31:06Z",
+   "latestUpdated": "2026-07-04T06:31:06Z",
+   "n": 2
+  },
+  "newsletterSubscriber": {
+   "latestCreated": "2026-07-02T18:25:00Z",
+   "latestUpdated": "2026-10-09T05:17:06Z",
+   "n": 3
+  },
+  "nfaWaitTime": {
+   "latestCreated": "2026-12-01T06:00:29Z",
+   "latestUpdated": "2026-12-01T06:00:29Z",
+   "n": 87
+  },
+  "outreachContact": {
+   "latestCreated": "2026-06-02T05:07:40Z",
+   "latestUpdated": "2026-06-04T02:09:23Z",
+   "n": 221
+  },
+  "outreachSendLog": {
+   "latestCreated": "2026-06-03T05:52:17Z",
+   "latestUpdated": "2026-06-03T05:52:17Z",
+   "n": 40
+  },
+  "outreachTemplate": {
+   "latestCreated": "2026-05-31T03:50:14Z",
+   "latestUpdated": "2026-06-09T06:21:21Z",
+   "n": 11
+  },
+  "prepContent": {
+   "latestCreated": "2026-09-28T09:10:53Z",
+   "latestUpdated": "2026-09-28T09:10:53Z",
+   "n": 18
+  },
+  "pressPullState": {
+   "latestCreated": "2026-10-07T19:09:44Z",
+   "latestUpdated": "2026-12-01T05:33:29Z",
+   "n": 1
+  },
+  "pressRelease": {
+   "latestCreated": "2026-11-20T05:31:25Z",
+   "latestUpdated": "2026-11-20T05:31:25Z",
+   "n": 171
+  },
+  "review": {
+   "latestCreated": "2026-05-28T14:29:36Z",
+   "latestUpdated": "2026-06-09T07:17:16Z",
+   "n": 3
+  },
+  "siteConfig": {
+   "latestCreated": "2026-05-29T02:22:14Z",
+   "latestUpdated": "2026-09-30T22:47:20Z",
+   "n": 2
+  },
+  "socialConfig": {
+   "latestCreated": "2026-06-04T04:30:57Z",
+   "latestUpdated": "2026-08-23T14:54:08Z",
+   "n": 1
+  },
+  "socialPost": {
+   "latestCreated": "2026-12-03T01:20:25Z",
+   "latestUpdated": "2026-12-03T04:37:43Z",
+   "n": 2016
+  },
+  "stateProfile": {
+   "latestCreated": "2026-05-25T20:39:03Z",
+   "latestUpdated": "2026-11-29T08:04:00Z",
+   "n": 50
+  },
+  "submission": {
+   "latestCreated": "2026-11-10T12:19:37Z",
+   "latestUpdated": "2026-11-10T12:19:37Z",
+   "n": 2
+  },
+  "video": {
+   "latestCreated": "2026-12-03T04:00:25Z",
+   "latestUpdated": "2026-12-03T04:00:25Z",
+   "n": 1165
+  }
+ },
+ "cron": [
+  {
+   "id": "legal-radar",
+   "label": "2A Radar: Daily Sweep",
+   "schedule": "20 6 * * *",
+   "status": "success",
+   "paused": null,
+   "lastRunAt": "2026-12-02T06:20:15.453Z",
+   "lastDetails": "{\"ok\":true,\"mode\":\"light\",\"created\":1,\"updated\":1,\"unchanged\":22,\"scotusChecked\":12,\"scotusParsed\":12,\"aiItems\":0,\"errors\":[],\"ops\":2,\"alerted\":false}",
+   "rate": 100
+  },
+  {
+   "id": "legal-radar-weekly",
+   "label": "2A Radar: Weekly Sweep",
+   "schedule": "40 6 * * 1",
+   "status": "success",
+   "paused": null,
+   "lastRunAt": "2026-11-30T06:40:22.650Z",
+   "lastDetails": "{\"ok\":true,\"mode\":\"full\",\"created\":9,\"updated\":0,\"unchanged\":24,\"scotusChecked\":12,\"scotusParsed\":12,\"aiItems\":0,\"errors\":[],\"ops\":9,\"alerted\":false}",
+   "rate": 100
+  },
+  {
+   "id": "news",
+   "label": "News Feed",
+   "schedule": "0 */2 * * *",
+   "status": "success",
+   "paused": null,
+   "lastRunAt": "2026-12-03T04:04:40.570Z",
+   "lastDetails": "30 published (30 AI, 0 raw) of 50 fetched \u00b7 20 dupes | NRA Offers Free Memberships to Active Duty Service Members \u00b7 Senate Judiciary Democrats: 2nd Amendment Wr",
+   "rate": 100
+  },
+  {
+   "id": "laws",
+   "label": "Laws Feed",
+   "schedule": "0 */12 * * *",
+   "status": "success",
+   "paused": null,
+   "lastRunAt": "2026-12-03T00:04:13.885Z",
+   "lastDetails": "45 saved \u00b7 0 failed | NC: LAST CHANCE \u2013 Make the House Vote on SB 50 \u2013 Freedom to Carry \u00b7 Your Black Friday GOA Member Benefits Are Here \u00b7 NCIC Was Hacked, Let\u2019",
+   "rate": 100
+  },
+  {
+   "id": "video",
+   "label": "Video Feed",
+   "schedule": "0 */4 * * *",
+   "status": "success",
+   "paused": null,
+   "lastRunAt": "2026-12-03T04:00:31.876Z",
+   "lastDetails": "6 new videos | 65 already existed | 19/19 channels | 0 errors | [object Object] \u00b7 [object Object] \u00b7 [object Object] \u00b7 [object Object] \u00b7 [object Object] \u00b7 [objec",
+   "rate": 100
+  },
+  {
+   "id": "state",
+   "label": "State Laws (Weekly)",
+   "schedule": "0 8 * * 0",
+   "status": "success",
+   "paused": null,
+   "lastRunAt": "2026-11-29T08:04:01.930Z",
+   "lastDetails": "",
+   "rate": 100
+  },
+  {
+   "id": "goa",
+   "label": "GOA Feed",
+   "schedule": "2 */12 * * *",
+   "status": "overdue",
+   "paused": null,
+   "lastRunAt": "2026-11-25T00:05:30.066Z",
+   "lastDetails": "0 of 8 saved | None pulled",
+   "rate": 100
+  },
+  {
+   "id": "quality-rewrite",
+   "label": "Quality Rewrite",
+   "schedule": "20 */2 * * *",
+   "status": "success",
+   "paused": null,
+   "lastRunAt": "2026-12-03T04:20:02.650Z",
+   "lastDetails": "Scanned 75 \u00b7 full-rewrite 0/0 \u00b7 title-only 0/0 \u00b7 skipped 75 \u00b7 failed 0 \u00b7 remaining 0",
+   "rate": 100
+  },
+  {
+   "id": "image-fix",
+   "label": "Image Fix",
+   "schedule": "15 * * * *",
+   "status": "success",
+   "paused": null,
+   "lastRunAt": "2026-12-03T05:15:20.286Z",
+   "lastDetails": "Scanned 85 \u00b7 ok: 81 \u00b7 OG: 4 \u00b7 fallback: 0 \u00b7 failed: 0",
+   "rate": 100
+  },
+  {
+   "id": "fix-placeholder-images",
+   "label": "Fix Placeholder Images",
+   "schedule": "0 */4 * * *",
+   "status": "success",
+   "paused": null,
+   "lastRunAt": "2026-12-03T04:01:03.547Z",
+   "lastDetails": "scanned:0 upgraded:8 fallback:0 skipped:32 failed:0 (36130ms)",
+   "rate": 100
+  },
+  {
+   "id": "site_health",
+   "label": "Site Health",
+   "schedule": "0 8 * * *",
+   "status": "success",
+   "paused": null,
+   "lastRunAt": "2026-12-02T08:00:16.737Z",
+   "lastDetails": "issues:0 (report only)",
+   "rate": 100
+  },
+  {
+   "id": "intelligence",
+   "label": "Intelligence Briefing",
+   "schedule": "0 1 * * *",
+   "status": "paused",
+   "paused": true,
+   "lastRunAt": null,
+   "lastDetails": "",
+   "rate": null
+  },
+  {
+   "id": "nics",
+   "label": "NICS Data",
+   "schedule": "0 10 1 * *",
+   "status": "never",
+   "paused": null,
+   "lastRunAt": null,
+   "lastDetails": "",
+   "rate": null
+  },
+  {
+   "id": "nfa-wait-times",
+   "label": "NFA Wait Times",
+   "schedule": "0 6 */2 * *",
+   "status": "warning",
+   "paused": null,
+   "lastRunAt": "2026-12-01T06:00:31.219Z",
+   "lastDetails": "10 forms from atf.gov-baseline, month: July 2026",
+   "rate": 0
+  },
+  {
+   "id": "newsletter",
+   "label": "Newsletter",
+   "schedule": "0 7 * * 4",
+   "status": "paused",
+   "paused": true,
+   "lastRunAt": null,
+   "lastDetails": "",
+   "rate": null
+  },
+  {
+   "id": "queue_digest",
+   "label": "Outreach Queue Digest",
+   "schedule": "0 13 * * *",
+   "status": "paused",
+   "paused": true,
+   "lastRunAt": null,
+   "lastDetails": "",
+   "rate": null
+  },
+  {
+   "id": "fetch-images",
+   "label": "Fetch Article Images",
+   "schedule": "20 */2 * * *",
+   "status": "success",
+   "paused": null,
+   "lastRunAt": "2026-12-03T04:20:17.668Z",
+   "lastDetails": "fetched:10 uploaded:0 failed:0",
+   "rate": 100
+  },
+  {
+   "id": "cron-health",
+   "label": "Cron Health Check",
+   "schedule": "0 * * * *",
+   "status": "success",
+   "paused": null,
+   "lastRunAt": "2026-12-03T05:00:12.406Z",
+   "lastDetails": "HEALTHY \u2014 0 issue(s)",
+   "rate": 80
+  },
+  {
+   "id": "copyright-review",
+   "label": "Copyright Compliance",
+   "schedule": "30 6 * * *",
+   "status": "paused",
+   "paused": true,
+   "lastRunAt": null,
+   "lastDetails": "",
+   "rate": null
+  },
+  {
+   "id": "backup",
+   "label": "Sanity Backup",
+   "schedule": "0 10 * * *",
+   "status": "success",
+   "paused": null,
+   "lastRunAt": "2026-12-02T10:00:59.307Z",
+   "lastDetails": "6950 docs (27878 KB) \u00b7 25 types \u00b7 Pushed to GitHub \u2705 \u00b7 0 errors",
+   "rate": 100
+  },
+  {
+   "id": "press-releases",
+   "label": "Manufacturer Press Releases",
+   "schedule": "30 5 * * 2,5",
+   "status": "success",
+   "paused": null,
+   "lastRunAt": "2026-12-01T05:33:30.898Z",
+   "lastDetails": "created:0 noImage:20 skipped:12 stale:23 failed:5 remaining:47 | images fixed:0 missing:0 (194328ms) | none new",
+   "rate": 100
+  },
+  {
+   "id": "carry-insurance",
+   "label": "Carry Insurance Update",
+   "schedule": "0 6 * * 1",
+   "status": "success",
+   "paused": null,
+   "lastRunAt": "2026-11-30T06:00:49.377Z",
+   "lastDetails": "1 plan(s) need price update: Second Call Defense",
+   "rate": 100
+  },
+  {
+   "id": "sitemap",
+   "label": "Sitemap Generator",
+   "schedule": "0 2 * * *",
+   "status": "success",
+   "paused": null,
+   "lastRunAt": "2026-12-03T02:00:12.345Z",
+   "lastDetails": "Revalidated: /sitemap.xml, /news-sitemap.xml, /blog, /news, /deals, /releases, /feed.xml",
+   "rate": 100
+  },
+  {
+   "id": "giveaways",
+   "label": "Giveaways Feed (3\u00d7/day)",
+   "schedule": "0 8,14,20 * * *",
+   "status": "success",
+   "paused": null,
+   "lastRunAt": "2026-12-02T20:00:47.674Z",
+   "lastDetails": "{\"perSource\":{\"wintheguns.com\":{\"count\":49,\"via\":\"direct\",\"status\":200},\"gungiveaways.net\":{\"count\":50,\"via\":\"direct\",\"status\":200},\"gunmade.com\":{\"count\":0,\"vi",
+   "rate": 100
+  },
+  {
+   "id": "blog-writer",
+   "label": "Blog Writer (Tue/Thu 7:32am PT)",
+   "schedule": "32 14 * * 2,4",
+   "status": "success",
+   "paused": null,
+   "lastRunAt": "2026-12-01T14:32:51.118Z",
+   "lastDetails": "Published live (news): \"Blumenthal's Court-Packing Threat Shows Gun Bans Are Now a Power Grab\" [dr-blumenthal-s-court-packing-threat-shows-gun-bans-are-now-a-po",
+   "rate": 100
+  },
+  {
+   "id": "blog-twitter-promo",
+   "label": "Blog\u2192Twitter Promo (Tue/Thu 8am PT)",
+   "schedule": "0 15 * * 2,4",
+   "status": "success",
+   "paused": null,
+   "lastRunAt": "2026-12-01T15:00:38.684Z",
+   "lastDetails": "Promoted \"Blumenthal's Court-Packing Threat Shows Gun Bans Are Now a Power Grab\" \u2192 posted",
+   "rate": 100
+  },
+  {
+   "id": "gun-deals",
+   "label": "Gun Deals Feed",
+   "schedule": "*/30 * * * *",
+   "status": "success",
+   "paused": null,
+   "lastRunAt": "2026-12-03T05:00:59.285Z",
+   "lastDetails": "fetched:443 added:1 skipped:79 healed:0 imaged:0",
+   "rate": 100
+  },
+  {
+   "id": "amazon-deals",
+   "label": "Amazon Deals Feed",
+   "schedule": "0 */6 * * *",
+   "status": "paused",
+   "paused": true,
+   "lastRunAt": null,
+   "lastDetails": "",
+   "rate": null
+  },
+  {
+   "id": "amazon-brands",
+   "label": "Amazon Brands Feed",
+   "schedule": "0 4,16 * * *",
+   "status": "paused",
+   "paused": true,
+   "lastRunAt": null,
+   "lastDetails": "",
+   "rate": null
+  },
+  {
+   "id": "reddit-deals",
+   "label": "r/gundeals Scraper",
+   "schedule": "0 * * * *",
+   "status": "success",
+   "paused": null,
+   "lastRunAt": "2026-12-03T05:00:46.250Z",
+   "lastDetails": "actions-managed; 0 reddit deals in last 2h",
+   "rate": 100
+  },
+  {
+   "id": "web-deals",
+   "label": "Web Deals Scraper",
+   "schedule": "0 */12 * * *",
+   "status": "paused",
+   "paused": true,
+   "lastRunAt": null,
+   "lastDetails": "",
+   "rate": null
+  },
+  {
+   "id": "write-canada",
+   "label": "Canada Articles",
+   "schedule": "20 8 * * *",
+   "status": "paused",
+   "paused": true,
+   "lastRunAt": null,
+   "lastDetails": "",
+   "rate": null
+  },
+  {
+   "id": "write-brazil",
+   "label": "Brazil Articles",
+   "schedule": "40 9 * * *",
+   "status": "paused",
+   "paused": true,
+   "lastRunAt": null,
+   "lastDetails": "",
+   "rate": null
+  },
+  {
+   "id": "sitemap-health",
+   "label": "Sitemap & SEO Health",
+   "schedule": "0 8 * * 1",
+   "status": "success",
+   "paused": null,
+   "lastRunAt": "2026-11-30T08:00:48.690Z",
+   "lastDetails": "All 86 static URLs healthy. No issues found.",
+   "rate": 100
+  },
+  {
+   "id": "bible-update",
+   "label": "Bible Update (Weekly)",
+   "schedule": "0 7 * * 0",
+   "status": "success",
+   "paused": null,
+   "lastRunAt": "2026-11-29T07:00:23.076Z",
+   "lastDetails": "totalDocs:5573 github:ok errors:0",
+   "rate": 100
+  },
+  {
+   "id": "outdoors",
+   "label": "Outdoors (Hunting) Writer",
+   "schedule": "10 9 * * 1",
+   "status": "success",
+   "paused": null,
+   "lastRunAt": "2026-11-30T09:10:42.533Z",
+   "lastDetails": "1 saved \u00b7 0 skipped \u00b7 0 errors | Black bear hunting: bait vs. spot-and-stalk strategies compared",
+   "rate": 100
+  },
+  {
+   "id": "fix-slugs",
+   "label": "Slug Fixer",
+   "schedule": "30 4 * * *",
+   "status": "success",
+   "paused": null,
+   "lastRunAt": "2026-12-03T04:30:25.501Z",
+   "lastDetails": "Fixed 0/0 hash slugs",
+   "rate": 100
+  },
+  {
+   "id": "enrich-state-pages",
+   "label": "State Page Enrichment",
+   "schedule": "30 3 * * *",
+   "status": "success",
+   "paused": null,
+   "lastRunAt": "2026-12-03T03:30:09.702Z",
+   "lastDetails": "{\"ok\":true,\"message\":\"All states already enriched\",\"total\":50,\"enriched\":50}",
+   "rate": 100
+  },
+  {
+   "id": "nra-law-sync",
+   "label": "NRA-ILA Law Sync",
+   "schedule": "0 0 * * 0,3,6",
+   "status": "success",
+   "paused": null,
+   "lastRunAt": "2026-12-02T00:00:29.300Z",
+   "lastDetails": "{\"processed\":50,\"timedOut\":false,\"ok\":true,\"timestamp\":\"2026-12-02T00:00:29.298Z\",\"source\":\"NRA-ILA (https://www.nraila.org/gun-laws/state-gun-laws/)\",\"updated\"",
+   "rate": 100
+  },
+  {
+   "id": "nra-law-sync-enhanced",
+   "label": "NRA-ILA Law Sync (Enhanced)",
+   "schedule": "15 0 * * 0,3,6",
+   "status": "success",
+   "paused": null,
+   "lastRunAt": "2026-12-02T00:15:33.449Z",
+   "lastDetails": "{\"processed\":50,\"timedOut\":false,\"ok\":true,\"version\":\"2.0\",\"timestamp\":\"2026-12-02T00:15:33.448Z\",\"source\":\"NRA-ILA Enhanced (court cases, use cases, local rest",
+   "rate": 100
+  },
+  {
+   "id": "social-facebook",
+   "label": "Facebook Posts",
+   "schedule": "2 11,16,19,22,1 * * *",
+   "status": "success",
+   "paused": null,
+   "lastRunAt": "2026-12-03T01:02:42.675Z",
+   "lastDetails": "{\"ok\":true,\"posted\":1,\"total\":1,\"results\":[{\"platform\":\"facebook\",\"title\":\"Supreme Court AR-15 Ban Argument Recap: What the Justices Said and What Comes Next\",\"",
+   "rate": 100
+  },
+  {
+   "id": "social-instagram",
+   "label": "Instagram Posts",
+   "schedule": "20 11,16,19,22,1 * * *",
+   "status": "success",
+   "paused": null,
+   "lastRunAt": "2026-12-03T01:20:39.273Z",
+   "lastDetails": "{\"ok\":true,\"posted\":1,\"total\":1,\"results\":[{\"platform\":\"instagram\",\"title\":\"Supreme Court AR-15 Ban Argument Recap: What the Justices Said and What Comes Next\",",
+   "rate": 100
+  },
+  {
+   "id": "social-twitter",
+   "label": "X / Twitter Post",
+   "schedule": "4 11,16,19,22 * * *",
+   "status": "success",
+   "paused": null,
+   "lastRunAt": "2026-12-02T22:04:28.875Z",
+   "lastDetails": "{\"ok\":true,\"posted\":1,\"total\":1,\"results\":[{\"platform\":\"twitter\",\"title\":\"Chris Murphy Floats a $4,000\u2013$5,000 Tax on Suppressors\",\"status\":\"posted\",\"postUrl\":nu",
+   "rate": 100
+  },
+  {
+   "id": "social-bluesky",
+   "label": "Bluesky Post",
+   "schedule": "2 13 * * *",
+   "status": "success",
+   "paused": null,
+   "lastRunAt": "2026-12-02T13:02:54.298Z",
+   "lastDetails": "{\"ok\":true,\"posted\":3,\"total\":3,\"results\":[{\"platform\":\"bluesky\",\"title\":\"Ohio SB 278 Would Let 18-Year-Olds Carry Without a Permit\",\"status\":\"posted\",\"postUrl\"",
+   "rate": 100
+  },
+  {
+   "id": "social-threads",
+   "label": "Threads Post",
+   "schedule": "4 12,17,20,23 * * *",
+   "status": "success",
+   "paused": null,
+   "lastRunAt": "2026-12-02T23:04:12.322Z",
+   "lastDetails": "{\"ok\":true,\"skipped\":true,\"reason\":\"threads is not enabled in the scheduler\"}",
+   "rate": 100
+  },
+  {
+   "id": "social-reddit",
+   "label": "Reddit Post",
+   "schedule": "0 12 * * *",
+   "status": "success",
+   "paused": null,
+   "lastRunAt": "2026-12-02T12:00:33.406Z",
+   "lastDetails": "{\"ok\":true,\"skipped\":true,\"reason\":\"reddit is not enabled in the scheduler\"}",
+   "rate": 100
+  },
+  {
+   "id": "social-scheduled",
+   "label": "Scheduled Social Posts",
+   "schedule": "*/5 * * * *",
+   "status": "success",
+   "paused": null,
+   "lastRunAt": "2026-12-03T05:20:30.783Z",
+   "lastDetails": "{\"ok\":true,\"due\":0}",
+   "rate": 100
+  },
+  {
+   "id": "social-analytics",
+   "label": "Social Analytics Refresh",
+   "schedule": "35 */2 * * *",
+   "status": "success",
+   "paused": null,
+   "lastRunAt": "2026-12-03T04:37:44.533Z",
+   "lastDetails": "{\"ok\":true,\"refreshed\":487,\"updated\":93}",
+   "rate": 100
+  },
+  {
+   "id": "monthly-cleanup",
+   "label": "Monthly Cleanup (1st, 2:20am PT)",
+   "schedule": "20 9 1 * *",
+   "status": "success",
+   "paused": null,
+   "lastRunAt": "2026-12-01T09:21:44.771Z",
+   "lastDetails": "Deals >60d: 2793 deleted \u00b7 News >180d: 86 deleted, 0 kept (linked from blog)",
+   "rate": 100
+  },
+  {
+   "id": "fix-canada-articles",
+   "label": "Fix Canada Articles (manual)",
+   "schedule": null,
+   "status": "manual",
+   "paused": null,
+   "lastRunAt": null,
+   "lastDetails": "",
+   "rate": null
+  }
+ ]
+}
