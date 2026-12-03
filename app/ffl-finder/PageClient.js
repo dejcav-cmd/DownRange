@@ -118,7 +118,7 @@ export default function FFLFinder() {
             <div style={{ textAlign:'center', padding:'80px 0', color:'#374151' }}>
               <div style={{ fontFamily:"'Bebas Neue', sans-serif", fontSize:'4rem', color:'#1F2428', marginBottom:'16px', lineHeight:1 }}>◈</div>
               <p style={{ fontFamily:"'IBM Plex Mono',monospace", fontSize:'13px', color:'#4B5563' }}>Enter a ZIP code to find licensed FFL dealers near you</p>
-              <p style={{ fontFamily:"'IBM Plex Mono',monospace", fontSize:'11px', color:'#374151', marginTop:'8px' }}>Nearby gun stores and dealers from Google Maps. Always confirm the FFL license with the dealer before shipping a firearm</p>
+              <p style={{ fontFamily:"'IBM Plex Mono',monospace", fontSize:'11px', color:'#374151', marginTop:'8px' }}>Dealer data from the ATF Federal Firearms Licensee listing, updated monthly</p>
             </div>
           )}
         </div>
@@ -148,7 +148,7 @@ export default function FFLFinder() {
             </p>
           </div>
           <p style={{ fontFamily:"'IBM Plex Sans',sans-serif", fontSize:'13px', color:'#6B7280', lineHeight:1.7, margin:0 }}>
-            Dealer listings come from Google Maps business data, so confirm the dealer holds a current FFL (and NFA/SOT status if needed) before you ship anything. You can verify a license through the ATF's FFL eZ Check. For state-specific carry and purchase laws, visit the <a href="/laws/states" style={{ color:'#C8922A', textDecoration:'none' }}>State Laws</a>. Track NFA suppressor and SBR wait times on the <a href="/nfa-tracker" style={{ color:'#C8922A', textDecoration:'none' }}>NFA Tracker</a>.
+            Licenses can lapse between monthly ATF updates, so confirm the dealer is current (and holds NFA/SOT status if needed) before you ship anything. You can verify a license through the ATF's FFL eZ Check. For state-specific carry and purchase laws, visit the <a href="/laws/states" style={{ color:'#C8922A', textDecoration:'none' }}>State Laws</a>. Track NFA suppressor and SBR wait times on the <a href="/nfa-tracker" style={{ color:'#C8922A', textDecoration:'none' }}>NFA Tracker</a>.
           </p>
         </div>
       </div>
