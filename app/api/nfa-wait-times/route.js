@@ -74,13 +74,27 @@ const FORM_LABELS = [
   'Form 5', 'Form 7', 'Form 9', 'Form 10', 'Form 20',
 ]
 
-// Parse one eForms/Paper cell: "5 days", "-", or the legacy "**eForms****57 days".
+// Jina prefixes every cell with a repeated bold column label, e.g.
+// "**Current Processing Times**5 days" (Oct 2026) or "**eForms****57 days" (older).
+// Strip any leading bold prefix that is followed by content, then
+// accept "5 days", "-", or (only when a prefix was stripped) bare digits.
 function parseDays(cell) {
-  const hadLabel = /eForms|Paper/i.test(cell)
-  const c = cell.replace(/\*+/g, ' ').replace(/\b(eForms|Paper)\b/gi, '').trim()
+  let c = cell.trim(), stripped = false
+  for (let i = 0; i < 4; i++) {
+    const next = c.replace(/^\*\*[^*]*\*\*/, '')
+    if (next === c || next.replace(/\*/g, '').trim() === '') break  // nothing left => the bold text IS the value
+    c = next; stripped = true
+  }
+  c = c.replace(/\*+/g, '').trim()
   if (/^[-–—]$/.test(c)) return { ok: true, val: null }
-  const m = c.match(hadLabel ? /^(\d+)(?:\s*days?)?$/i : /^(\d+)\s*days?$/i)
+  const m = c.match(stripped ? /^(\d+)(?:\s*days?)?$/i : /^(\d+)\s*days?$/i)
   return m ? { ok: true, val: parseInt(m[1]) } : { ok: false }
+}
+
+// The form name lives in the bold segment that starts with "Form", whatever prefix surrounds it.
+function formLabelFromCell(cell) {
+  for (const m of cell.matchAll(/\*\*([^*]+?)\*\*/g)) if (/^Form\s/i.test(m[1].trim())) return m[1].trim()
+  return cell.replace(/\*+/g, '').trim()
 }
 
 async function scrapeATF() {
@@ -114,7 +128,7 @@ async function scrapeATF() {
       if (!ln.trim().startsWith('|') || !/\*\*Form\s/.test(ln)) continue
       const cells = ln.split('|').map(c => c.trim()).filter(c => c !== '')
       if (cells.length < 3) continue
-      const label = FORM_LABELS.find(l => l.toLowerCase() === cells[0].replace(/\*+/g, '').trim().toLowerCase())
+      const label = FORM_LABELS.find(l => l.toLowerCase() === formLabelFromCell(cells[0]).toLowerCase())
       if (!label || seen.has(label)) continue
       const eformC = parseDays(cells[cells.length - 2])
       const paperC = parseDays(cells[cells.length - 1])
