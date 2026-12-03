@@ -21,3 +21,4 @@ jobs:
           git add data/audit/freshness.json || true
           git commit -m "chore: freshness audit" || true
           git pull --rebase -q || true; git push || true
+# rerun

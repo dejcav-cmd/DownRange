@@ -20,5 +20,6 @@ try:
                     "rate": j.get("successRate", j.get("rate"))} for j in jobs]
 except Exception as e:
     out["cron_error"] = str(e)[:300]
+os.makedirs("data/audit", exist_ok=True)
 json.dump(out, open("data/audit/freshness.json", "w"), indent=1, default=str)
 print(json.dumps(out)[:400])
