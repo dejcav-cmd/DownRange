@@ -1,0 +1,68 @@
+{
+ "remington_links": [],
+ "beretta_links": [
+  "/en-us/blog/2026-beretta-range-day",
+  "/en-us/blog/Duck-Calling-Tips",
+  "/en-us/blog/Five-Steps-to-Successful-Duck-Hunting",
+  "/en-us/blog/How-to-Overcome-Training-Boredom",
+  "/en-us/blog/Hunting-and-Dog-Training-with-Durrell-Smith",
+  "/en-us/blog/No-Substitute-for-Focus-in-Gun-Training-No-Substitute-for-Focus-in-Gun-Training",
+  "/en-us/blog/dry-fire-for-concealed-carry-exercises",
+  "/en-us/blog/how-to-choose-the-right-shotgun-choke-tube"
+ ],
+ "benelli_links": [],
+ "canik_atom": {
+  "status": 404,
+  "len": 25
+ },
+ "colt_feed": {
+  "status": 200,
+  "len": 34658,
+  "titles": [
+   "Colt\u2019s Manufacturing Company LLC",
+   "Colt\u2019s Manufacturing Company LLC",
+   "dummy title",
+   "Colt Announces Closing of Acquisition by CZG"
+  ],
+  "dates": [
+   "Fri, 03 Oct 2025 20:26:35 +0000",
+   "Mon, 24 May 2021 19:32:00 +0000",
+   "Fri, 12 Feb 2021 19:51:00 +0000"
+  ]
+ },
+ "colt_news_feed": {
+  "status": 200,
+  "len": 37945,
+  "titles": [
+   "Colt News &#8211; Colt\u2019s Manufacturing Company LLC",
+   "Colt News &#8211; Colt\u2019s Manufacturing Company LLC",
+   "Colt Announces Closing of Acquisition by CZG",
+   "CZG \u2013 \u010cesk\u00e1 zbrojovka Group SE to acquire Colt"
+  ],
+  "dates": [
+   "Mon, 24 May 2021 19:32:00 +0000",
+   "Fri, 12 Feb 2021 19:51:00 +0000",
+   "Mon, 04 May 2020 20:16:00 +0000"
+  ]
+ },
+ "walther_a": {
+  "status": 404,
+  "len": 25
+ },
+ "walther_b": {
+  "status": 404,
+  "len": 25
+ },
+ "walther_c": {
+  "status": 200,
+  "len": 228145,
+  "news_links": [
+   "/defense/suppressor-ready"
+  ]
+ },
+ "tikka_sitemap": {
+  "status": 200,
+  "len": 45288,
+  "news_urls": []
+ }
+}
