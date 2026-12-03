@@ -10,10 +10,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: mkdir -p data/audit && python3 scripts/diag_press_silent.py
+      - run: mkdir -p data/audit && python3 scripts/diag_press_silent2.py
       - if: always()
         run: |
           git config user.name dr-bot; git config user.email bot@downrangeco.com
-          git add data/audit/press_silent.json || true
+          git add data/audit/press_silent2.json || true
           git commit -m "chore: press silent diag" || true
           git pull --rebase -q || true; git push || true
+# r2
