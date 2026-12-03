@@ -1,0 +1,39 @@
+name: Ingest ATF FFL list
+on:
+  push:
+    paths: ['data/ffl/*-ffl-list.csv', '.github/workflows/ingest-ffl.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Load newest list into Sanity
+        env:
+          SANITY_API_TOKEN: ${{ secrets.SANITY_TOKEN }}
+        run: python3 scripts/ingest_ffl_csv.py
+      - name: Report to cron monitor
+        env:
+          ADMIN_KEY: ${{ secrets.ADMIN_KEY }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request
+          r = json.load(open('data/ffl/last_ingest.json'))
+          body = json.dumps({'done': True, 'month': r['month'], 'states': len(r['states']), 'total': r['total']}).encode()
+          rq = urllib.request.Request('https://www.downrangeco.com/api/admin/ffl-ingest', data=body, method='POST', headers={'Content-Type': 'application/json', 'x-admin-key': os.environ['ADMIN_KEY']})
+          try: print(urllib.request.urlopen(rq, timeout=60).read())
+          except Exception as e: print('report failed', e)
+          PY
+      - name: Commit result
+        if: always()
+        run: |
+          git config user.name dr-bot; git config user.email bot@downrangeco.com
+          git add data/ffl/last_ingest.json || true
+          git commit -m "chore: FFL ingest result" || true
+          git pull --rebase -q || true; git push || true
