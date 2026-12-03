@@ -1,39 +1,51 @@
-600 scanned, 32 need a real image, 6 coupon posts skipped
+600 scanned, 44 need a real image, 6 coupon posts skipped
 
-  + TekMat Handgun Cleaning Mat 1911 Gray - $8.99 — 165311b 1187x759 sha=62228bfaacd8
-  + Winchester XPR Hunter 30-06 Springfield Bolt-Act — 35083b 1322x209 sha=1c07e74bed38
-  + Winchester Ammo WLR 120 Large Rifle Primers 5000 — 100436b 968x782 sha=a10115c7c1aa
-  + Real Avid AR-15 Armorer's Master Hammer - $59.99 — 19147b 425x600 sha=50f9d7771e5a
-  + (1) One USED Restricted Marked Colt CRB Tactical — 93714b 1283x822 sha=c47750fe7588
-  + Bundle* VKTR VK-1, 5.56mm, 16" A2, Black, Comple — 34491b 859x264 sha=bc64ebbf5c61
-  + Sulun Arms SPAS-12 Shotgun 12 Ga 21.5" 5rd Shotg — 63760b 1498x558 sha=73bafddd531f
-  + Vortex Strike Eagle 4-24x50 with EBR-4 MOA Rifle — 18511b 644x422 sha=3e80efd3b34e
-  + Streamlight TLR-7X Flex LED Tactical Weapon Ligh — 30774b 558x349 sha=ad424ed1204e
-  + US MFG Threaded Barrel for Glock 19 9mm - $35.99 — 8047b 500x260 sha=df3862722fdc
-  + Federal Premium LE556DMR — 5.56x45mm 77 Grain Si — 16226b 367x359 sha=d9c2ae4de34a
-  + HECKLER & KOCH LE Contract Overrun - H&K VP9-B - — 15952b 390x251 sha=598978084a2c
-  + Backorder - Taurus 2TX22 .22 LR 4.1" BK/BK TORO  — 30726b 593x446 sha=ec524247a722
-  + ZEV Z17 Duty Stripped Slide With 509T Cut For Gl — 14236b 613x360 sha=4a5a9a319ebd
+  + Pelican Protector 1740 Case - Holds 3 AR15 Rifle — 290183b 1500x1316 sha=ac1143acaff7
+  + Geissele Automatics Super Dynamic Enhanced AR-15 — 63963b 425x361 sha=800888a39089
+  + Walther Arms P22 22LR 3.42" PINK CHAMP CA 10R -  — 43986b 919x738 sha=2244a3e1eedf
+  + VEVOR 3L Ultrasonic Cleaner with Heated Function — 24168b 500x500 sha=19be3617bb0b
+  + Crimson Trace RAD Micro 5 MOA RMS Footprint Gree — 64601b 457x316 sha=c3b9178b6e99
+  x Ruger PC Carbine 9mm Luger – 17-Shot THREADED BB — image not downloadable
+  + The Triggered Company Disruptor AR-15 3 Position — 94072b 706x390 sha=69163d0709bf
+  + ATI Alpha Maxx, 5.56 NATO, 16" Barrel, 60 Rounds — 24303b 909x346 sha=918d09db52a2
+  + Walther PPQ Q5 Match SF Vintage 9mm 5" 15+1 Rd - — 54290b 1000x666 sha=0adb9138bf3a
+  + FN SCAR 20S Rifle 308 10 RD 7.62 Nato 20" Barrel — 24009b 1000x518 sha=5d1efea6ec93
+  + Colt 1911 38 Super El Presidente De Oro Gold Eng — 350857b 1468x1028 sha=ac540a4f3896
+  + Brigade Arms BM9 9mm 5.5" AR Pistol Tungsten - $ — 94989b 1365x663 sha=521371c61505
+  + Barnes Suppressor Series Sierra GameKing .300 Bl — 12934b 476x284 sha=205dba44634a
+  + Hornady Subsonic 9mm 147 GR XTP JHP 25 Rounds -  — 26327b 386x386 sha=b6725449f3b6
+  + Burris Co FastFire E Red-Dot Reflex Sight 1x 3.5 — 17447b 450x344 sha=bbe260e1e05a
+  + PSA AK-V 9mm MOE ALG Railed Triangle Side Foldin — 23603b 1000x434 sha=c64dc98360a4
+  + Vortex Strike Eagle 1-6x24 GEN2 Riflescope w/ AR — 35616b 1000x625 sha=16a4d83873fe
+  + Taurus GX2 Compact 9mm Luger 10+1 3.38" Stainles — 25624b 542x459 sha=f64c18cfb50a
+  + Rise Armament RAVE 140 Drop-in Trigger Flat / Cu — 65570b 1500x1000 sha=4328ecfc1415
+  + Rise Armament Rave 140 Curved Trigger w/ RA-6423 — 34402b 510x340 sha=ed9f2fab1a60
+  + Omega Stock - Black - $16.95 — 35302b 701x563 sha=b08c5be15efa
+  + Magpul MOE Mil-Spec Lower Build Kit - FDE - $109 — 36885b 820x549 sha=d2d73210b147
+  + Hi-Point Hush Point 22 Monocore 1/2x28 Rimfire D — 56161b 1000x666 sha=5782d473e655
+  + NBS SOPMOD Mil-Spec Adjustable AR-15 Stock w/ Ba — 26075b 1000x666 sha=191b851d7498
+  + Magpul PMAG for Glock 17 17RD - Black - $11.95 — 51018b 1000x1000 sha=599e55e19ab6
+  ... 25/44  ok=24 fail=1
+  + Kaw Valley Precision AR-15 .750 Adjustable Low P — 8999b 400x309 sha=320da01e181d
+  + Rise Armament RA-535 Advanced Performance Drop-I — 39323b 605x703 sha=d3be5d4f4ab9
+  + Glock 17 Gen 6 9mm 4.49" Barrel 10-Rounds w/ Aim — 48195b 800x637 sha=c801212027e4
+  + CCI Hunter 22LR 40gr Lead Flat Nose 100 Per Box  — 15841b 386x386 sha=e81c3ffaec3c
+  + SureFire PROCOMP 30 Caliber/7.62mm 5/8x24 Muzzle — 19477b 500x364 sha=a30948da85f2
+  + Beretta 92XI Flecktarn Camo 9MM 15-Round Handgun — 20831b 419x476 sha=8ad674e92aa5
+  + Primary Arms SLx 1X MicroPrism with Red Illumina — 49217b 1070x756 sha=51b7a44747e5
+  + Springfield Armory 1911 DS Prodigy 9mm 5" Bull B — 58331b 990x688 sha=c72328e61a8a
+  + FN America FN15 Patrol Carbine 556 Nato 16" 30-R — 8887b 507x212 sha=77683f2b1b46
+  + Griffin Armament HRT-556 5.56mm Suppressor, W/ M — 10575b 407x184 sha=e36217ecd475
+  + Charles Daly 202A 28 Gauge 26 Inch 2 Rounds Silv — 11450b 773x265 sha=eac26ea5e679
+  + Cyber Week Deals! @Natches Shooting Outdoors — 73186b 571x513 sha=93c9c2935146
+  + Beretta Model 1935, Semi-Auto Pistol, .32 ACP (7 — 32310b 693x581 sha=17fcbb29ba31
+  + Vortex Strike Eagle 1-8x24 Riflescope & Burris A — 44034b 531x806 sha=fed47850679a
   x Nano Roni, Glock 17/19/19X/22/23/25/31/32/45 - F — image not downloadable
-  + Ruger Mark IV 22/45 250th Anniversary Edition 22 — 48790b 800x571 sha=c79b7d5115cc
-  + Olight PL X Tactical Weapon Light 1,200 Lumens D — 147261b 1480x1358 sha=575e3d5ddde4
-  + Koah 53-Inch Weatherproof Protective Roller Rifl — 15640b 584x322 sha=a5f5725993c5
-  + Olight Baldr S Rail Mounted Light 800 Lumens w/B — 101706b 957x657 sha=6b8d80f85388
-  + ADE Advanced Optics RD3-028 Ares Pro Motion Awak — 46006b 900x641 sha=b4204610dd6a
-  + ADE Advanced Optics RD3-009-2 Waterproof Red Dot — 107299b 692x443 sha=22dc0492f0d7
-  + Pelican Storm iM2400 Case With Foam (Black) - $1 — 643398b 1500x1012 sha=9379ae515f94
-  + Kimber Mountain Ascent Peak Tan .243 Win 22" Bar — 13005b 745x124 sha=238518f9a6a4
-  + Browning BLR Lightweight Stainless .243 WIN 20"  — 47647b 527x508 sha=9ea47bd98dec
-  + Kimber Mountain Ascent 308 Win 22" Barrel 4rd Ri — 89946b 938x277 sha=7d0cf0c18335
-  ... 25/32  ok=24 fail=1
   x MAGNUM RESEARCH BFR 350 Legend 7.5" 6rd Revolver — image not downloadable
-  + Mec-Gar Beretta 92FS / M9 Magazine 9mm 18-Rounds — 18075b 656x656 sha=55f41ae4aa38
-  + Heckler and Koch VP9K A1 Magazine 9mm 15-Rounds  — 16694b 381x625 sha=abc88ae164be
   x KCI 30 Carbine Magazine 15-Rounder KCI-MZ025 (Bl — image not downloadable
   x Kel-Tec SUB-SDP, 9mm, 6.00" Threaded Barrel, 17  — image not downloadable
   x ATN ThOR 4 Smart HD Thermal Rifle Scope 4.5-18x, — image not downloadable
-  x Tasco World Class Rifle Scope 3-9x 1" Black - $5 — image not downloadable
 
-fixed 26, failed 6  (81% success)
-distinct images: 26 across 26 deals
+fixed 38, failed 6  (86% success)
+distinct images: 38 across 38 deals
 PASS — no image shared between products
