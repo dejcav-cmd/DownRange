@@ -1,0 +1,30 @@
+name: Dry Run Press Social
+on:
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: 'pressRelease slug (optional)'
+        required: false
+        default: 'springfield-armory-launches-model-2020-heatseeker-308-pistol-with-folding-strike'
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Dry run
+        env:
+          ADMIN_KEY: ${{ secrets.ADMIN_KEY }}
+          SLUG: ${{ github.event.inputs.slug }}
+        run: |
+          curl -sS -m 120 -H "x-admin-key: $ADMIN_KEY" "https://www.downrangeco.com/api/cron/press-social?dry=1&slug=$SLUG" -o scripts/press_social_dry.json -w "%{http_code}\n"
+          head -c 3000 scripts/press_social_dry.json
+      - name: Commit result
+        if: always()
+        run: |
+          git config user.name "dr-bot"; git config user.email "bot@downrangeco.com"
+          git add scripts/press_social_dry.json || true
+          git commit -m "chore: press social dry run" || true
+          git pull --rebase -q || true; git push || true
