@@ -87,7 +87,7 @@ export default async function LawsHub() {
       <PageHero img="/img/laws-hero.jpg" imgSm="/img/laws-hero-sm.jpg" pos="58% 55%" posSm="82% 50%"
         eyebrow="Second Amendment legal intelligence"
         title={<>Know the law. <span>Know your rights.</span></>}
-        sub="Federal bills, your state's gun laws, ATF rulemaking, and active SCOTUS cases. Updated continuously.">
+        sub="Federal bills, your state's gun laws, ATF rulemaking, and active SCOTUS cases.">
         <div className="hh-cta">
           <Link href="/laws/my-state" className="hh-btn hh-btn-main">My state</Link>
           <Link href="/laws/states" className="hh-btn">All 50 states</Link>

@@ -210,7 +210,7 @@ export default function RSSPageClient() {
             Subscribe to<br /><span style={{ color: '#C8922A' }}>DownRange</span>
           </h1>
           <p style={{ fontFamily: "'IBM Plex Mono',monospace", fontSize: 12, color: '#6b7280', maxWidth: 580, lineHeight: 1.9, margin: '0 0 32px' }}>
-            Every section has its own dedicated feed. Pull firearms news, legislation, new releases, giveaways, deals, videos, hunting content, competitions, or Canadian law directly into your RSS reader. Updated continuously — no paywalls, no tracking.
+            Every section has its own dedicated feed. Pull firearms news, legislation, new releases, giveaways, deals, videos, hunting content, competitions, or Canadian law directly into your RSS reader. No paywalls, no tracking.
           </p>
 
           <div style={{ display: 'flex', gap: 24, flexWrap: 'wrap', marginBottom: 32 }}>

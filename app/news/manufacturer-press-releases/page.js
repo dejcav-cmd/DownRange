@@ -26,7 +26,7 @@ export async function generateMetadata({ searchParams }) {
     robots: filtered ? { index: false, follow: true } : undefined,
     openGraph: { images:[{url:'https://www.downrangeco.com/og-default.png',width:1200,height:630,alt:'DownRange'}], 
       title: 'Manufacturer Press Releases — DownRange',
-      description: 'New product, corporate and industry announcements from the top US firearm makers, updated twice a week.',
+      description: 'New product, corporate and industry announcements from the top US firearm makers.',
       url: SITE + PRESS_BASE,
       type: 'website',
     },
@@ -84,7 +84,6 @@ export default async function PressReleasesPage({ searchParams }) {
         title={<>Manufacturer <span>press releases.</span></>}
         sub="Straight from the makers. New announcements from the major US firearm manufacturers, rewritten for readers and linked back to the original release.">
         <div className="pr-pills" style={{ marginBottom: 0 }}>
-          <span className="pr-pill pr-pill-live">● UPDATED TWICE WEEKLY</span>
           <span className="pr-pill"><b>{PRESS_SOURCES.length}</b> MANUFACTURERS TRACKED</span>
           {hasLive && <span className="pr-pill"><b>{facets.total}</b> RELEASES</span>}
           {facets.latest && <span className="pr-pill">LATEST {timeAgo(facets.latest).toUpperCase()}</span>}
