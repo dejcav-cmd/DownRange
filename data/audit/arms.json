@@ -1,0 +1,738 @@
+{
+ "Wilson Combat": {
+  "home": 200,
+  "host": "https://www.wilsoncombat.com",
+  "paths": {}
+ },
+ "Staccato": {
+  "home": 200,
+  "host": "https://www.staccato2011.com",
+  "paths": {}
+ },
+ "Nighthawk Custom": {
+  "home": 200,
+  "host": "https://www.nighthawkcustom.com",
+  "paths": {}
+ },
+ "Ed Brown": {
+  "home": 200,
+  "host": "https://www.edbrown.com",
+  "paths": {
+   "/feed/": {
+    "feed": true,
+    "items": 0,
+    "newest": ""
+   },
+   "/news/feed/": {
+    "feed": true,
+    "items": 0,
+    "newest": ""
+   },
+   "/blog/feed/": {
+    "feed": true,
+    "items": 0,
+    "newest": ""
+   },
+   "/rss": {
+    "feed": true,
+    "items": 0,
+    "newest": ""
+   }
+  }
+ },
+ "Cabot Guns": {
+  "home": 200,
+  "host": "https://www.cabotguns.com",
+  "paths": {
+   "/feed/": {
+    "feed": true,
+    "items": 1,
+    "newest": "Fri, 11 Jan 2019 03:02:01 +0000"
+   },
+   "/news/feed/": {
+    "feed": true,
+    "items": 0,
+    "newest": ""
+   },
+   "/blog/feed/": {
+    "feed": true,
+    "items": 1,
+    "newest": "Fri, 11 Jan 2019 03:02:01 +0000"
+   },
+   "/rss": {
+    "feed": true,
+    "items": 1,
+    "newest": "Fri, 11 Jan 2019 03:02:01 +0000"
+   }
+  }
+ },
+ "Radical Firearms": {
+  "home": 200,
+  "host": "https://www.radicalfirearms.com",
+  "paths": {
+   "/feed/": {
+    "feed": true,
+    "items": 0,
+    "newest": ""
+   },
+   "/rss": {
+    "feed": true,
+    "items": 0,
+    "newest": ""
+   }
+  }
+ },
+ "LWRC": {
+  "home": 200,
+  "host": "https://www.lwrci.com",
+  "paths": {}
+ },
+ "Knights Armament": {
+  "home": 200,
+  "host": "https://www.knightarmco.com",
+  "paths": {
+   "/news/": {
+    "links": 1,
+    "sample": [
+     "https://www.knightarmco.com/news/feed/"
+    ],
+    "dates2026": []
+   },
+   "/news": {
+    "links": 1,
+    "sample": [
+     "https://www.knightarmco.com/news/feed/"
+    ],
+    "dates2026": []
+   },
+   "/feed/": {
+    "feed": true,
+    "items": 0,
+    "newest": ""
+   },
+   "/news/feed/": {
+    "feed": true,
+    "items": 0,
+    "newest": ""
+   },
+   "/blog/feed/": {
+    "feed": true,
+    "items": 0,
+    "newest": ""
+   },
+   "/rss": {
+    "feed": true,
+    "items": 0,
+    "newest": ""
+   }
+  }
+ },
+ "BCM": {
+  "home": 200,
+  "host": "https://www.bravocompanyusa.com",
+  "paths": {
+   "/blog/": {
+    "links": 5,
+    "sample": [
+     "https://bravocompanyusa.com/blog/bcm-m4-upper-receiver-assembly/",
+     "https://bravocompanyusa.com/blog/run-and-gun-in-iraq-psd/"
+    ],
+    "dates2026": []
+   }
+  }
+ },
+ "Stag Arms": {
+  "home": 200,
+  "host": "https://www.stagarms.com",
+  "paths": {}
+ },
+ "Springfield": {
+  "home": 200,
+  "host": "https://www.springfield-armory.com",
+  "paths": {
+   "/press-releases/": {
+    "links": 19,
+    "sample": [
+     "https://www.springfield-armory.com/intel/press-releases/feed/",
+     "https://www.springfield-armory.com/intel/press-releases/page/10/"
+    ],
+    "dates2026": [
+     "December 3, 2026",
+     "December 1, 2026"
+    ]
+   },
+   "/feed/": {
+    "feed": true,
+    "items": 0,
+    "newest": ""
+   },
+   "/rss": {
+    "feed": true,
+    "items": 0,
+    "newest": ""
+   }
+  }
+ },
+ "Desert Tech": {
+  "home": 200,
+  "host": "https://www.deserttech.com",
+  "paths": {
+   "/blog/": {
+    "links": 18,
+    "sample": [
+     "/blog/behind-the-scenes-testing-the-qmag-53",
+     "/blog/category/guides"
+    ],
+    "dates2026": [
+     "2026-07-16",
+     "July 16, 2026"
+    ]
+   },
+   "/blog/feed/": {
+    "feed": true,
+    "items": 20,
+    "newest": "Thu, 16 Jul 2026 13:43:00 GMT"
+   }
+  }
+ },
+ "Accuracy International": {
+  "home": 200,
+  "host": "https://www.accuracyinternational.com",
+  "paths": {}
+ },
+ "Franchi USA": {
+  "home": 200,
+  "host": "https://www.franchiusa.com",
+  "paths": {}
+ },
+ "Stoeger": {
+  "home": 200,
+  "host": "https://www.stoegerindustries.com",
+  "paths": {}
+ },
+ "Tisas USA": {
+  "home": 403
+ },
+ "Rock Island Armory": {
+  "home": 200,
+  "host": "https://www.armscor.com",
+  "paths": {}
+ },
+ "Hi-Point": {
+  "home": 200,
+  "host": "https://www.hi-pointfirearms.com",
+  "paths": {
+   "/news/feed/": {
+    "links": 1,
+    "sample": [
+     "news/hi-point-firearms-news.php"
+    ],
+    "dates2026": []
+   }
+  }
+ },
+ "Century Arms": {
+  "home": 403
+ },
+ "Diamondback": {
+  "home": 200,
+  "host": "https://www.diamondbackfirearms.com",
+  "paths": {
+   "/blog/": {
+    "links": 10,
+    "sample": [
+     "https://diamondbackfirearms.com/blog/2026/06/25/",
+     "https://diamondbackfirearms.com/blog/2026/07/16/"
+    ],
+    "dates2026": [
+     "2026-07-08",
+     "2026-06-22"
+    ]
+   },
+   "/feed/": {
+    "feed": true,
+    "items": 5,
+    "newest": "Wed, 05 Aug 2026 17:23:20 +0000"
+   },
+   "/blog/feed/": {
+    "feed": true,
+    "items": 0,
+    "newest": ""
+   },
+   "/rss": {
+    "feed": true,
+    "items": 5,
+    "newest": "Wed, 05 Aug 2026 17:23:20 +0000"
+   }
+  }
+ },
+ "Zenith Firearms": {
+  "home": 200,
+  "host": "https://www.zenithfirearms.com",
+  "paths": {
+   "/blog/": {
+    "links": 3,
+    "sample": [
+     "https://zenithfirearms.com/blog/2/",
+     "https://zenithfirearms.com/blog/3/"
+    ],
+    "dates2026": [
+     "2026-05-26",
+     "2026-05-26"
+    ]
+   },
+   "/feed/": {
+    "feed": true,
+    "items": 12,
+    "newest": "Wed, 11 Nov 2026 05:50:16 +0000"
+   },
+   "/news/feed/": {
+    "feed": true,
+    "items": 0,
+    "newest": ""
+   },
+   "/blog/feed/": {
+    "feed": true,
+    "items": 0,
+    "newest": ""
+   },
+   "/rss": {
+    "feed": true,
+    "items": 12,
+    "newest": "Wed, 11 Nov 2026 05:50:16 +0000"
+   }
+  }
+ },
+ "Ithaca Gun": {
+  "home": 200,
+  "host": "https://www.ithacagun.com",
+  "paths": {
+   "/feed/": {
+    "feed": true,
+    "items": 0,
+    "newest": ""
+   },
+   "/news/feed/": {
+    "feed": true,
+    "items": 0,
+    "newest": ""
+   },
+   "/blog/feed/": {
+    "feed": true,
+    "items": 0,
+    "newest": ""
+   },
+   "/rss": {
+    "feed": true,
+    "items": 0,
+    "newest": ""
+   }
+  }
+ },
+ "Chiappa": {
+  "home": 403
+ },
+ "Taylor's & Co": {
+  "home": 200,
+  "host": "https://www.taylorsfirearms.com",
+  "paths": {
+   "/blog/": {
+    "links": 37,
+    "sample": [
+     "https://www.taylorsfirearms.com/blog/archive/2022-06",
+     "https://www.taylorsfirearms.com/blog/archive/2024-04"
+    ],
+    "dates2026": [
+     "January 01, 2026",
+     "January 01, 2026"
+    ]
+   }
+  }
+ },
+ "Uberti USA": {
+  "home": 403
+ },
+ "Cimarron": {
+  "home": 200,
+  "host": "https://www.cimarron-firearms.com",
+  "paths": {}
+ },
+ "Heritage Mfg": {
+  "home": 200,
+  "host": "https://www.heritagemfg.com",
+  "paths": {
+   "/feed/": {
+    "feed": true,
+    "items": 10,
+    "newest": "Fri, 24 Oct 2025 14:14:56 +0000"
+   },
+   "/rss": {
+    "feed": true,
+    "items": 10,
+    "newest": "Fri, 24 Oct 2025 14:14:56 +0000"
+   }
+  }
+ },
+ "North American Arms": {
+  "home": 522
+ },
+ "Standard Manufacturing": {
+  "home": 0
+ },
+ "Dan Wesson": {
+  "home": 403
+ },
+ "Rossi USA": {
+  "home": 200,
+  "host": "https://www.rossiusa.com",
+  "paths": {
+   "/feed/": {
+    "feed": true,
+    "items": 0,
+    "newest": ""
+   },
+   "/rss": {
+    "feed": true,
+    "items": 0,
+    "newest": ""
+   }
+  }
+ },
+ "Howa": {
+  "home": 200,
+  "host": "https://www.legacysports.com",
+  "paths": {
+   "/blog/": {
+    "links": 2,
+    "sample": [
+     "https://www.legacysports.com/blog/feed/",
+     "https://www.legacysports.com/blog/page/2/"
+    ],
+    "dates2026": [
+     "2026-12-03"
+    ]
+   },
+   "/feed/": {
+    "feed": true,
+    "items": 10,
+    "newest": "Sun, 19 Dec 2021 14:32:56 +0000"
+   },
+   "/blog/feed/": {
+    "feed": true,
+    "items": 0,
+    "newest": ""
+   },
+   "/rss": {
+    "feed": true,
+    "items": 10,
+    "newest": "Sun, 19 Dec 2021 14:32:56 +0000"
+   }
+  }
+ },
+ "Thompson/Center": {
+  "home": 200,
+  "host": "https://www.tcarms.com",
+  "paths": {
+   "/blog/": {
+    "links": 1,
+    "sample": [
+     "https://tcarms.com/category/blog/interview/"
+    ],
+    "dates2026": []
+   },
+   "/feed/": {
+    "feed": true,
+    "items": 8,
+    "newest": "Wed, 27 May 2026 17:20:03 +0000"
+   },
+   "/blog/feed/": {
+    "feed": true,
+    "items": 0,
+    "newest": ""
+   },
+   "/rss": {
+    "feed": true,
+    "items": 8,
+    "newest": "Wed, 27 May 2026 17:20:03 +0000"
+   }
+  }
+ },
+ "Anderson Manufacturing": {
+  "home": 403
+ },
+ "Aero Precision": {
+  "home": 200,
+  "host": "https://www.aeroprecisionusa.com",
+  "paths": {}
+ },
+ "PWS": {
+  "home": 0
+ },
+ "Q LLC": {
+  "home": 0
+ },
+ "Zastava USA": {
+  "home": 200,
+  "host": "https://www.zastavaarmsusa.com",
+  "paths": {
+   "/news/": {
+    "links": 3,
+    "sample": [
+     "https://zastavaarmsusa.com/news/page/10/",
+     "https://zastavaarmsusa.com/news/page/2/"
+    ],
+    "dates2026": [
+     "November 25, 2026",
+     "November 22, 2026"
+    ]
+   },
+   "/news": {
+    "links": 3,
+    "sample": [
+     "https://zastavaarmsusa.com/news/page/10/",
+     "https://zastavaarmsusa.com/news/page/2/"
+    ],
+    "dates2026": [
+     "November 25, 2026",
+     "November 22, 2026"
+    ]
+   },
+   "/feed/": {
+    "feed": true,
+    "items": 10,
+    "newest": "Wed, 25 Nov 2026 10:07:07 +0000"
+   },
+   "/news/feed/": {
+    "feed": true,
+    "items": 10,
+    "newest": "Wed, 25 Nov 2026 10:07:07 +0000"
+   },
+   "/blog/feed/": {
+    "feed": true,
+    "items": 0,
+    "newest": ""
+   },
+   "/rss": {
+    "feed": true,
+    "items": 10,
+    "newest": "Wed, 25 Nov 2026 10:07:07 +0000"
+   }
+  }
+ },
+ "IWI US": {
+  "home": 200,
+  "host": "https://www.iwi.us",
+  "paths": {
+   "/blog/": {
+    "links": 173,
+    "sample": [
+     "https://iwi.us/blog/300-yards-with-the-iwi-tavor-x95-shot-by-steve-fisher-and-tom-alibrando/",
+     "https://iwi.us/blog/all-about-bullpup-style-firearms/"
+    ],
+    "dates2026": []
+   },
+   "/feed/": {
+    "feed": true,
+    "items": 12,
+    "newest": "Mon, 06 Jan 2025 17:00:00 +0000"
+   },
+   "/blog/feed/": {
+    "feed": true,
+    "items": 0,
+    "newest": ""
+   },
+   "/rss": {
+    "feed": true,
+    "items": 12,
+    "newest": "Mon, 06 Jan 2025 17:00:00 +0000"
+   }
+  }
+ },
+ "EAA Corp": {
+  "home": 200,
+  "host": "https://www.eaacorp.com",
+  "paths": {
+   "/feed/": {
+    "feed": true,
+    "items": 12,
+    "newest": "Mon, 12 Oct 2026 12:12:18 +0000"
+   },
+   "/rss": {
+    "feed": true,
+    "items": 12,
+    "newest": "Mon, 12 Oct 2026 12:12:18 +0000"
+   }
+  }
+ },
+ "Steyr Arms": {
+  "home": 0
+ },
+ "Smith & Wesson IR": {
+  "home": 200,
+  "host": "https://ir.smith-wesson.com",
+  "paths": {}
+ },
+ "Sturm Ruger": {
+  "home": 200,
+  "host": "https://www.ruger.com",
+  "paths": {
+   "/rss": {
+    "links": 1,
+    "sample": [
+     "/rss/news.xml"
+    ],
+    "dates2026": []
+   }
+  }
+ },
+ "Savage": {
+  "home": 200,
+  "host": "https://www.savagearms.com",
+  "paths": {
+   "/news/": {
+    "links": 49,
+    "sample": [
+     "/news/accucan-ac350",
+     "/news/canadian-whitetail-tvs-dean-partridge-joins-team-savage"
+    ],
+    "dates2026": []
+   },
+   "/news": {
+    "links": 49,
+    "sample": [
+     "/news/accucan-ac350",
+     "/news/canadian-whitetail-tvs-dean-partridge-joins-team-savage"
+    ],
+    "dates2026": []
+   },
+   "/blog/": {
+    "links": 31,
+    "sample": [
+     "/blog/1",
+     "/blog/author/adam-berkelmans"
+    ],
+    "dates2026": []
+   },
+   "/blog/feed/": {
+    "links": 29,
+    "sample": [
+     "/blog/2",
+     "/blog/author/adam-berkelmans"
+    ],
+    "dates2026": []
+   }
+  }
+ },
+ "Bergara": {
+  "home": 200,
+  "host": "https://www.bergara.online",
+  "paths": {
+   "/media/": {
+    "links": 2,
+    "sample": [
+     "https://www.bergara.online/us/media/events/",
+     "https://www.bergara.online/us/media/events/nra-show/"
+    ],
+    "dates2026": []
+   },
+   "/blog/": {
+    "links": 2,
+    "sample": [
+     "https://www.bergara.online/us/blog/2024-bergara-academy-youtuber-showcase/",
+     "https://www.bergara.online/us/blog/important-safety-notice-high-pressure-non-standard-ammunition-compatibility/"
+    ],
+    "dates2026": []
+   },
+   "/blog/feed/": {
+    "links": 2,
+    "sample": [
+     "https://www.bergara.online/us/blog/2024-bergara-academy-youtuber-showcase/",
+     "https://www.bergara.online/us/blog/important-safety-notice-high-pressure-non-standard-ammunition-compatibility/"
+    ],
+    "dates2026": []
+   }
+  }
+ },
+ "Ruger Marlin": {
+  "home": 200,
+  "host": "https://www.marlinfirearms.com",
+  "paths": {}
+ },
+ "Mossberg": {
+  "home": 403
+ },
+ "Sig": {
+  "home": 403
+ },
+ "American Tactical": {
+  "home": 202
+ },
+ "Lone Star Arms": {
+  "home": 200,
+  "host": "https://www.lonestararms.com",
+  "paths": {}
+ },
+ "Sharps Bros": {
+  "home": 200,
+  "host": "https://www.sharpsbros.com",
+  "paths": {
+   "/blog/": {
+    "links": 25,
+    "sample": [
+     "//pinterest.com/pin/create/button/?url=https://sharpsbros.com/blog/another-preview-of-heatseeker/&amp;media=[object Object]&amp;description=Another preview of Heatseeker",
+     "//pinterest.com/pin/create/button/?url=https://sharpsbros.com/blog/release-of-the-gen2-jack9/&amp;media=[object Object]&amp;description=Release of the Gen2 Jack9"
+    ],
+    "dates2026": [
+     "2026-12-03"
+    ]
+   }
+  }
+ },
+ "Sauer USA": {
+  "home": 0
+ },
+ "Mauser": {
+  "home": 200,
+  "host": "https://www.mauser.com",
+  "paths": {}
+ },
+ "Christensen": {
+  "home": 200,
+  "host": "https://www.christensenarms.com",
+  "paths": {
+   "/blog/": {
+    "links": 9,
+    "sample": [
+     "https://christensenarms.com/blog/best-lightweight-hunting-rifle-ridgeline-fft-vs-mesa-fft/",
+     "https://christensenarms.com/blog/black-friday-component-sale/"
+    ],
+    "dates2026": [
+     "2026-08-18",
+     "2026-08-18"
+    ]
+   },
+   "/blog/feed/": {
+    "feed": true,
+    "items": 0,
+    "newest": ""
+   }
+  }
+ },
+ "Faxon": {
+  "home": 200,
+  "host": "https://www.faxonfirearms.com",
+  "paths": {
+   "/blog/": {
+    "links": 6,
+    "sample": [
+     "https://faxonfirearms.com/blog/faxon-duty-series-barrels-explained/",
+     "https://faxonfirearms.com/blog/faxon-firearms-is-hiring-cnc-machinist-and-machine-operator-jobs-in-fairfield-ohio/"
+    ],
+    "dates2026": [
+     "2026-09-30",
+     "2026-10-01"
+    ]
+   }
+  }
+ }
+}
