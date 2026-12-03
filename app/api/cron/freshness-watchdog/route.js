@@ -23,7 +23,6 @@ const CHECKS = [
   { type: 'legalCase',     label: '2A Radar (legal cases)',    maxDays: 10, field: '_updatedAt' },
   { type: 'blogPost',      label: 'Blog',                      maxDays: 7,  field: '_createdAt' },
   { type: 'pressRelease',  label: 'Manufacturer press releases', maxDays: 10, field: '_createdAt' },
-  { type: 'firearmRelease',label: 'Gun releases (/guns)',      maxDays: 45, field: '_createdAt' },
   { type: 'stateProfile',  label: 'State law profiles',        maxDays: 14, field: '_updatedAt' },
   { type: 'canadaContent', label: 'Canada page',               maxDays: 10, field: '_createdAt' },
   { type: 'brazilContent', label: 'Brazil page',               maxDays: 10, field: '_createdAt' },
