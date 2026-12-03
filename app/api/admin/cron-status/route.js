@@ -32,7 +32,7 @@ const ALL_JOBS = [
   // ccw-update removed from monitoring (Gun Releases section retired)
   // (commit 1e27b7a). Never in vercel.json. Its own auth check doesn't accept
   // x-vercel-cron or CRON_SECRET — admin-key only — so it couldn't be cron-invoked anyway.
-  { id:'press-releases',   path:'/api/cron/press-releases',         schedule:'30 5 * * *',      label:'Manufacturer Press Releases', group:'Content', icon:'🏭', critical:false, desc:'Daily: pulls new releases from 30 manufacturers, rewrites each as a DownRange article (real photos only)' },
+  { id:'press-releases',   path:'/api/cron/press-releases',         schedule:'30 5 * * 1,3,5',      label:'Manufacturer Press Releases', group:'Content', icon:'🏭', critical:false, desc:'Mon/Wed/Fri: pulls new releases from 30 manufacturers, rewrites each as a DownRange article (real photos only)' },
   { id:'press-social',     path:'/api/cron/press-social',         schedule:'*/30 13-22 * * 1-5', label:'Press Release Social', group:'Content', icon:'📣', critical:false, desc:'Weekdays 9-5 ET: posts each new manufacturer press release to Bluesky, X, Facebook, Instagram with the brand tagged (one per run)' },
   { id:'carry-insurance',  path:'/api/cron/carry-insurance',        schedule:'0 6 * * 1',         label:'Carry Insurance Update',   group:'Content', icon:'🛡', critical:false, desc:'Updates carry insurance comparison data every Monday 6am UTC' },
   { id:'sitemap',          path:'/api/cron/sitemap',                schedule:'0 2 * * *',         label:'Sitemap Generator',        group:'System',  icon:'🗺', critical:false, desc:'Regenerates sitemap.xml daily at 2am UTC' },
