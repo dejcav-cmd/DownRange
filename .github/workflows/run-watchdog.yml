@@ -1,0 +1,24 @@
+name: Run freshness watchdog once
+on:
+  push:
+    paths: ['.github/workflows/run-watchdog.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          ADMIN_KEY: ${{ secrets.ADMIN_KEY }}
+        run: |
+          mkdir -p data/audit
+          curl -sS -m 90 -H "x-admin-key: $ADMIN_KEY" https://www.downrangeco.com/api/cron/freshness-watchdog -o data/audit/watchdog.json || true
+          cat data/audit/watchdog.json
+      - if: always()
+        run: |
+          git config user.name dr-bot; git config user.email bot@downrangeco.com
+          git add data/audit/watchdog.json || true
+          git commit -m "chore: watchdog run" || true
+          git pull --rebase -q || true; git push || true
