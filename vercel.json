@@ -158,7 +158,7 @@
     },
     {
       "path": "/api/cron/press-releases",
-      "schedule": "30 5 * * 1,3,5"
+      "schedule": "45 12 * * 1,3,5"
     },
     {
       "path": "/api/cron/press-social",
