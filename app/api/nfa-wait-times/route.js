@@ -74,6 +74,15 @@ const FORM_LABELS = [
   'Form 5', 'Form 7', 'Form 9', 'Form 10', 'Form 20',
 ]
 
+// Parse one eForms/Paper cell: "5 days", "-", or the legacy "**eForms****57 days".
+function parseDays(cell) {
+  const hadLabel = /eForms|Paper/i.test(cell)
+  const c = cell.replace(/\*+/g, ' ').replace(/\b(eForms|Paper)\b/gi, '').trim()
+  if (/^[-–—]$/.test(c)) return { ok: true, val: null }
+  const m = c.match(hadLabel ? /^(\d+)(?:\s*days?)?$/i : /^(\d+)\s*days?$/i)
+  return m ? { ok: true, val: parseInt(m[1]) } : { ok: false }
+}
+
 async function scrapeATF() {
   try {
     let res = await fetch('https://r.jina.ai/' + ATF_URL, {
@@ -93,32 +102,43 @@ async function scrapeATF() {
     const reportMonth = period ? period[1] : ''
 
     const forms = []
+    const seen = new Set()
     const lines = md.split('\n')
-    const dataLines = lines.filter(ln => ln.trim().startsWith('|') && /\*\*Form\s/.test(ln))
-    for (const ln of dataLines) {
-      const matchedLabel = FORM_LABELS.find(label => new RegExp('\\*\\*' + label.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\*\\*').test(ln))
-      if (!matchedLabel) continue
-      const eformM = ln.match(/eForms\*+\s*(-|\d+)/)
-      const paperM = ln.match(/Paper\*+\s*(-|\d+)/)
-      const eform = (!eformM || eformM[1] === '-') ? null : parseInt(eformM[1])
-      const paper = (!paperM || paperM[1] === '-') ? null : parseInt(paperM[1])
-      const f = buildForm(matchedLabel, eform, paper)
-      if (f) forms.push(f)
+    // Structural cell parse. Handles both ATF layouts seen so far:
+    //   old: | **Form 1** | ... | **eForms****57 days | **Paper****38 days |
+    //   new (Oct 2026 redesign): | **Form 1** | Name | Office | 5 days | 14 days |
+    // The last two cells are always eForms then Paper. The "Processed
+    // Year-to-Date" table also has **Form N** rows, but its cells are
+    // comma-formatted counts, which parseDays rejects, so they are skipped.
+    for (const ln of lines) {
+      if (!ln.trim().startsWith('|') || !/\*\*Form\s/.test(ln)) continue
+      const cells = ln.split('|').map(c => c.trim()).filter(c => c !== '')
+      if (cells.length < 3) continue
+      const label = FORM_LABELS.find(l => l.toLowerCase() === cells[0].replace(/\*+/g, '').trim().toLowerCase())
+      if (!label || seen.has(label)) continue
+      const eformC = parseDays(cells[cells.length - 2])
+      const paperC = parseDays(cells[cells.length - 1])
+      if (!eformC.ok || !paperC.ok) continue
+      const f = buildForm(label, eformC.val, paperC.val)
+      if (f) { forms.push(f); seen.add(label) }
     }
 
     // Parse headline stats — tolerate the repeated bold-label prefix and
     // trailing " day"/"days" suffix that Jina's markdown conversion adds.
-    const stats = { ...BASE_STATS }
+    // Live scrape: never back-fill headline stats with the hardcoded baseline —
+    // that showed July numbers under a newer report month. Missing stats stay
+    // null and the UI hides those tiles.
+    const stats = { reportMonth: null, silencerAppsReceived: null, totalNfaReceived: null, nfaFinalized: null, medianEForm4: null, silencersRegistered: null, sbrRegistered: null }
     const grab = (labelPattern) => {
       const m = md.match(new RegExp(labelPattern + '\\s*\\|[^|\\n]*?(\\d+(?:,\\d{3})*)(?:\\s*days?)?\\s*\\|', 'i'))
       return m ? parseInt(m[1].replace(/,/g, '')) : null
     }
-    stats.totalNfaReceived    = grab('Total number of NFA applications received') ?? stats.totalNfaReceived
-    stats.silencerAppsReceived = grab('Total number of Form 4 silencer applications received') ?? stats.silencerAppsReceived
-    stats.nfaFinalized        = grab('Total number of NFA applications finalized') ?? stats.nfaFinalized
-    stats.medianEForm4        = grab('Median processing times for individual eForm 4 applications') ?? stats.medianEForm4
-    stats.silencersRegistered = grab('\\bSilencers\\b') ?? stats.silencersRegistered
-    stats.sbrRegistered       = grab('Short-Barreled Rifles') ?? stats.sbrRegistered
+    stats.totalNfaReceived    = grab('Total number of NFA applications received')
+    stats.silencerAppsReceived = grab('Total number of Form 4 silencer applications received')
+    stats.nfaFinalized        = grab('Total number of NFA applications finalized')
+    stats.medianEForm4        = grab('Median processing times for individual eForm 4 applications')
+    stats.silencersRegistered = grab('\\bSilencers\\b')
+    stats.sbrRegistered       = grab('Short-Barreled Rifles')
     if (reportMonth) stats.reportMonth = reportMonth
 
     if (forms.length < 3) throw new Error(`Only parsed ${forms.length} forms`)
@@ -210,12 +230,14 @@ async function doScrapeAndSave(t0) {
 
   // Prefer freshly scraped ATF data; otherwise use the accurate baseline
   const result = (scraped && scraped.forms.length >= 3)
-    ? { forms: scraped.forms, reportMonth: scraped.reportMonth || baseline.reportMonth, stats: { ...baseline.stats, ...scraped.stats }, official: true, url: ATF_URL, source: 'atf.gov' }
+    ? { forms: scraped.forms, reportMonth: scraped.reportMonth || baseline.reportMonth, stats: scraped.stats, official: true, url: ATF_URL, source: 'atf.gov' }
     : { ...baseline, source: 'atf.gov-baseline' }
 
-  // Compute trends vs previous snapshot
+  // Compute trends vs previous snapshot, and carry forward any form ATF no
+  // longer publishes (the Oct 2026 redesign trimmed the table to Forms 1, 4, 7).
+  // Carried forms are labeled with the month they were last reported.
   try {
-    const prev = await sanity.fetch(`*[_type == "nfaWaitTime"] | order(fetchedAt desc) [0] { forms }`)
+    const prev = await sanity.fetch(`*[_type == "nfaWaitTime"] | order(fetchedAt desc) [0] { reportMonth, forms }`)
     if (prev?.forms) {
       const prevMap = Object.fromEntries(prev.forms.map(f => [f.formType, f.avgDays]))
       result.forms = result.forms.map(f => {
@@ -224,6 +246,16 @@ async function doScrapeAndSave(t0) {
         const delta = f.avgDays - prevDays
         return { ...f, trend: delta > 3 ? 'up' : delta < -3 ? 'down' : 'stable', prevDays, delta: Math.abs(delta) }
       })
+      if (result.source === 'atf.gov') {
+        const have = new Set(result.forms.map(f => f.formType))
+        for (const f of prev.forms) {
+          if (have.has(f.formType)) continue
+          const asOf = f.asOf || prev.reportMonth || ''
+          const base = (f.note || '').replace(/ — last reported .*$/, '')
+          result.forms.push({ ...f, trend: 'stable', carriedForward: true, asOf,
+            note: `${base} — last reported ${asOf}; ATF no longer lists this form in its published table` })
+        }
+      }
     }
   } catch {}
 
