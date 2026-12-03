@@ -141,7 +141,12 @@ async function scrapeATF() {
     stats.sbrRegistered       = grab('Short-Barreled Rifles')
     if (reportMonth) stats.reportMonth = reportMonth
 
-    if (forms.length < 3) throw new Error(`Only parsed ${forms.length} forms`)
+    if (forms.length < 3) {
+      // Diagnostic: show what the fetched page actually looks like so a layout change is debuggable from the logs
+      const sample = lines.filter(l => /Form\s?(1|4|7)\b/.test(l)).slice(0, 6).map(l => l.slice(0, 260))
+      console.error('[NFA] parse diag', JSON.stringify({ via: res.url, len: md.length, head: md.slice(0, 160), sample }))
+      throw new Error(`Only parsed ${forms.length} forms`)
+    }
     return { forms, reportMonth, stats, source: 'atf.gov', official: true, url: ATF_URL }
   } catch (e) {
     console.error('[NFA] ATF scrape failed:', e.message)
