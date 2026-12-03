@@ -1,0 +1,109 @@
+{
+ "SIG Sauer": {
+  "status": 403,
+  "len": 25,
+  "body": "HTTP Error 403: Forbidden",
+  "sitemap": 403
+ },
+ "Taurus": {
+  "status": 520,
+  "len": 22,
+  "body": "HTTP Error 520: <none>",
+  "sitemap": 520
+ },
+ "Remington": {
+  "status": 200,
+  "len": 114924,
+  "hint_links": 10,
+  "sample": [
+   "https://www.remington.com/news",
+   "https://www.remington.com/news",
+   "https://www.remington.com/news?q=newsCategories&amp;start=12&amp;sz=12&amp;page=2"
+  ],
+  "js_shell": false,
+  "title": "News | Remington Ammo",
+  "feeds": [],
+  "sitemap": 404
+ },
+ "Heckler & Koch": {
+  "status": 403,
+  "len": 25,
+  "body": "HTTP Error 403: Forbidden",
+  "sitemap": 403
+ },
+ "Beretta USA": {
+  "status": 200,
+  "len": 347528,
+  "hint_links": 28,
+  "sample": [
+   "https://www.beretta.com/en-us/blog",
+   "https://www.beretta.com/de-de/blog",
+   "https://www.beretta.com/it-it/blog"
+  ],
+  "js_shell": false,
+  "title": "Blog",
+  "feeds": [],
+  "sitemap": 200
+ },
+ "Colt": {
+  "status": 200,
+  "len": 261071,
+  "hint_links": 2,
+  "sample": [
+   "https://www.colt.com/colt-news/",
+   "https://www.colt.com/colt-news/page/2/",
+   "https://www.colt.com/colt-news/page/2/"
+  ],
+  "js_shell": false,
+  "title": "Colt News &#8211; Colt\u2019s Manufacturing Company LLC",
+  "feeds": [
+   "https://www.colt.com/feed/",
+   "https://www.colt.com/comments/feed/"
+  ],
+  "sitemap": 200
+ },
+ "Walther Arms": {
+  "status": 404,
+  "len": 25,
+  "body": "HTTP Error 404: Not Found",
+  "sitemap": 404
+ },
+ "Canik": {
+  "status": 200,
+  "len": 166499,
+  "hint_links": 0,
+  "sample": [
+   "https://www.canik.com/blogs/news",
+   "https://www.canik.com/blogs/news",
+   "https://www.canik.com/blogs/news"
+  ],
+  "js_shell": false,
+  "title": "CANiK | News blog",
+  "feeds": [],
+  "sitemap": 200
+ },
+ "Benelli USA": {
+  "status": 200,
+  "len": 599970,
+  "hint_links": 2,
+  "sample": [
+   "https://www.benelliusa.com/resources/press-releases",
+   "/resources/press-releases",
+   "/resources/press-releases?page=1"
+  ],
+  "js_shell": false,
+  "title": "Press Releases | Benelli Shotguns and Rifles",
+  "feeds": [],
+  "sitemap": 200
+ },
+ "Tikka": {
+  "status": 200,
+  "len": 7186,
+  "hint_links": 0,
+  "sample": [],
+  "js_shell": true,
+  "title": "",
+  "feeds": [],
+  "sitemap": 200
+ }
+}
