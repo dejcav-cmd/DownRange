@@ -1,0 +1,25 @@
+name: Press releases diagnostic run
+on:
+  push:
+    paths: ['.github/workflows/run-press-diag.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          ADMIN_KEY: ${{ secrets.ADMIN_KEY }}
+        run: |
+          mkdir -p data/audit
+          curl -sS -m 320 -H "x-admin-key: $ADMIN_KEY" "https://www.downrangeco.com/api/cron/press-releases" -o data/audit/press.json || true
+          head -c 300 data/audit/press.json
+      - if: always()
+        run: |
+          git config user.name dr-bot; git config user.email bot@downrangeco.com
+          git add data/audit/press.json || true
+          git commit -m "chore: press diag" || true
+          git pull --rebase -q || true; git push || true
