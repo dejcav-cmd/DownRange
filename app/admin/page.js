@@ -593,7 +593,7 @@ function SystemAlertsPanel({ adminKey }) {
 // ── Inline: SEO panel ─────────────────────────────────────────────────────────
 function SEOPanel() {
   // Live check: fetches each page from this site and reads what Google would read. No hard-coded statuses.
-  const PAGES = ['/', '/news', '/blog', '/laws', '/laws/cases', '/guns', '/deals', '/ranges', '/ballistics', '/canada', '/brazil', '/video', '/news/manufacturer-press-releases']
+  const PAGES = ['/', '/news', '/blog', '/laws', '/laws/cases', '/deals', '/ranges', '/ballistics', '/canada', '/brazil', '/video', '/news/manufacturer-press-releases']
   const [rows, setRows] = useState([])
   const [busy, setBusy] = useState(false)
 

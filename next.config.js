@@ -48,6 +48,9 @@ const nextConfig = {
   },
   async redirects() {
     return [
+      // Gun Encyclopedia removed (Dec 2026)
+      { source: '/guns', destination: '/learn', permanent: true },
+      { source: '/guns/:path*', destination: '/learn', permanent: true },
       // Legacy laws tabs → new routes
       { source: '/laws', has: [{ type: 'query', key: 'tab', value: 'federal' }],   destination: '/laws/federal', permanent: true },
       // ?tab=state&state=OH → that state page (was landing on the generic table, flagged Soft 404)

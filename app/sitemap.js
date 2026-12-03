@@ -1,5 +1,4 @@
 import { createClient } from '@sanity/client'
-import { GUN_MODELS } from '../lib/gunData'
 import { SEED } from '../lib/legalRadar/seed'
 
 const sanity = createClient({
@@ -176,8 +175,6 @@ export default async function sitemap() {
 
     // Firearm encyclopedia — ranked in Google without ever being in the sitemap
     const gunUrls = [
-      { url: `${BASE}/guns`, priority: 0.7, changeFrequency: 'monthly' },
-      ...GUN_MODELS.map(m => ({ url: `${BASE}/guns/${m}`, priority: 0.6, changeFrequency: 'monthly' })),
     ]
 
     const intlUrls = [

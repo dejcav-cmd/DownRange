@@ -28,7 +28,6 @@ const ARTICLES = {
       { label: 'How to Get Your CCW License', href: '/learn/how-to-get-ccw-license' },
       { label: 'The Four Rules of Firearms Safety', href: '/learn/firearms-safety-four-rules' },
       { label: 'Safe Storage 101', href: '/learn/safe-storage-guide-beginners' },
-      { label: 'Gun Encyclopedia', href: '/guns' },
     ],
   },
   'how-to-get-ccw-license': {
