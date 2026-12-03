@@ -70,12 +70,16 @@ export async function GET(req) {
       })
     }
 
+    const parseAddr = (a) => {
+      const m = String(a || '').match(/,\s*([^,]+),\s*([A-Z]{2})\s+(\d{5})/)
+      return m ? { city: m[1].trim(), state: m[2], zip: m[3] } : { city: '', state: '', zip: '' }
+    }
     const dealers = (searchData.results || []).slice(0, 20).map(p => ({
       name:     p.name,
       address:  p.formatted_address || p.vicinity || '',
-      city:     (p.formatted_address || '').split(',')[1]?.trim() || '',
-      state:    (p.formatted_address || '').split(',')[2]?.trim()?.split(' ')[1] || '',
-      zip:      (p.formatted_address || '').match(/\b\d{5}\b/)?.[0] || '',
+      city:     parseAddr(p.formatted_address).city,
+      state:    parseAddr(p.formatted_address).state,
+      zip:      parseAddr(p.formatted_address).zip,
       type:     '01',
       license:  'Verify at atf.gov/firearms/listing-federal-firearms-licensees',
       phone:    p.formatted_phone_number || null,
@@ -88,7 +92,7 @@ export async function GET(req) {
       lng:      p.geometry?.location?.lng,
     }))
 
-    return Response.json({ dealers, location: locationName, lat, lng, total: dealers.length, mapsKey: apiKey })
+    return Response.json({ dealers, location: locationName, lat, lng, total: dealers.length, mapsKey: apiKey, source: 'places' })
 
   } catch (err) {
     return Response.json({ error: 'Search failed: ' + err.message }, { status: 500 })
