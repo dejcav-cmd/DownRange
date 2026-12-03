@@ -1,0 +1,16 @@
+name: Press Social Prep
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/press_social_prep.py
+        env:
+          SANITY_TOKEN: ${{ secrets.SANITY_TOKEN }}
+      - run: |
+          git config user.name "dr-bot"; git config user.email "bot@downrangeco.com"
+          git add scripts/press_social_prep_result.json; git commit -m "chore: press social prep" || true
+          git pull --rebase -q || true; git push || true
