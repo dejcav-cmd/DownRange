@@ -1,0 +1,20 @@
+name: Diag arms makers
+on:
+  push:
+    paths: ['.github/workflows/diag-arms.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: mkdir -p data/audit && python3 scripts/diag_arms.py
+      - if: always()
+        run: |
+          git config user.name dr-bot; git config user.email bot@downrangeco.com
+          git add data/audit/arms.json || true
+          git commit -m "chore: arms diag" || true
+          git pull --rebase -q || true; git push || true
