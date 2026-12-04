@@ -20,5 +20,14 @@
       1920,
       1440
     ]
+  },
+  "applied": {
+    "asset": "image-041017c6c9d16e10c40d435f0fbc030d592120b3-1920x1440-jpg",
+    "url": "https://cdn.sanity.io/images/vbnsqnkg/production/041017c6c9d16e10c40d435f0fbc030d592120b3-1920x1440.jpg",
+    "wh": [
+      1920,
+      1440
+    ],
+    "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Oblique_facade_1,_US_Supreme_Court.jpg?width=1600"
   }
 }
