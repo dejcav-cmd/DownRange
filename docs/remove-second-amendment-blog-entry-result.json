@@ -1,0 +1,15 @@
+{
+ "found": [
+  "blog-the-right-behind-every-right",
+  "drafts.blog-the-right-behind-every-right"
+ ],
+ "status": 200,
+ "body": {
+  "transactionId": "NK8fwzILsijQyp2ey6orjM",
+  "results": [
+   {
+    "operation": "delete"
+   }
+  ]
+ }
+}
