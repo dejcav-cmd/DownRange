@@ -92,12 +92,13 @@ export function Tilt({ children, className = '' }) {
 // tiny inline markup: **bold**  *italic*
 export function fmt(text) {
   const out = []
-  const re = /(\*\*[^*]+\*\*|\*[^*]+\*)/g
+  const re = /(\[[^\]]+\]\(\/[^)\s]*\)|\*\*[^*]+\*\*|\*[^*]+\*)/g
   let last = 0, m, k = 0
   while ((m = re.exec(text))) {
     if (m.index > last) out.push(text.slice(last, m.index))
     const t = m[0]
-    out.push(t.startsWith('**') ? <strong key={k++}>{t.slice(2, -2)}</strong> : <em key={k++}>{t.slice(1, -1)}</em>)
+    if (t.startsWith('[')) { const lm = /^\[([^\]]+)\]\((\/[^)\s]*)\)$/.exec(t); out.push(<a key={k++} href={lm[2]} style={{ color: 'var(--gold)', textDecoration: 'underline' }}>{lm[1]}</a>) }
+    else out.push(t.startsWith('**') ? <strong key={k++}>{t.slice(2, -2)}</strong> : <em key={k++}>{t.slice(1, -1)}</em>)
     last = m.index + t.length
   }
   if (last < text.length) out.push(text.slice(last))
