@@ -7,6 +7,7 @@ WANT=[
  ("madison","File:James Madison.jpg",900),
  ("mason","File:George Mason.jpg",900),
  ("henry","File:Patrick Henry Rothermel.jpg",1200),
+ ("billofrights","File:Bill of Rights Pg1of1 AC.jpg",2000),
 ]
 out={}
 for key,title,w in WANT:
