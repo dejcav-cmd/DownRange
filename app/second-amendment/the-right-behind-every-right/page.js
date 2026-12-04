@@ -61,6 +61,9 @@ export default async function Page() {
       <Masthead />
       <BreakingTicker alerts={alerts} />
       <Experience images={images} />
+      <div style={{ background:'var(--bg2)', borderTop:'1px solid var(--border)', padding:'28px 0', textAlign:'center' }}>
+        <a href="/2a-history" className="dr-btn-outline">Continue with the full 2A History series: 15 chapters, 1689 to today</a>
+      </div>
       <Footer />
     </>
   )

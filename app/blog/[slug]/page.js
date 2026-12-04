@@ -1,3 +1,4 @@
+import { CHAPTERS } from '../../../lib/history/chapters'
 import { notFound, redirect } from 'next/navigation'
 import Masthead        from '../../../components/layout/Masthead'
 import Footer          from '../../../components/layout/Footer'
@@ -94,6 +95,7 @@ export async function generateMetadata({ params }) {
 export default async function BlogArticlePage({ params }) {
   // Interactive long-reads live on their own page; the blog entry exists for listings/search
   if (params?.slug === 'the-right-behind-every-right') redirect('/second-amendment/the-right-behind-every-right')
+  if (CHAPTERS.some(c => c.n > 1 && c.slug === params?.slug)) redirect('/2a-history/' + params.slug)
   const allPosts = await getAllPosts().catch(() => BLOG_POSTS)
 
   // First try to get full post with body from Sanity directly (most reliable for body content)

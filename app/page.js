@@ -132,6 +132,18 @@ export default async function HomePage() {
         </div>
       </section>
 
+      {/* 2A HISTORY SERIES */}
+      <section style={{ padding:'44px 0', background:'var(--bg2)', borderBottom:'1px solid var(--border)' }}>
+        <div className="container" style={{ display:'flex', flexWrap:'wrap', gap:24, alignItems:'center', justifyContent:'space-between' }}>
+          <div style={{ flex:'1 1 420px' }}>
+            <div style={{ fontFamily:"'IBM Plex Mono',monospace", fontSize:11, letterSpacing:'0.14em', color:'var(--gold)', marginBottom:10 }}>NEW FREE SERIES &middot; A CHAPTER EVERY 3 DAYS</div>
+            <h2 style={{ fontFamily:"'Bebas Neue',cursive", fontSize:'clamp(2.2rem,5vw,3.4rem)', color:'var(--text)', lineHeight:0.95, letterSpacing:'0.02em', marginBottom:12 }}>2A History: <span style={{ color:'var(--gold)' }}>1689 to today</span></h2>
+            <p style={{ fontSize:14, color:'var(--text-muted)', lineHeight:1.7, maxWidth:560 }}>Fifteen fact-checked chapters on how the right to keep and bear arms was written, tested and fought over, ending with where it stands now and what you can do to protect it. Timelines, quizzes and both sides of every argument.</p>
+          </div>
+          <Link href="/2a-history" className="dr-btn-primary">Start the series</Link>
+        </div>
+      </section>
+
       {/* NEWSLETTER — honest */}
       <section style={{ padding:'48px 0', background:'var(--bg)', borderBottom:'1px solid var(--border)', position:'relative', overflow:'hidden' }}>
         <div style={{ position:'absolute', fontFamily:"'Bebas Neue',cursive", fontSize:'20vw', color:'rgba(200,146,42,0.03)', top:'50%', left:'50%', transform:'translate(-50%,-50%)', whiteSpace:'nowrap', pointerEvents:'none' }}>DOWNRANGE</div>

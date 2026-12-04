@@ -11,6 +11,7 @@ export const NAV = [
       { label: '🏭 Manufacturer Press Releases',   href: '/news/manufacturer-press-releases', desc: 'New announcements straight from the makers' },
     ]
   },
+  { label: '📚 2A History', href: '/2a-history' },
   { label: '💰 Deals', href: '/deals' },
   {
     label: '📜 Laws', href: '/laws',

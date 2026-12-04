@@ -10,10 +10,10 @@ export const revalidate = 300
 
 const DESC = 'A free education series on the history of the Second Amendment: English roots, the Revolution, the founders, Reconstruction, the 20th-century gun laws, Heller, Bruen and what is at stake today. A new chapter every three days.'
 export const metadata = {
-  title: '2A History: The Complete Story of the Second Amendment | DownRange',
+  title: '2A History: The Complete Story of the Second Amendment',
   description: DESC,
   alternates: { canonical: BASE + '/2a-history' },
-  openGraph: { type: 'website', url: BASE + '/2a-history', title: '2A History: From 1689 to Today | DownRange', description: DESC, images: [{ url: (getImg('hero') || {}).url }] },
+  openGraph: { type: 'website', url: BASE + '/2a-history', title: '2A History: From 1689 to Today', description: DESC, images: [{ url: (getImg('hero') || {}).url }] },
   twitter: { card: 'summary_large_image', title: '2A History: From 1689 to Today', description: DESC },
 }
 

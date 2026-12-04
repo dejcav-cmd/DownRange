@@ -29,7 +29,7 @@ export async function generateMetadata({ params }) {
   const hero = getImg(ch.hero)
   const url = urlOf(ch)
   return {
-    title: content.seoTitle || `${ch.title} | 2A History | DownRange`,
+    title: (content.seoTitle || `${ch.title} | 2A History`).replace(/\s*\|\s*DownRange\s*$/, ''),
     description: content.seoDesc || ch.dek,
     keywords: content.keywords,
     alternates: { canonical: url },

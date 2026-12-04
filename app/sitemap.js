@@ -1,3 +1,4 @@
+import { CHAPTERS, isReleased } from '../lib/history/chapters'
 import { createClient } from '@sanity/client'
 import { SEED } from '../lib/legalRadar/seed'
 
@@ -49,6 +50,7 @@ const STATIC_PAGES = [
   { url: `${BASE}/tools/ammo-cost`,      priority: 0.7,  changeFrequency: 'monthly' },
   { url: `${BASE}/second-amendment`,    priority: 0.8,  changeFrequency: 'monthly' },
   { url: `${BASE}/second-amendment/the-right-behind-every-right`, priority: 0.8, changeFrequency: 'monthly' },
+  { url: `${BASE}/2a-history`, priority: 0.9, changeFrequency: 'weekly' },
 
   // CCW / Carry tools — high-intent search queries
   { url: `${BASE}/carry-insurance`,     priority: 0.85, changeFrequency: 'monthly' },
@@ -184,10 +186,12 @@ export default async function sitemap() {
     ]
 
     // /news reflects the newest article; other static pages carry no lastmod rather than a fake one
+    const historyUrls = CHAPTERS.filter(c => c.n > 1 && isReleased(c, Date.now())).map(c => ({ url: `${BASE}/2a-history/${c.slug}`, priority: 0.8, changeFrequency: 'monthly', lastModified: new Date(c.releaseAt) }))
     const staticPages = STATIC_PAGES.map(p => p.url === `${BASE}/news` && latestNews ? { ...p, lastModified: d(latestNews) } : p)
 
     return [
       ...staticPages,
+      ...historyUrls,
       ...stateUrls,
       ...caseStateUrls,
       ...caseDetailUrls,
