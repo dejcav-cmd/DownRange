@@ -1,4 +1,4 @@
-import { notFound }    from 'next/navigation'
+import { notFound, redirect } from 'next/navigation'
 import Masthead        from '../../../components/layout/Masthead'
 import Footer          from '../../../components/layout/Footer'
 import BreakingTicker  from '../../../components/layout/BreakingTicker'
@@ -92,6 +92,8 @@ export async function generateMetadata({ params }) {
 }
 
 export default async function BlogArticlePage({ params }) {
+  // Interactive long-reads live on their own page; the blog entry exists for listings/search
+  if (params?.slug === 'the-right-behind-every-right') redirect('/second-amendment/the-right-behind-every-right')
   const allPosts = await getAllPosts().catch(() => BLOG_POSTS)
 
   // First try to get full post with body from Sanity directly (most reliable for body content)
