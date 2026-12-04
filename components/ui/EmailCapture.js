@@ -70,10 +70,10 @@ export default function EmailCapture({ variant = 'footer' }) {
     return (
       <div style={{ background: '#111318', border: '1px solid #C8922A40', padding: '20px', marginTop: '8px' }}>
         <div style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: '10px', color: '#C8922A', letterSpacing: '0.15em', fontWeight: 700, marginBottom: '8px' }}>
-          DOWNRANGE DAILY
+          THE DOWNRANGE BRIEFING
         </div>
         <div style={{ fontSize: '13px', color: '#9CA3AF', lineHeight: 1.5, marginBottom: '14px' }}>
-          Breaking 2A news direct to your inbox. Free, no spam.
+          Gun law changes and the best deals, in one free briefing. No spam.
         </div>
         {status === 'success' ? (
           <div style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: '11px', color: '#34D399' }}>✓ {msg}</div>
@@ -112,7 +112,7 @@ export default function EmailCapture({ variant = 'footer' }) {
           DOWNRANGE DAILY —
         </div>
         <div style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: '11px', color: '#6B7280', flex: 1, minWidth: '200px' }}>
-          Breaking 2A intel, CCW updates &amp; gear news. Free.
+          Gun law and deal updates, CCW updates &amp; gear news. Free.
         </div>
         {status === 'success' ? (
           <div style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: '12px', color: '#34D399' }}>✓ {msg}</div>
