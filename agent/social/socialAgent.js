@@ -104,11 +104,82 @@ function pickHashtags(category, platform) {
   return picked.join(' ')
 }
 
+
+// ── Length + SEO helpers (2026-12-04) ─────────────────────────────────────────
+// X counts every URL as 23 characters (t.co) and every emoji as 2. The old code
+// counted the full tracking URL (~110+ chars), which squeezed the summary down
+// to ~50 characters before a hard cut. These helpers measure the way X does,
+// and trim at a sentence/word boundary instead of chopping mid-word.
+function graphemes(str) {
+  try { return [...new Intl.Segmenter().segment(str)].map(x => x.segment) } catch { return [...str] }
+}
+function gLen(str) { return graphemes(str).length }
+function xWeight(str) {
+  let w = 0
+  const rest = String(str).replace(/https?:\/\/[^\s]+/g, () => { w += 23; return '' })
+  for (const g of graphemes(rest)) {
+    w += /\p{Extended_Pictographic}/u.test(g) || /[ᄀ-ᇿ⺀-퟿豈-﫿︰-﹏]/.test(g) ? 2 : 1
+  }
+  return w
+}
+function smartTrim(text, limit, weigh = gLen) {
+  const t = String(text).trim()
+  if (weigh(t) <= limit) return t
+  let out = ''
+  for (const g of graphemes(t)) { if (weigh(out + g) > limit - 1) break; out += g }
+  const sentence = out.match(/^[\s\S]*[.!?](?=\s|$)/)
+  if (sentence && weigh(sentence[0]) >= limit * 0.6) return sentence[0].trim()
+  out = out.replace(/\s+\S*$/, '').replace(/[,;:\-–—(\s]+$/, '')
+  return out + '…'
+}
+
+const STATE_NAMES = ['Alabama','Alaska','Arizona','Arkansas','California','Colorado','Connecticut','Delaware','Florida','Georgia','Hawaii','Idaho','Illinois','Indiana','Iowa','Kansas','Kentucky','Louisiana','Maine','Maryland','Massachusetts','Michigan','Minnesota','Mississippi','Missouri','Montana','Nebraska','Nevada','New Hampshire','New Jersey','New Mexico','New York','North Carolina','North Dakota','Ohio','Oklahoma','Oregon','Pennsylvania','Rhode Island','South Carolina','South Dakota','Tennessee','Texas','Utah','Vermont','Virginia','Washington','West Virginia','Wisconsin','Wyoming']
+
+function toTag(str) {
+  const t = String(str).replace(/[^A-Za-z0-9 ]+/g, ' ').trim().split(/\s+/).filter(Boolean)
+    .map(w => w[0].toUpperCase() + w.slice(1)).join('')
+  return t.length >= 3 && t.length <= 22 && /^[A-Za-z]/.test(t) ? '#' + t : null
+}
+
+// Specific, searchable tags derived from the article itself (state, court, agency,
+// topic, the article's own keywords) — these are what people actually search.
+function topicalTags(article) {
+  const text = `${article.title || ''} ${article.summary || article.excerpt || ''}`
+  const out = []
+  const st = STATE_NAMES.find(n => new RegExp(`\\b${n}\\b`, 'i').test(text))
+  if (st) out.push('#' + st.replace(/\s+/g, ''))
+  if (/supreme court|scotus/i.test(text)) out.push('#SCOTUS')
+  if (/\bATF\b/.test(text)) out.push('#ATF')
+  if (/concealed carry|\bccw\b|reciprocity|permit/i.test(text)) out.push('#ConcealedCarry')
+  if (/\bnfa\b|suppressor|short[- ]?barrel/i.test(text)) out.push('#NFA')
+  if (/ar-15|assault weapon|semi-?auto/i.test(text)) out.push('#AR15')
+  if (/appeals court|circuit court|\bcircuit\b/i.test(text)) out.push('#AppealsCourt')
+  for (const tg of (Array.isArray(article.tags) ? article.tags : []).slice(0, 4)) { const h = toTag(tg); if (h) out.push(h) }
+  return [...new Set(out)]
+}
+
+// Priority: 2 topical SEO tags, then #2A #SecondAmendment, then brand, then the rest.
+function buildTags(article, { maxCount = 5, maxChars = 80 } = {}) {
+  const pool = HASHTAG_POOLS[(article.category || '').toLowerCase()] || HASHTAG_POOLS.default
+  const top = topicalTags(article)
+  const ordered = [...top.slice(0, 2), '#2A', '#SecondAmendment', '#DownRange', ...top.slice(2), ...pool]
+  const picked = []
+  for (const tag of [...new Set(ordered)]) {
+    if (picked.length >= maxCount) break
+    if ([...picked, tag].join(' ').length > maxChars) continue
+    picked.push(tag)
+  }
+  return picked.join(' ')
+}
+
 // Per-platform writing instructions — what the AI must produce
 const PLATFORM_PROMPTS = {
   twitter: `TWITTER POST RULES (STRICT):
-- Total copy budget: 200 characters MAX (NOT counting the URL or hashtags we add)
-- COUNT EVERY CHARACTER. Stay under 200.
+- Copy budget: {{BUDGET}} characters (the URL and hashtags are already accounted for)
+- USE THE WHOLE BUDGET: write between 90% and 100% of {{BUDGET}} characters. A short post wastes space readers could use.
+- Give readers a real glimpse of the article: the specific development (who, what, where, which court/agency/number) AND why it matters, in 2-3 complete sentences
+- Work the key search terms in naturally (state, court, law/rule name, firearm type) so the post ranks in X search
+- Never end mid-sentence
 - Structure: [Hook line] [Key fact/what happened] [Why it matters to gun owners]
 - Lead with the most alarming or surprising fact — not the title
 - Write like a gun owner who's angry, informed, or excited — not a press release
@@ -121,8 +192,11 @@ const PLATFORM_PROMPTS = {
 - BAD: ending with "Read more at DownRange" — the footer handles that`,
 
   bluesky: `BLUESKY POST RULES:
-- Copy budget: 220 characters MAX for the body text (URL is appended separately)
-- No hashtags on Bluesky — they kill algorithmic reach
+- Copy budget: {{BUDGET}} characters (link and hashtags are already accounted for)
+- USE THE WHOLE BUDGET: write between 90% and 100% of {{BUDGET}} characters, in complete sentences, never ending mid-sentence
+- Give a real glimpse of the article: the specific development and why it matters
+- Work key search terms in naturally (state, court, law name)
+- DO NOT include hashtags — a few SEO hashtags are added automatically
 - Write like a knowledgeable gun owner talking to another gun owner
 - Lead with the specific development — state, ruling, number, company name
 - Include the key implication: what does this mean for carry rights / gun owners?
@@ -130,7 +204,7 @@ const PLATFORM_PROMPTS = {
 - DO NOT include the URL — added automatically`,
 
   threads: `THREADS POST RULES:
-- Copy budget: 430 characters MAX (not counting URL/hashtags)
+- Copy budget: {{BUDGET}} characters (not counting URL/hashtags). Use at least 90% of it, in complete sentences
 - Conversational tone — like you're telling a friend the news
 - 3-4 sentences: hook → what happened → context → question or reaction
 - End with a question or hot take to drive replies
@@ -138,7 +212,8 @@ const PLATFORM_PROMPTS = {
 - DO NOT include the URL or hashtags — added automatically`,
 
   facebook: `FACEBOOK POST RULES:
-- Copy budget: 450 characters MAX (not counting URL/hashtags)
+- Copy budget: {{BUDGET}} characters (not counting URL/hashtags). Use at least 90% of it, in complete sentences
+- Work key search terms in naturally (state, court, law name, firearm type)
 - More informative than other platforms — Facebook users want context
 - 3-5 sentences: lead with the news, explain the background, state the 2A impact
 - End with a question to drive comments ("What do you think?" / "Will you be affected?")
@@ -146,7 +221,8 @@ const PLATFORM_PROMPTS = {
 - DO NOT include the URL or hashtags — added automatically`,
 
   instagram: `INSTAGRAM CAPTION RULES:
-- Copy budget: 350 characters MAX for the main caption (not counting hashtags)
+- Copy budget: {{BUDGET}} characters for the main caption (not counting hashtags). Use at least 90% of it
+- Work key search terms in naturally (state, court, law name, firearm type)
 - The first ~125 characters are what shows before "more" gets tapped — put the hook there
 - Punchy, visual, scannable — short paragraphs/line breaks, not a wall of text
 - Lead with the most striking fact, then 2-3 sentences of context and 2A impact
@@ -177,9 +253,8 @@ async function generateCopy(article, platform, contentType) {
   const url    = `https://downrangeco.com/${urlPath}/${slugStr}?${utm}`
   // Instagram: hashtags go in first comment (not caption) — caption stays clean
   // All other platforms with tag support: hashtags appended to post body
-  const tags   = ['twitter','threads','facebook'].includes(platform)
-    ? '\n' + pickHashtags(article.category, platform) : ''
-  const budget = CHAR_BUDGETS[platform] || 200
+  const TAG_CFG = { twitter: { maxCount: 5, maxChars: 75 }, bluesky: { maxCount: 3, maxChars: 48 }, threads: { maxCount: 4, maxChars: 70 }, facebook: { maxCount: 6, maxChars: 110 } }
+  const tags   = TAG_CFG[platform] ? '\n' + buildTags(article, TAG_CFG[platform]) : ''
 
   // Build a rich article brief for the AI — the more context, the better the copy
   const summary = article.summary || article.excerpt || ''
@@ -196,7 +271,37 @@ async function generateCopy(article, platform, contentType) {
     article.urgencyScore >= 8 ? `URGENCY: HIGH (${article.urgencyScore}/10) — treat as breaking` : '',
   ].filter(Boolean).join('\n')
 
-  const instructions = PLATFORM_PROMPTS[platform] || PLATFORM_PROMPTS.twitter
+  const sourceLabel = article.source && !['DownRange','downrangeco.com'].includes(article.source)
+    ? ` (via ${article.source})`
+    : ''
+  // Instagram doesn't render URLs as clickable links in captions — showing
+  // a dead-looking raw link just reads as broken. Reverted back to pointing
+  // readers to the bio link instead (2026-08-28, DJ request after testing).
+  // Instagram hashtags are posted as a first comment (see postInstagram) —
+  // the caption stays clean so the hook shows fully before "more" is tapped.
+  // Bluesky counts the full URL against its 300 limit, so show a short link label and
+  // attach the real (tracked) URL as a link facet in postBluesky. X wraps any URL to 23.
+  const bskyDisplay = `downrangeco.com/${urlPath}/${slugStr.slice(0, 22)}\u2026`
+  if (platform === 'bluesky') article.__bskyLink = { display: bskyDisplay, uri: url }
+  const suffix = platform === 'instagram'
+    ? `\n\n📖 Full story — link in bio${sourceLabel}`
+    : platform === 'twitter'
+      ? `\n\n🔗 ${url}${tags}`
+      : platform === 'bluesky'
+        ? `\n\n🔗 ${bskyDisplay}${tags}`
+        : `\n\nFull article: ${url}${sourceLabel}${tags}`
+
+  // Body budget = what is left after the footer, measured the way each platform counts.
+  const weigh = platform === 'twitter' ? xWeight : gLen
+  const bodyBudget = platform === 'twitter'  ? 279 - xWeight(suffix)
+                   : platform === 'bluesky'  ? 298 - gLen(suffix)
+                   : platform === 'threads'  ? 490 - gLen(suffix)
+                   : platform === 'facebook' ? 700
+                   : platform === 'instagram' ? 900
+                   : (CHAR_BUDGETS[platform] || 200)
+
+  const instructions = (PLATFORM_PROMPTS[platform] || PLATFORM_PROMPTS.twitter).replace(/\{\{BUDGET\}\}/g, String(bodyBudget))
+  const floor = Math.floor(bodyBudget * 0.9)
 
   // Editor-written copy (blogPost.socialCopy.<platform>) wins over AI generation
   const customCopy = (article.socialCopy && typeof article.socialCopy[platform] === 'string') ? article.socialCopy[platform].trim() : ''
@@ -208,10 +313,10 @@ ${brief}
 
 ${instructions}
 
-CHARACTER BUDGET REMINDER: ${budget} characters MAX for the copy body.
+CHARACTER BUDGET: write ${floor}-${bodyBudget} characters (emoji count as 2). Fill it with substance: the concrete facts from the article, then why it matters. Finish on a complete sentence.
 Write the post body now. Return ONLY the post text. No quotes, no preamble, no "Here's a post:".`,
     useCase: 'social',
-    maxTokens: 300,
+    maxTokens: platform === 'facebook' || platform === 'instagram' ? 500 : 300,
   })
 
   let body = raw
@@ -232,42 +337,8 @@ Write the post body now. Return ONLY the post text. No quotes, no preamble, no "
       .trim()
   }
 
-  // Grapheme-aware truncation
-  // For Bluesky: the 300 grapheme limit applies to the ENTIRE post including URL
-  // We must enforce this on the full assembled string, not just the body
-  // Footer: "Full article: <url>" on all platforms (clearly labels the portal link)
-  // Source attribution shown when article has a known external source
-  const sourceLabel = article.source && !['DownRange','downrangeco.com'].includes(article.source)
-    ? ` (via ${article.source})`
-    : ''
-  // Instagram doesn't render URLs as clickable links in captions — showing
-  // a dead-looking raw link just reads as broken. Reverted back to pointing
-  // readers to the bio link instead (2026-08-28, DJ request after testing).
-  // Instagram hashtags are posted as a first comment (see postInstagram) —
-  // the caption stays clean so the hook shows fully before "more" is tapped.
-  const suffix = platform === 'instagram'
-    ? `\n\n📖 Full story — link in bio${sourceLabel}`
-    : `\n\nFull article: ${url}${sourceLabel}${tags}`
-
-  if (typeof Intl !== 'undefined' && Intl.Segmenter) {
-    const segmenter = new Intl.Segmenter()
-    // Count graphemes in suffix to know how many body graphemes we can use
-    const suffixGraphemes = [...segmenter.segment(suffix)].length
-    // Bluesky: hard 300 grapheme limit on entire post (body + footer)
-    // Give 2 grapheme safety margin → 298 total; subtract suffix graphemes = body budget
-    const platformLimit = platform === 'bluesky' ? 298 : 
-                          platform === 'twitter'  ? 275 :  // 280 - 5 safety (t.co wraps URL)
-                          9999  // no hard grapheme limit for others
-    const bodyLimit = platformLimit - suffixGraphemes
-    const bodyGraphemes = [...segmenter.segment(body)].map(s => s.segment)
-    if (bodyGraphemes.length > bodyLimit) {
-      body = bodyGraphemes.slice(0, bodyLimit - 1).join('') + '…'
-    }
-  } else {
-    const suffixLen = suffix.length
-    const bodyLimit = budget - suffixLen
-    if (body.length > bodyLimit) body = body.slice(0, bodyLimit - 1) + '…'
-  }
+  // Trim only if the model overshot — at a sentence/word boundary, never mid-word.
+  body = smartTrim(body, bodyBudget, weigh)
 
   return `${body}${suffix}`
 }
@@ -347,6 +418,14 @@ async function postBluesky(content, imageUrl, article) {
     const start = enc2.encode(safeContent.slice(0, m2.index)).length
     const end   = enc2.encode(safeContent.slice(0, m2.index + m2[0].length)).length
     safeFacets.push({ index: { byteStart: start, byteEnd: end }, features: [{ $type: 'app.bsky.richtext.facet#link', uri: m2[0] }] })
+  }
+
+  // Short display link -> real tracked URL (set by generateCopy)
+  const bl = article?.__bskyLink
+  if (bl && safeContent.includes(bl.display)) {
+    const i = safeContent.indexOf(bl.display)
+    const st = enc2.encode(safeContent.slice(0, i)).length
+    safeFacets.push({ index: { byteStart: st, byteEnd: st + enc2.encode(bl.display).length }, features: [{ $type: 'app.bsky.richtext.facet#link', uri: bl.uri }] })
   }
 
   // Hashtag tag facets — enables Bluesky hashtag search/discovery
