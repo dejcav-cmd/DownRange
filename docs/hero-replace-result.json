@@ -1,0 +1,24 @@
+{
+  "candidates": [],
+  "article": {
+    "_id": "news-72962315737a05aa5cc056a948aa3b94",
+    "externalUrl": "https://gunsamerica.com/digest/supreme-court-ar-15-ban-cases-william-kirk/",
+    "hero": null,
+    "imageUrl": "https://cdn.sanity.io/images/vbnsqnkg/production/990ffe2de334cfcc14b59cc6691583a43be015f7-900x600.png",
+    "slug": {
+      "_type": "slug",
+      "current": "ar-15-bans-at-scotus-a-win-could-come-with-a-catch-729623"
+    },
+    "source": "GunsAmerica Digest",
+    "title": "SCOTUS Could Kill Two AR-15 Bans but Tighten the Test"
+  },
+  "pick": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oblique_facade_1,_US_Supreme_Court.jpg?width=1600",
+    "bytes": 561184,
+    "kind": "jpeg",
+    "wh": [
+      1920,
+      1440
+    ]
+  }
+}
