@@ -1,1 +1,152 @@
-{}
+{
+  "c02": {
+    "url": "https://cdn.sanity.io/images/vbnsqnkg/production/b20258b90244b4a52d5929a6de12064e8fc94732-3840x3139.jpg",
+    "w": 3840,
+    "h": 3139,
+    "license": "CC0",
+    "artist": "Rijksmuseum",
+    "source": "https://commons.wikimedia.org/wiki/File:Optocht_met_Willem_III_en_Mary_naar_de_kroning_in_Westminster_Abbey,_1689_The_Proceeding_to_the_Coronation_of_their_Majesties_King_William_and_Queen_Mary_from_Westmr._Hall_to_Westmr._Abby_11._Apr._1689_(titel_op_object),_RP-P-OB-82.661.jpg",
+    "bytes": 4364303,
+    "status": 200
+  },
+  "c03": {
+    "url": "https://cdn.sanity.io/images/vbnsqnkg/production/498b3c0bdcdd298d9e7964bab71b4810c2af2cbe-3840x2989.jpg",
+    "w": 3840,
+    "h": 2989,
+    "license": "Public domain",
+    "artist": "Amos Doolittle (engraver), Ralph Earl",
+    "source": "https://commons.wikimedia.org/wiki/File:Battle_of_Lexington_Detail.jpg",
+    "bytes": 3675514,
+    "status": 200
+  },
+  "c05": {
+    "url": "https://cdn.sanity.io/images/vbnsqnkg/production/2ff5dccb04ab1d9095d8a8448a6d2002951c3107-1920x3056.jpg",
+    "w": 1920,
+    "h": 3056,
+    "license": "CC BY 2.0",
+    "artist": "Yale Law Library",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Federalist_(1788).jpg",
+    "bytes": 1522775,
+    "status": 200
+  },
+  "c06": {
+    "url": "https://cdn.sanity.io/images/vbnsqnkg/production/77c1eec7a8b1aeb60e0ef794850ccfc8b4dad245-1920x2880.jpg",
+    "w": 1920,
+    "h": 2880,
+    "license": "Public domain",
+    "artist": "Thomas Nast",
+    "source": "https://commons.wikimedia.org/wiki/File:A_republican_form_of_government_and_no_domestic_violence.jpg",
+    "bytes": 2099636,
+    "status": 200
+  },
+  "c07": {
+    "url": "https://cdn.sanity.io/images/vbnsqnkg/production/80403bd0d67d6ea495358ce75e8100de0394a537-3667x2568.jpg",
+    "w": 3667,
+    "h": 2568,
+    "license": "Public domain",
+    "artist": "Waud, Alfred R. (Alfred Rudolph), 1828-1891, artist",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Freedmen's_Bureau_-_Drawn_by_A.R._Waud._LCCN92514996.jpg",
+    "bytes": 2464453,
+    "status": 200
+  },
+  "c08": {
+    "url": "https://cdn.sanity.io/images/vbnsqnkg/production/ca5b96b017386f6daa39a22f595d56ac0ea12909-1920x3124.jpg",
+    "w": 1920,
+    "h": 3124,
+    "license": "Public domain",
+    "artist": "FBI",
+    "source": "https://commons.wikimedia.org/wiki/File:John_Dillinger_mug_shot.jpg",
+    "bytes": 1258526,
+    "status": 200
+  },
+  "c08b": {
+    "url": "https://cdn.sanity.io/images/vbnsqnkg/production/78f6f71a393f58e34c2a871019e1409157bee9dd-500x335.jpg",
+    "w": 500,
+    "h": 335,
+    "license": "Public domain",
+    "artist": "Frank Wolfe",
+    "source": "https://commons.wikimedia.org/wiki/File:President_Johnson_signs_Gun_Control_Act_of_1968.jpg",
+    "bytes": 203506,
+    "status": 200
+  },
+  "c09": {
+    "url": "https://cdn.sanity.io/images/vbnsqnkg/production/c35b4cb0e8fa4c4a6c97520339dd9890d83d1a5b-1000x694.jpg",
+    "w": 1000,
+    "h": 694,
+    "license": "Public domain",
+    "artist": "White House photographer",
+    "source": "https://commons.wikimedia.org/wiki/File:JamesBrady_BillClinton.jpg",
+    "bytes": 93902,
+    "status": 200
+  },
+  "c09b": {
+    "url": "https://cdn.sanity.io/images/vbnsqnkg/production/9d239c11fd35cffb3c26da44d73440d105b9e1e7-3840x2656.jpg",
+    "w": 3840,
+    "h": 2656,
+    "license": "Public domain",
+    "artist": "President (1981-1989\u00a0: Reagan). White House Photographic Office. 1981-1989",
+    "source": "https://commons.wikimedia.org/wiki/File:President_Ronald_Reagan_During_The_Signing_Ceremony_for_S._49_The_Firearms_Owners'_Protection_Act_of_1986_with_Robert_Dole_Strom_Thurmond_James_Mcclure_Orrin_Hatch_James_Abdnor_Stev_-_DPLA_-_f8bc44edf7cd2df75b68c14e3abbc051.jpg",
+    "bytes": 1866039,
+    "status": 200
+  },
+  "c10": {
+    "url": "https://cdn.sanity.io/images/vbnsqnkg/production/ee371adc31a60b4414d15979e0a9cf52527eb92c-3840x2948.jpg",
+    "w": 3840,
+    "h": 2948,
+    "license": "Public domain",
+    "artist": "Carol M. Highsmith",
+    "source": "https://commons.wikimedia.org/wiki/File:U.S._Supreme_Court_building,_Washington,_D.C_LCCN2011631106.tif",
+    "bytes": 2115426,
+    "status": 200
+  },
+  "c11": {
+    "url": "https://cdn.sanity.io/images/vbnsqnkg/production/3c288718334ee65b32edbc0f6cf289e06f8c29e8-3840x2979.jpg",
+    "w": 3840,
+    "h": 2979,
+    "license": "Public domain",
+    "artist": "Carol M. Highsmith",
+    "source": "https://commons.wikimedia.org/wiki/File:U.S._Supreme_Court_building-m.jpg",
+    "bytes": 3973466,
+    "status": 200
+  },
+  "c12": {
+    "url": "https://cdn.sanity.io/images/vbnsqnkg/production/a958b9bb8acb77d70c85d2d6495998b1b106dfff-3840x2896.jpg",
+    "w": 3840,
+    "h": 2896,
+    "license": "Public domain",
+    "artist": "Carol M. Highsmith",
+    "source": "https://commons.wikimedia.org/wiki/File:Dome,_U.S._Capitol,_Washington,_D.C_LCCN2011633827.tif",
+    "bytes": 1439713,
+    "status": 200
+  },
+  "c13": {
+    "url": "https://cdn.sanity.io/images/vbnsqnkg/production/0bb5f6ec0f4d0055287382e6f628cf8a3604097f-3840x3043.jpg",
+    "w": 3840,
+    "h": 3043,
+    "license": "Public domain",
+    "artist": "Carol M. Highsmith",
+    "source": "https://commons.wikimedia.org/wiki/File:Washington_Monument,_Washington,_D.C_LCCN2011630604.tif",
+    "bytes": 2607683,
+    "status": 200
+  },
+  "c14": {
+    "url": "https://cdn.sanity.io/images/vbnsqnkg/production/4dce4e42fe2761c8c3ac26e39229b364f638ba75-3840x2829.jpg",
+    "w": 3840,
+    "h": 2829,
+    "license": "Public domain",
+    "artist": "Carol M. Highsmith",
+    "source": "https://commons.wikimedia.org/wiki/File:July_4th_fireworks,_Washington,_D.C._(LOC).jpg",
+    "bytes": 2258548,
+    "status": 200
+  },
+  "c15": {
+    "url": "https://cdn.sanity.io/images/vbnsqnkg/production/5d494a91c4ae048ceb8089a21084b5eab5069bec-1920x2952.jpg",
+    "w": 1920,
+    "h": 2952,
+    "license": "Public domain",
+    "artist": "Tichnor Bros. Inc., Boston, Mass.",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Minute_Man,_Concord,_Mass_(66007).jpg",
+    "bytes": 1733582,
+    "status": 200
+  }
+}
