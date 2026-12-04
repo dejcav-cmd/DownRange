@@ -1,0 +1,35 @@
+name: Discover SCOTUS AR-15 article
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/discover_scotus_ar15_article.py'
+      - '.github/workflows/discover-scotus-ar15.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests
+      - name: Discover
+        env:
+          SANITY_API_TOKEN: ${{ secrets.SANITY_TOKEN }}
+          FACEBOOK_PAGE_ACCESS_TOKEN: ${{ secrets.FACEBOOK_PAGE_ACCESS_TOKEN }}
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          ADMIN_KEY: ${{ secrets.ADMIN_KEY }}
+        run: python3 scripts/discover_scotus_ar15_article.py
+      - name: Commit result
+        run: |
+          git config user.email "dj@downrangeco.com"
+          git config user.name "DownRange Co. Team"
+          git add docs/scotus-ar15-discovery.json
+          git commit -m "chore: scotus ar-15 article discovery result" || exit 0
+          git pull --rebase -q && git push
