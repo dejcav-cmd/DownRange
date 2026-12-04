@@ -1,0 +1,33 @@
+name: Delete SCOTUS AR-15 Facebook post
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/delete_scotus_ar15_fb_post.py'
+      - '.github/workflows/delete-scotus-ar15-fb.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  delete:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests
+      - name: Delete
+        env:
+          SANITY_API_TOKEN: ${{ secrets.SANITY_TOKEN }}
+          FACEBOOK_PAGE_ACCESS_TOKEN: ${{ secrets.FACEBOOK_PAGE_ACCESS_TOKEN }}
+        run: python3 scripts/delete_scotus_ar15_fb_post.py
+      - name: Commit result
+        run: |
+          git config user.email "dj@downrangeco.com"
+          git config user.name "DownRange Co. Team"
+          git add docs/scotus-ar15-fb-delete-result.json
+          git commit -m "chore: scotus ar-15 fb delete result" || exit 0
+          git pull --rebase -q && git push
