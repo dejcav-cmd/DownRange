@@ -6,7 +6,7 @@ URL="https://www.downrangeco.com/second-amendment/the-right-behind-every-right"
 doc={"_id":"blog-the-right-behind-every-right","_type":"blogPost",
  "title":"The Right Behind Every Right: What the Second Amendment Means to America",
  "slug":{"_type":"slug","current":"the-right-behind-every-right"},
- "author":"DownRange Co. Intel Desk","category":"law",
+ "author":"DownRange Co. Intel Desk","category":"history",
  "excerpt":"An interactive long read: what the Founders meant, the original 1789 text and Madison's drafts, how the Second Amendment backs every other right, and what it means to you today.",
  "body":"<p>This is an interactive long read. <a href=\""+URL+"\">Open the full experience</a>.</p>",
  "imageUrl":img,"imageAlt":"The Founding Fathers","readTime":14,"status":"published","featured":True,

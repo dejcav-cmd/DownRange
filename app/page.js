@@ -3,7 +3,9 @@ import Masthead from '../components/layout/Masthead'
 import Footer from '../components/layout/Footer'
 import HomeStyles from '../components/home/HomeStyles'
 import HomeHero from '../components/home/HomeHero'
-import { NewsSection, DealsSection, PressSection, BlogSection } from '../components/home/HomeSections'
+import { NewsSection, DealsSection, PressSection, BlogSection, HistorySection } from '../components/home/HomeSections'
+import { CHAPTERS, hrefOf, isReleased } from '../lib/history/chapters'
+import { getImg } from '../lib/history/img'
 import Link from 'next/link'
 import { fetchArticles, client } from '../sanity/lib/client'
 import { getPressPage } from '../lib/pressData'
@@ -87,6 +89,18 @@ async function loadBlog() {
   })).filter(b => b.title)
 }
 
+// 2A History series: released chapters first (newest first), then the next upcoming ones
+function loadHistory() {
+  const now = Date.now()
+  const rows = CHAPTERS.map(c => {
+    const img = getImg(c.hero)
+    return { n: c.n, title: c.title, dek: c.dek, href: hrefOf(c), image: img && img.url, released: isReleased(c, now), releaseAt: c.releaseAt, readMin: c.readMin }
+  }).filter(r => r.image)
+  const out = rows.filter(r => r.released).reverse()
+  const next = rows.filter(r => !r.released).slice(0, 5)
+  return [...out, ...next]
+}
+
 const TOOLS = [
   { t:'Precision Calculator', h:'/ballistics' },
   { t:'Scope & Mil Tools',    h:'/tools/scope-tools' },
@@ -111,6 +125,7 @@ export default async function HomePage() {
       <DealsSection items={deals} />
       <PressSection items={press} />
       <BlogSection items={blog} />
+      <HistorySection items={loadHistory()} />
       <RadarSection items={radar} />
 
       <section style={{ background:'var(--bg2)', borderBottom:'1px solid var(--border)' }}>
@@ -129,18 +144,6 @@ export default async function HomePage() {
             <Link href="/tools" className="home-tools-h">Shooter tools</Link>
             {TOOLS.map(t => (<Link key={t.t} href={t.h} className="tool-chip">{t.t}</Link>))}
           </div>
-        </div>
-      </section>
-
-      {/* 2A HISTORY SERIES */}
-      <section style={{ padding:'44px 0', background:'var(--bg2)', borderBottom:'1px solid var(--border)' }}>
-        <div className="container" style={{ display:'flex', flexWrap:'wrap', gap:24, alignItems:'center', justifyContent:'space-between' }}>
-          <div style={{ flex:'1 1 420px' }}>
-            <div style={{ fontFamily:"'IBM Plex Mono',monospace", fontSize:11, letterSpacing:'0.14em', color:'var(--gold)', marginBottom:10 }}>NEW FREE SERIES &middot; A CHAPTER EVERY 3 DAYS</div>
-            <h2 style={{ fontFamily:"'Bebas Neue',cursive", fontSize:'clamp(2.2rem,5vw,3.4rem)', color:'var(--text)', lineHeight:0.95, letterSpacing:'0.02em', marginBottom:12 }}>2A History: <span style={{ color:'var(--gold)' }}>1689 to today</span></h2>
-            <p style={{ fontSize:14, color:'var(--text-muted)', lineHeight:1.7, maxWidth:560 }}>Fifteen fact-checked chapters on how the right to keep and bear arms was written, tested and fought over, ending with where it stands now and what you can do to protect it. Timelines, quizzes and both sides of every argument.</p>
-          </div>
-          <Link href="/2a-history" className="dr-btn-primary">Start the series</Link>
         </div>
       </section>
 

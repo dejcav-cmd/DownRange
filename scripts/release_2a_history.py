@@ -51,7 +51,7 @@ TOK = os.environ.get("SANITY_API_TOKEN", "").replace("ST=", "").strip()
 # 1) Sanity blog entry (shows in the blog list and homepage). Idempotent.
 def blog_entry():
     doc = {"_id": f"blog-2a-history-{ch['slug']}"[:120], "_type": "blogPost", "title": ch["title"],
-      "slug": {"_type": "slug", "current": ch["slug"]}, "author": "DownRange Co. Intel Desk", "category": "law",
+      "slug": {"_type": "slug", "current": ch["slug"]}, "author": "DownRange Co. Intel Desk", "category": "history",
       "excerpt": ch["dek"], "body": f"<p>{ch['dek']} <a href=\"{URL}\">Read Chapter {ch['n']} of the 2A History series</a>.</p>",
       "imageUrl": ch["img"], "imageAlt": ch["title"], "readTime": ch["readMin"], "status": "published", "featured": False,
       "publishedAt": ch["releaseAt"], "editorLocked": True, "qualityReviewed": True,

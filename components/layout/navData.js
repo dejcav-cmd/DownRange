@@ -52,5 +52,4 @@ export const NAV = [
   { label: '📖 Blog', href: '/blog' },
   { label: '📺 Videos',    href: '/video'     },
   { label: '🏆 Giveaways', href: '/giveaways' },
-  { label: '🔩 Ferrum Arms ↗', href: 'https://ferrumarms.com', external: true },
 ]

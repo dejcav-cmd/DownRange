@@ -129,3 +129,17 @@ export function BlogSection({ items }) {
     </Section>
   )
 }
+
+export function HistorySection({ items }) {
+  if (!items || !items.length) return null
+  const fmt = (iso) => new Date(iso).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'America/New_York' })
+  return (
+    <Section id="hr-history" title="2A" accent="History" sub="A free series: how the Second Amendment was written, tested and fought over. A new chapter every 3 days" allHref="/2a-history" allLabel="All chapters">
+      {items.map(c => (
+        <Card key={c.n} href={c.href} img={c.image}
+          tag={c.released ? 'Chapter ' + c.n : 'Coming ' + fmt(c.releaseAt)} title={c.title}
+          left={c.released ? 'History' : 'Next chapter'} right={c.readMin + ' min read'} />
+      ))}
+    </Section>
+  )
+}

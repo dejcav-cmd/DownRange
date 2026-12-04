@@ -1,0 +1,28 @@
+name: Post 2A History launch
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/post_2a_history_launch.py'
+      - '.github/workflows/post-2a-history-launch.yml'
+permissions:
+  contents: write
+concurrency:
+  group: post-2a-history-launch
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Post
+        env:
+          ADMIN_KEY: ${{ secrets.ADMIN_KEY }}
+        run: python3 scripts/post_2a_history_launch.py
+      - name: Commit log
+        if: always()
+        run: |
+          git config user.email "dj@downrangeco.com"
+          git config user.name "DownRange Co. Team"
+          git add data/social/2a-history-launch-log.json || true
+          git commit -m "chore: 2a history launch post log" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
