@@ -58,9 +58,9 @@ export async function POST(req) {
       const results = await Promise.all(
         batch.map(sub =>
           resend.emails.send({
-            from: 'DownRange Daily <news@downrangeco.com>',
+            from: 'The DownRange Briefing <news@downrangeco.com>',
             to: sub.email,
-            subject: `📰 DownRange Daily — ${new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}`,
+            subject: `📰 The DownRange Briefing — ${new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}`,
             html,
           }).catch(err => {
             console.error(`[newsletter/send] Failed to send to ${sub.email}:`, err.message)
