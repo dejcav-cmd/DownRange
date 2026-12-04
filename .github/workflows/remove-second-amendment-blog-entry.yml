@@ -1,0 +1,26 @@
+name: Remove Second Amendment blog entry
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/remove_second_amendment_blog_entry.py'
+      - '.github/workflows/remove-second-amendment-blog-entry.yml'
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: pip install requests
+      - env:
+          SANITY_API_TOKEN: ${{ secrets.SANITY_TOKEN }}
+        run: python3 scripts/remove_second_amendment_blog_entry.py
+      - run: |
+          git config user.email "dj@downrangeco.com"
+          git config user.name "DownRange Co. Team"
+          git add docs/remove-second-amendment-blog-entry-result.json
+          git commit -m "chore: removed second amendment blog entry" || exit 0
+          git pull --rebase -q && git push
