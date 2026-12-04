@@ -1,0 +1,26 @@
+[
+  {
+    "date": "2026-12-04",
+    "variant": 0,
+    "event": "workflow_dispatch",
+    "at": "2026-12-04T21:26:59Z",
+    "results": {
+      "bluesky": {
+        "ok": true,
+        "error": ""
+      },
+      "facebook": {
+        "ok": true,
+        "error": ""
+      },
+      "instagram": {
+        "ok": true,
+        "error": ""
+      },
+      "twitter": {
+        "ok": true,
+        "error": ""
+      }
+    }
+  }
+]

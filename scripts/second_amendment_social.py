@@ -87,6 +87,7 @@ ok_any = any(v["ok"] for v in res.values())
 print(json.dumps(res, indent=2))
 if ok_any:
     log.append({"date": today, "variant": idx, "event": EVENT, "at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "results": res})
+    os.makedirs(os.path.dirname(LOG), exist_ok=True)
     json.dump(log, open(LOG, "w"), indent=2)
 else:
     print("Nothing posted; not logging so a backup run can retry"); sys.exit(1)
