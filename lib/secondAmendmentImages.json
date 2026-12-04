@@ -38,5 +38,15 @@
     "source": "https://commons.wikimedia.org/wiki/File:Patrick_Henry_Rothermel.jpg",
     "bytes": 639514,
     "status": 200
+  },
+  "billofrights": {
+    "url": "https://cdn.sanity.io/images/vbnsqnkg/production/9227b3ef957ec5d92fe65b712403e731bbb4d693-3840x4083.jpg",
+    "w": 3840,
+    "h": 4083,
+    "license": "Public domain",
+    "artist": "National Archives and Records Administration. Office of the Federal Register. 4/1/1985",
+    "source": "https://commons.wikimedia.org/wiki/File:Bill_of_Rights_Pg1of1_AC.jpg",
+    "bytes": 4123009,
+    "status": 200
   }
 }
