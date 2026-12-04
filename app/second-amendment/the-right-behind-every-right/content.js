@@ -99,3 +99,44 @@ export const SOURCES = [
   ["History News Network: Why Did Madison Write the Second Amendment? (the contrary view)", "https://historynewsnetwork.org/article/why-did-madison-write-the-second-amendment"],
   ["Halbrook, Georgetown Journal of Law and Public Policy (the reply to that view)", "https://www.law.georgetown.edu/public-policy-journal/wp-content/uploads/sites/23/2022/09/GT-GLPP220045.pdf"],
 ]
+
+export const DOC_FACTS = [
+  ["Sent to the states", "September 1789. Congress proposed twelve articles, not ten."],
+  ["Where the right sat", "It was the fourth article on the list. When the states ratified only ten, it moved to second place."],
+  ["Ratified", "December 15, 1791, when Virginia became the state that put the Bill of Rights over the line."],
+  ["Kept by", "The National Archives, in Washington, with the Declaration and the Constitution."],
+]
+
+export const DRAFT = {
+  madison: {
+    label: "Madison's draft",
+    date: "June 8, 1789",
+    text: "The right of the people to keep and bear arms shall not be infringed; a well armed and well regulated militia being the best security of a free country; but no person religiously scrupulous of bearing arms shall be compelled to render military service in person.",
+  },
+  final: {
+    label: "The ratified text",
+    date: "December 15, 1791",
+    text: "A well regulated Militia, being necessary to the security of a free State, the right of the people to keep and bear Arms, shall not be infringed.",
+  },
+  changes: [
+    ["The militia clause moved to the front", "A House committee put the militia clause first and the right second, turning a plain command into a sentence with a stated reason."],
+    ["\"Well armed\" disappeared", "Madison's draft said the militia needed to be well armed and well regulated. The final text keeps only well regulated."],
+    ["\"Best security\" became \"necessary to the security\"", "The Senate changed the wording and \"free country\" became \"free State.\""],
+    ["The conscientious-objector clause was cut", "Madison wanted to protect people religiously opposed to bearing arms. The House kept the clause; the Senate removed it."],
+    ["\"Trained to arms\" was proposed, then rejected", "Elbridge Gerry tried to add it in the House. It failed. The House committee had added \"composed of the body of the people,\" but the Senate struck it out."],
+  ],
+}
+
+export const TODAY = [
+  { icon: "01", title: "Freedom", text: "A subject waits for permission. A citizen is trusted. The amendment is the founders' statement that you belong to the second group, and that your safety is not something the government hands out." },
+  { icon: "02", title: "Protection", text: "When something goes wrong, help is minutes away and you are already there. The right to defend yourself and the people you love is the oldest right there is, and the amendment says the law cannot declare you helpless." },
+  { icon: "03", title: "Dignity", text: "It asks nothing about your size, your age or your strength. The smaller, the older, the one who is alone: this is the right that lets them stand as equals." },
+  { icon: "04", title: "Legacy", text: "A right survives only in people who know it and use it well. Every shooter who trains, every parent who teaches the four rules, every neighbor who learns the law carries it forward." },
+]
+
+export const PLEDGE = [
+  ["Know it", "I can say what the twenty-seven words mean and why they were written."],
+  ["Practice it", "I will train and handle every firearm as if it were loaded."],
+  ["Protect it", "I will stay informed, show up, and speak up for it."],
+  ["Pass it on", "I will teach someone else, starting with my own family."],
+]

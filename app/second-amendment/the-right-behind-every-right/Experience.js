@@ -1,7 +1,7 @@
 'use client'
 import { useEffect, useRef, useState, useCallback } from 'react'
 import Link from 'next/link'
-import { CLAUSES, CLAUSE_WORDS, TIMELINE, WEB, QUOTES, SOURCES, URL, TITLE, DEK } from './content'
+import { CLAUSES, CLAUSE_WORDS, TIMELINE, WEB, QUOTES, SOURCES, URL, TITLE, DEK, DOC_FACTS, DRAFT, TODAY, PLEDGE } from './content'
 
 const AMENDMENT = "A well regulated Militia, being necessary to the security of a free State, the right of the people to keep and bear Arms, shall not be infringed."
 
@@ -228,6 +228,100 @@ function TimelineScrub() {
   )
 }
 
+
+function DocFigure({ img }) {
+  const [open, setOpen] = useState(false)
+  useEffect(() => {
+    if (!open) return
+    const k = (e) => { if (e.key === 'Escape') setOpen(false) }
+    window.addEventListener('keydown', k)
+    document.body.style.overflow = 'hidden'
+    return () => { window.removeEventListener('keydown', k); document.body.style.overflow = '' }
+  }, [open])
+  if (!img) return null
+  return (
+    <figure className="sa-doc rv">
+      <div className="sa-doc-grid">
+        <button className="sa-doc-img" onClick={() => setOpen(true)} aria-label="Enlarge the original Bill of Rights">
+          <img src={img.url} alt="The engrossed original of the Bill of Rights, the twelve articles Congress sent to the states in 1789, held by the National Archives" loading="lazy" />
+          <span>Tap to enlarge</span>
+        </button>
+        <figcaption>
+          <div className="sa-kicker">The original · National Archives</div>
+          <h4>The page the states ratified</h4>
+          <p>This is the engrossed Bill of Rights, the handwritten copy of the twelve articles Congress sent to the states. The Second Amendment is on it as the fourth article.</p>
+          <dl>
+            {DOC_FACTS.map(([a, b]) => <div key={a}><dt>{a}</dt><dd>{b}</dd></div>)}
+          </dl>
+          <small>Public-domain scan via Wikimedia Commons. Surviving copies differ in capitalization and punctuation, which is part of why the exact text has been argued over.</small>
+        </figcaption>
+      </div>
+      {open && (
+        <div className="sa-lightbox" role="dialog" aria-modal="true" onClick={() => setOpen(false)}>
+          <img src={img.url} alt="The original Bill of Rights, enlarged" />
+          <button aria-label="Close" onClick={() => setOpen(false)}>Close</button>
+        </div>
+      )}
+    </figure>
+  )
+}
+
+function DraftCompare() {
+  const [which, setWhich] = useState('madison')
+  const d = DRAFT[which]
+  return (
+    <div className="sa-card sa-draft rv">
+      <div className="sa-kicker">Interactive · from first draft to final text</div>
+      <div className="sa-seg" role="tablist">
+        {['madison', 'final'].map(k => (
+          <button key={k} role="tab" aria-selected={which === k} className={which === k ? 'on' : ''} onClick={() => setWhich(k)}>
+            {DRAFT[k].label}<small>{DRAFT[k].date}</small>
+          </button>
+        ))}
+      </div>
+      <p className="sa-draft-text" key={which}>{d.text}</p>
+      <div className="sa-changes">
+        <h4>What changed between the two</h4>
+        <ul>
+          {DRAFT.changes.map(([a, b]) => <li key={a}><b>{a}</b><span>{b}</span></li>)}
+        </ul>
+      </div>
+    </div>
+  )
+}
+
+function Pledge() {
+  const [on, setOn] = useState([false, false, false, false])
+  const n = on.filter(Boolean).length
+  const C = 2 * Math.PI * 52
+  return (
+    <div className="sa-card sa-pledge rv">
+      <div className="sa-kicker">Interactive · make it yours</div>
+      <div className="sa-pledge-grid">
+        <div className={'sa-ring' + (n === 4 ? ' full' : '')} aria-live="polite">
+          <svg viewBox="0 0 120 120" aria-hidden="true">
+            <circle cx="60" cy="60" r="52" className="bg" />
+            <circle cx="60" cy="60" r="52" className="fg" strokeDasharray={C} strokeDashoffset={C * (1 - n / 4)} />
+          </svg>
+          <div><b>{n}/4</b><span>{n === 4 ? 'Guardian' : 'commitments'}</span></div>
+        </div>
+        <ul className="sa-pledge-list">
+          {PLEDGE.map(([t, d], i) => (
+            <li key={t}>
+              <label className={on[i] ? 'on' : ''}>
+                <input type="checkbox" checked={on[i]} onChange={() => setOn(o => o.map((v, k) => k === i ? !v : v))} />
+                <span className="box" aria-hidden="true" />
+                <span><b>{t}.</b> {d}</span>
+              </label>
+            </li>
+          ))}
+        </ul>
+      </div>
+      {n === 4 && <p className="sa-pledge-done">Four for four. You are a guardian of the right, and that is what keeps it alive.</p>}
+    </div>
+  )
+}
+
 export default function Experience({ images }) {
   const [p, setP] = useState(0)
   const [copied, setCopied] = useState(false)
@@ -328,6 +422,9 @@ export default function Experience({ images }) {
           <section className="sa-sec">
             <h2 className="sa-h rv"><span>04</span>How the words got written</h2>
             <p className="rv">Madison had opposed a bill of rights in Philadelphia. He changed course in Virginia, where the Constitution barely passed and Henry was waiting to pounce, and promised to push amendments through the first Congress. On June 8, 1789 he stood in the House and proposed them. The House committee turned his version around into the order we know. The Senate dropped a clause on conscientious objectors. On December 15, 1791 the states completed ratification.</p>
+            <DocFigure img={images.billofrights} />
+            <p className="rv">The words changed a great deal on the way. Madison's first draft read differently, and the House and Senate each reworked it. Switch between his draft and the final text to see what moved.</p>
+            <DraftCompare />
             <p className="rv">The result sits second, behind religion, speech, press, assembly and petition. That placement is not an accident, and it leads to the claim at the centre of this article.</p>
           </section>
 
@@ -361,8 +458,29 @@ export default function Experience({ images }) {
             <p className="rv">Even the Court's majority drew limits. Heller said the right is not a right to keep and carry any weapon whatsoever in any manner whatsoever and for whatever purpose. In Rahimi, eight justices upheld barring firearms from a person under a domestic-violence restraining order. How far those limits run, and what counts as a tradition that supports a modern law, is what the courts are still working out, including in the AR-15 cases argued on December 2.</p>
           </section>
 
+          <section className="sa-sec sa-today">
+            <h2 className="sa-h rv"><span>09</span>What it means to you, today</h2>
+            <p className="sa-lead2 rv">Set the parchment aside for a moment. Ask what these twenty-seven words do for one person, on an ordinary Tuesday, in an ordinary town.</p>
+            <div className="sa-today-grid rv">
+              {TODAY.map(t => (
+                <Tilt key={t.title} className="sa-today-card">
+                  <i>{t.icon}</i>
+                  <b>{t.title}</b>
+                  <p>{t.text}</p>
+                </Tilt>
+              ))}
+            </div>
+            <blockquote className="sa-manifesto rv">
+              <p>The Declaration of Independence says people are endowed by their Creator with certain unalienable rights. The founders did not believe a legislature, a court or a party handed you the right to defend your life, your family and your freedom. So they did not believe any of them could take it away.</p>
+              <p>That is why the amendment is written the way it is. It does not say the government grants this right. It says the right shall not be infringed. It was yours before the Constitution, it was yours before the state you live in, and it is yours because you are a free person, not because someone in power is feeling generous.</p>
+              <p>Courts will keep deciding how far the law may regulate it, and section 08 above takes that debate seriously. But the starting point is not in doubt for us, or for the people who wrote it down: the right comes first, and everything else has to answer to it.</p>
+              <footer>Own it. Learn it. Practice it. Hand it on.</footer>
+            </blockquote>
+            <Pledge />
+          </section>
+
           <section className="sa-sec">
-            <h2 className="sa-h rv"><span>09</span>Why we keep writing about it</h2>
+            <h2 className="sa-h rv"><span>10</span>Why we keep writing about it</h2>
             <p className="rv">DownRange exists because we think this right should be understood, not just defended. Twenty-seven words held the line through a Revolution, a Civil War and a long list of court cases. They are worth knowing by heart, and worth practicing safely.</p>
             <div className="sa-cta rv">
               <Link href="/second-amendment" className="sa-btn">Text, cases and responsibility</Link>
@@ -385,7 +503,7 @@ export default function Experience({ images }) {
             <ul>
               {SOURCES.map(([t, u]) => <li key={u}><a href={u} target="_blank" rel="noopener noreferrer">{t}</a></li>)}
             </ul>
-            <p className="sa-imgcredit">Portraits and hero: public-domain paintings via Wikimedia Commons. Hero: John Trumbull. Madison: John Vanderlyn. Mason: after John Hesselius. Henry: Peter F. Rothermel. DownRange content is informational and is not legal advice.</p>
+            <p className="sa-imgcredit">Portraits and hero: public-domain paintings via Wikimedia Commons. Hero: John Trumbull. Madison: John Vanderlyn. Mason: after John Hesselius. Henry: Peter F. Rothermel. Bill of Rights: National Archives scan. DownRange content is informational and is not legal advice.</p>
           </section>
         </article>
       </main>
@@ -505,5 +623,69 @@ const CSS = `
 .sa-imgcredit{font-size:12px!important;color:var(--text-dim)!important;line-height:1.6!important}
 @media (max-width:900px){.sa-quotes{margin:30px 0;grid-template-columns:1fr}.sa-three{grid-template-columns:1fr}.sa-web-grid{grid-template-columns:1fr}.sa-web-map{max-width:340px;margin:0 auto}}
 @media (max-width:600px){.sa-hero{min-height:88vh}.sa-hero-copy{padding:96px 18px 54px}.sa-sec p{font-size:17px}.sa-card{padding:18px}.sa-ticks button{font-size:8px}.sa-h{flex-direction:column;gap:6px}.sa-h span{transform:none;align-self:flex-start}}
+.sa-doc{margin:30px -50px;padding:0}
+.sa-doc-grid{display:grid;grid-template-columns:minmax(220px,330px) 1fr;gap:28px;align-items:center;padding:24px;border:1px solid var(--border-mid,#2A2F38);border-radius:14px;background:radial-gradient(120% 140% at 0% 0%,rgba(229,168,58,.10),transparent 60%),var(--bg2,#111318);position:relative;overflow:hidden}
+.sa-doc-grid::before{content:'';position:absolute;inset:0 0 auto 0;height:2px;background:linear-gradient(90deg,transparent,var(--gl),transparent)}
+.sa-doc-img{position:relative;display:block;padding:0;border:0;background:none;cursor:zoom-in;border-radius:6px;overflow:hidden;box-shadow:0 30px 70px -20px rgba(0,0,0,.9),0 0 0 1px rgba(229,168,58,.35);transform:rotate(-1.4deg);transition:transform .35s ease}
+.sa-doc-img:hover{transform:rotate(0) scale(1.02)}
+.sa-doc-img img{display:block;width:100%;height:auto;filter:sepia(.18) contrast(1.05)}
+.sa-doc-img span{position:absolute;left:8px;bottom:8px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;background:rgba(9,9,11,.8);color:var(--gl);padding:4px 8px;border-radius:4px}
+.sa-doc figcaption h4{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:30px;color:#F0EDE6;margin:0 0 8px}
+.sa-doc figcaption p{font-size:15.5px!important;line-height:1.65!important;margin:0 0 12px!important}
+.sa-doc dl{margin:0 0 12px}
+.sa-doc dl div{display:grid;grid-template-columns:130px 1fr;gap:10px;padding:7px 0;border-top:1px solid var(--border)}
+.sa-doc dt{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--gl)}
+.sa-doc dd{margin:0;font-size:14px;line-height:1.55;color:#C9C4B7}
+.sa-doc small{font-size:11.5px;color:var(--text-dim);line-height:1.5;display:block}
+.sa-lightbox{position:fixed;inset:0;z-index:1000;background:rgba(5,5,7,.94);display:flex;align-items:center;justify-content:center;padding:20px;cursor:zoom-out;animation:saFade .3s ease}
+.sa-lightbox img{max-width:100%;max-height:100%;object-fit:contain;box-shadow:0 0 80px rgba(229,168,58,.25)}
+.sa-lightbox button{position:absolute;top:16px;right:16px;font-family:'IBM Plex Mono',monospace;font-size:12px;color:#1a1205;background:var(--gl);border:0;border-radius:6px;padding:9px 14px;cursor:pointer}
+.sa-seg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:18px}
+.sa-seg button{font-family:'IBM Plex Sans',sans-serif;font-size:15px;color:#D9D5CA;background:#0c0e12;border:1px solid var(--border-mid,#2A2F38);border-radius:10px;padding:12px 10px;cursor:pointer;transition:all .25s;text-align:left}
+.sa-seg button small{display:block;font-family:'IBM Plex Mono',monospace;font-size:10.5px;color:var(--text-dim);margin-top:3px}
+.sa-seg button.on{background:linear-gradient(180deg,rgba(229,168,58,.22),rgba(229,168,58,.08));border-color:var(--gl);color:#fff;box-shadow:0 0 24px rgba(229,168,58,.2)}
+.sa-draft-text{font-family:Georgia,serif!important;font-style:italic;font-size:clamp(18px,2.4vw,22px)!important;line-height:1.65!important;color:var(--paper)!important;padding:18px 20px;border-left:3px solid var(--gl);background:rgba(229,168,58,.06);border-radius:0 10px 10px 0;animation:saFade .45s ease}
+.sa-changes h4{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:24px;color:var(--gl);margin:18px 0 8px}
+.sa-changes ul{list-style:none;margin:0;padding:0}
+.sa-changes li{padding:10px 0;border-top:1px solid var(--border)}
+.sa-changes li b{display:block;font-size:14.5px;color:#F0EDE6;margin-bottom:3px}
+.sa-changes li span{display:block;font-size:14px;line-height:1.55;color:#BDB8AB}
+.sa-sec p.sa-lead2{font-size:21px;color:#F0EDE6}
+.sa-today-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:8px 0 30px}
+.sa-today-card{position:relative;padding:22px;border-radius:14px;border:1px solid var(--border-mid,#2A2F38);background:radial-gradient(300px circle at var(--gx,50%) var(--gy,0%),rgba(229,168,58,.16),transparent 70%),var(--bg2,#111318);overflow:hidden}
+.sa-today-card i{position:absolute;right:14px;top:6px;font-family:'Bebas Neue',sans-serif;font-style:normal;font-size:64px;line-height:1;color:rgba(229,168,58,.14)}
+.sa-today-card b{display:block;font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:32px;letter-spacing:.03em;color:var(--gl);margin-bottom:6px}
+.sa-sec .sa-today-card p{font-size:15.5px;line-height:1.65;margin:0;color:#D0CBBE}
+.sa-manifesto{position:relative;margin:34px 0;padding:34px 30px;border:0;border-radius:16px;background:linear-gradient(160deg,rgba(229,168,58,.16),rgba(229,168,58,.03) 55%),#0d0f13;box-shadow:inset 0 0 0 1px rgba(229,168,58,.4),0 30px 80px -30px rgba(229,168,58,.35);overflow:hidden}
+.sa-manifesto::before{content:'\\201C';position:absolute;left:14px;top:-26px;font-family:Georgia,serif;font-size:170px;line-height:1;color:rgba(229,168,58,.18)}
+.sa-manifesto::after{content:'';position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,243,200,.10),transparent);transform:skewX(-18deg);animation:saSweep 7s ease-in-out infinite}
+@keyframes saSweep{0%,55%{left:-60%}100%{left:140%}}
+.sa-manifesto p{position:relative;font-family:Georgia,serif!important;font-size:clamp(18px,2.3vw,21px)!important;line-height:1.75!important;color:#F3EBD6!important}
+.sa-manifesto footer{position:relative;margin-top:22px;font-family:'Bebas Neue',sans-serif;font-size:clamp(30px,5vw,46px);letter-spacing:.04em;background:linear-gradient(100deg,#8A6320,#E5A83A 35%,#fff3c8 50%,#E5A83A 65%,#8A6320);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:saShine 6s linear infinite}
+.sa-pledge-grid{display:grid;grid-template-columns:150px 1fr;gap:24px;align-items:center}
+.sa-ring{position:relative;width:150px;height:150px}
+.sa-ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.sa-ring circle{fill:none;stroke-width:8}
+.sa-ring .bg{stroke:#1d2128}
+.sa-ring .fg{stroke:var(--gl);stroke-linecap:round;transition:stroke-dashoffset .8s cubic-bezier(.2,.8,.2,1);filter:drop-shadow(0 0 6px rgba(229,168,58,.7))}
+.sa-ring>div{position:absolute;inset:0;display:grid;place-content:center;text-align:center}
+.sa-ring b{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:40px;color:#fff;line-height:1}
+.sa-ring span{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-muted)}
+.sa-ring.full{animation:saPulse 2.4s ease-in-out infinite;border-radius:50%}
+.sa-ring.full span{color:var(--gl)}
+.sa-pledge-list{list-style:none;margin:0;padding:0}
+.sa-pledge-list li{margin:0 0 8px}
+.sa-pledge-list label{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border:1px solid var(--border-mid,#2A2F38);border-radius:10px;background:#0c0e12;cursor:pointer;transition:all .25s;font-size:15px;line-height:1.5;color:#D0CBBE}
+.sa-pledge-list label:hover{border-color:rgba(229,168,58,.6)}
+.sa-pledge-list label.on{border-color:var(--gl);background:rgba(229,168,58,.10);color:#fff}
+.sa-pledge-list input{position:absolute;opacity:0;pointer-events:none}
+.sa-pledge-list .box{flex:none;width:22px;height:22px;margin-top:1px;border:2px solid rgba(229,168,58,.6);border-radius:6px;position:relative;transition:all .25s}
+.sa-pledge-list label.on .box{background:var(--gl);box-shadow:0 0 14px rgba(229,168,58,.7)}
+.sa-pledge-list label.on .box::after{content:'';position:absolute;left:6px;top:2px;width:6px;height:11px;border:solid #1a1205;border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}
+.sa-pledge-list b{color:var(--gl)}
+.sa-pledge-done{margin:14px 0 0!important;font-family:Georgia,serif!important;font-style:italic;color:var(--gl)!important;animation:saFade .5s ease}
+@media (max-width:900px){.sa-doc{margin:30px 0}.sa-doc-grid{grid-template-columns:1fr}.sa-doc-img{max-width:320px;margin:0 auto}.sa-today-grid{grid-template-columns:1fr}.sa-pledge-grid{grid-template-columns:1fr;justify-items:center}.sa-pledge-list{width:100%}}
+@media (prefers-reduced-motion:reduce){.sa-manifesto::after,.sa-manifesto footer,.sa-ring.full{animation:none!important}.sa-doc-img{transform:none}}
+
 @media (prefers-reduced-motion:reduce){.sa-hero-img,.sa-title .gold,.sa-web-core,.sa-scroll i,.sa-caret{animation:none!important}.sa-title span,.sa-dek,.sa-meta{opacity:1!important;transform:none!important;animation:none!important}.js .rv{opacity:1;transform:none;transition:none}.sa-tilt{transition:none}}
 `
