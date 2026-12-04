@@ -1,0 +1,42 @@
+{
+  "hero": {
+    "url": "https://cdn.sanity.io/images/vbnsqnkg/production/7d17b8585855095fa67d2ba0a2a4bf17ec9b1c9f-3000x1970.jpg",
+    "w": 3000,
+    "h": 1970,
+    "license": "Public domain",
+    "artist": "John Trumbull",
+    "source": "https://commons.wikimedia.org/wiki/File:Declaration_of_Independence_(1819),_by_John_Trumbull.jpg",
+    "bytes": 6629823,
+    "status": 200
+  },
+  "madison": {
+    "url": "https://cdn.sanity.io/images/vbnsqnkg/production/8f16ef8c13f6522a9dec108ce094cbc5292c1468-960x1168.jpg",
+    "w": 960,
+    "h": 1168,
+    "license": "Public domain",
+    "artist": "John Vanderlyn",
+    "source": "https://commons.wikimedia.org/wiki/File:James_Madison.jpg",
+    "bytes": 125470,
+    "status": 200
+  },
+  "mason": {
+    "url": "https://cdn.sanity.io/images/vbnsqnkg/production/999c4cd30c9e7355a12b2134e065146e59e53377-772x900.jpg",
+    "w": 772,
+    "h": 900,
+    "license": "Public domain",
+    "artist": "After John Hesselius",
+    "source": "https://commons.wikimedia.org/wiki/File:George_Mason.jpg",
+    "bytes": 166721,
+    "status": 200
+  },
+  "henry": {
+    "url": "https://cdn.sanity.io/images/vbnsqnkg/production/a1c0fff4a420008dbd344fd26b66a58ee17a3cd8-1280x1670.jpg",
+    "w": 1280,
+    "h": 1670,
+    "license": "Public domain",
+    "artist": "\nPeter F. Rothermel (1812\u20131895)",
+    "source": "https://commons.wikimedia.org/wiki/File:Patrick_Henry_Rothermel.jpg",
+    "bytes": 639514,
+    "status": 200
+  }
+}
