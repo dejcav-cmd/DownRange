@@ -1,0 +1,26 @@
+{
+  "before": {
+    "error": {
+      "message": "(#100) Tried accessing nonexisting field (message)",
+      "type": "OAuthException",
+      "code": 100,
+      "fbtrace_id": "Api-o8RdfpEM4zbvKaYqmxf"
+    }
+  },
+  "delete": {
+    "status": 200,
+    "body": {
+      "success": true
+    }
+  },
+  "after": {
+    "error": {
+      "message": "Unsupported get request. Object with ID '122150725593341798' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
+      "type": "GraphMethodException",
+      "code": 100,
+      "error_subcode": 33,
+      "fbtrace_id": "AY8iPIxPS8YUt4d9hFnMye3"
+    }
+  },
+  "sanity": 200
+}
