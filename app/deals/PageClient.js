@@ -4,7 +4,6 @@ import { useRouter } from 'next/navigation'
 import Masthead from '../../components/layout/Masthead'
 import Footer from '../../components/layout/Footer'
 import PageHero from '../../components/home/PageHero'
-import EmailCapture from '../../components/ui/EmailCapture'
 import { sendGAEvent } from '@next/third-parties/google'
 import { DEAL_STATE_RULES, mergeStateRules, getDealStateAlerts, describeStateRules } from '@/lib/dealStateRules'
 
@@ -303,7 +302,6 @@ function DealsInner({ states = [], initialSort = 'hot', initialQuery = '', initi
   return (
     <>
       <Masthead />
-      <EmailCapture variant="banner" />
 
       <main style={{ background:'var(--bg)', minHeight:'100vh' }}>
 
