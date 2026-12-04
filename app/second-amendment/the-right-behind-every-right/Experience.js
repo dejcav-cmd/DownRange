@@ -158,16 +158,16 @@ function ClauseExplorer() {
 function ArmsVsArmy() {
   return (
     <div className="sa-card sa-bars rv">
-      <div className="sa-kicker">Madison's arithmetic · Federalist 46</div>
+      <div className="sa-kicker">Madison's arithmetic: Federalist 46</div>
       <div className="sa-bar-row">
-        <div className="sa-bar-label">Federal army (his ceiling)</div>
+        <div className="sa-bar-label">Regular army (Madison's estimate)</div>
         <div className="sa-bar"><span className="fill army" style={{ '--w': '5.5%' }} /><b><Counter to={30000} /></b></div>
       </div>
       <div className="sa-bar-row">
         <div className="sa-bar-label">Armed citizens in the militia</div>
         <div className="sa-bar"><span className="fill mil" style={{ '--w': '100%' }} /><b>~<Counter to={500000} /></b></div>
       </div>
-      <p className="sa-bars-note">Madison reckoned a regular army of 25,000 to 30,000 against a militia of nearly half a million men with arms in their hands. The point of the exercise: no plan to rule by force could work in a country built that way.</p>
+      <p className="sa-bars-note">Madison reckoned that even a regular army of 25,000 to 30,000 would face a militia of nearly half a million citizens with arms in their hands. His point: a federal army could not simply overpower a people organized that way.</p>
     </div>
   )
 }
@@ -379,8 +379,8 @@ export default function Experience({ images }) {
         <article className="sa-article">
 
           <section className="sa-sec rv">
-            <p className="sa-lead">At dawn on April 19, 1775, about seven hundred British regulars marched out of Boston to take the colony's gunpowder and arms from Concord. By nightfall the men who stopped them were farmers, merchants and blacksmiths holding their own muskets.</p>
-            <p>Sixteen years later, many of those same men, and the sons of the rest, wrote down what that morning had taught them. They did it in twenty-seven words.</p>
+            <p className="sa-lead">On the morning of April 19, 1775, roughly seven hundred British regulars, sent from Boston to seize the colony's gunpowder and arms at Concord, met armed militiamen on Lexington Green. By nightfall the men harrying them back to Boston were farmers, merchants and blacksmiths holding their own muskets.</p>
+            <p>Sixteen years later, a generation shaped by that morning wrote down what it had taught them. They did it in twenty-seven words.</p>
             <Typewriter text={AMENDMENT} />
             <p>Those words are read, argued over and litigated more than almost any others in the Constitution. This is a walk through what they meant to the people who wrote them, why they thought the country needed them, and why they placed this right where they did.</p>
           </section>
@@ -393,15 +393,15 @@ export default function Experience({ images }) {
 
           <section className="sa-sec">
             <h2 className="sa-h rv"><span>02</span>Older than the Republic</h2>
-            <p className="rv">The founders did not invent the idea. In 1689, after Parliament pushed out James II, who had disarmed many of his Protestant subjects, the English Bill of Rights declared that subjects may have arms for their defence, suitable to their conditions and as allowed by law. Historians still argue about how broad that English right was. The Supreme Court in Heller treated it as the direct ancestor of the American one.</p>
-            <p className="rv">Colonial life added its own lessons. There was no standing army on the frontier. A settler's gun fed the family and defended the farm, and every able man was expected to turn out with it when the alarm sounded. In 1776 George Mason wrote the Virginia Declaration of Rights and named a well regulated militia, composed of the body of the people and trained to arms, as the proper and natural defence of a free state.</p>
-            <p className="rv">So when the Constitution was drafted in 1787, the right to arms was not a gift in anyone's mind. It was inherited property.</p>
+            <p className="rv">The founders did not invent the idea. In 1689, after Parliament pushed out James II, who had disarmed many Protestants while arming Catholics, the English Bill of Rights declared that Protestant subjects may have arms for their defence, suitable to their conditions and as allowed by law. Historians still argue about how broad that English right was. The Supreme Court in Heller treated it as the direct ancestor of the American one.</p>
+            <p className="rv">Colonial life added its own lessons. On the frontier there was no regular army to call. A settler's gun fed the family and defended the farm, and able men were expected to turn out with it when the alarm sounded. In 1776 George Mason was the principal author of the Virginia Declaration of Rights, which named a well regulated militia, composed of the body of the people and trained to arms, as the proper and natural defence of a free state.</p>
+            <p className="rv">So when the Constitution was drafted in 1787, the right to arms was, for most of the founders, not a gift. It was inherited property.</p>
           </section>
 
           <section className="sa-sec">
             <h2 className="sa-h rv"><span>03</span>The fear that shaped it</h2>
             <p className="rv">What the founders dreaded most was a permanent army answering to a distant government. They had lived under one. The Constitution gave Congress power to raise armies and to organize, arm and discipline the militia, and that is exactly what alarmed the Anti-Federalists.</p>
-            <p className="rv">Madison, the Constitution's chief defender, answered the worry in Federalist 46. His case: the national government would never be able to turn on the states and the people, because the people had what he called "the advantage of being armed," which he said Americans enjoyed over the people of almost every other nation. European rulers, he noted, kept large armies and still feared to trust their subjects with weapons.</p>
+            <p className="rv">Madison, one of the Constitution's chief defenders, answered the worry in Federalist 46. His case: a federal army could never overpower the states and the people, because the people had what he called "the advantage of being armed," which he said Americans enjoyed over the people of almost every other nation. European governments, he noted, kept large armies and still were afraid to trust their subjects with weapons.</p>
             <ArmsVsArmy />
             <p className="rv">In Richmond in 1788, Mason asked the question that still frames the debate: who are the militia? His answer was that they were the whole people, with a few public officers excepted. Mason and Patrick Henry also warned that Congress, handed power over the militia, could simply neglect or refuse to arm it and let it wither, leaving a standing army as the only force in the land.</p>
             <div className="sa-quotes rv">
@@ -421,7 +421,7 @@ export default function Experience({ images }) {
 
           <section className="sa-sec">
             <h2 className="sa-h rv"><span>04</span>How the words got written</h2>
-            <p className="rv">Madison had opposed a bill of rights in Philadelphia. He changed course in Virginia, where the Constitution barely passed and Henry was waiting to pounce, and promised to push amendments through the first Congress. On June 8, 1789 he stood in the House and proposed them. The House committee turned his version around into the order we know. The Senate dropped a clause on conscientious objectors. On December 15, 1791 the states completed ratification.</p>
+            <p className="rv">Madison had opposed a bill of rights in Philadelphia. He changed course in Virginia, where Patrick Henry led the opposition and the Constitution passed by only a handful of votes, and he committed to pursuing amendments in the first Congress. On June 8, 1789 he stood in the House and proposed them. The House committee turned his version around into the order we know. The Senate dropped the clause on conscientious objectors and reworked the wording. On December 15, 1791 the states completed ratification.</p>
             <DocFigure img={images.billofrights} />
             <p className="rv">The words changed a great deal on the way. Madison's first draft read differently, and the House and Senate each reworked it. Switch between his draft and the final text to see what moved.</p>
             <DraftCompare />
@@ -431,7 +431,7 @@ export default function Experience({ images }) {
           <section className="sa-sec">
             <h2 className="sa-h rv"><span>05</span>The right behind every right</h2>
             <p className="rv">The founders believed that a right on parchment is a promise, and a promise is only worth what stands behind it. A free press is safe only while someone cannot simply close it. A jury trial lasts only while the government cannot ignore it. Behind each of them is the same quiet question: what happens if the government stops keeping its word?</p>
-            <p className="rv">The Second Amendment is the founders' answer. It is the right that keeps all the others from depending on the government's good manners. Tap an amendment to see the link as they saw it.</p>
+            <p className="rv">The Second Amendment is one of the founders' answers. In their reasoning, it is the right that keeps all the others from depending on the government's good manners. Tap an amendment to see the link as they saw it.</p>
             <RightsWeb />
             <p className="rv">It is worth being precise. This is the founders' reasoning and the reasoning of the Court's majority in Heller, not a mathematical proof, and serious people dispute how far it reaches. But it explains why the framers put the right in the first group of amendments rather than burying it in a statute.</p>
           </section>
@@ -454,8 +454,8 @@ export default function Experience({ images }) {
 
           <section className="sa-sec">
             <h2 className="sa-h rv"><span>08</span>What the other side says</h2>
-            <p className="rv">A fair account has to include the disagreement. Four justices dissented in Heller, arguing that the amendment protects a right tied to militia service, and many constitutional historians backed that reading. Some scholars argue the militia clause was written with Southern slave patrols in mind; other historians, including Stephen Halbrook, answer that no direct evidence supports that thesis and that the English Declaration of 1689 is the real source.</p>
-            <p className="rv">Even the Court's majority drew limits. Heller said the right is not a right to keep and carry any weapon whatsoever in any manner whatsoever and for whatever purpose. In Rahimi, eight justices upheld barring firearms from a person under a domestic-violence restraining order. How far those limits run, and what counts as a tradition that supports a modern law, is what the courts are still working out, including in the AR-15 cases argued on December 2.</p>
+            <p className="rv">A fair account has to include the disagreement. Four justices dissented in Heller. Justice Stevens argued that the amendment protects only a right tied to militia service, and Justice Breyer argued that even an individual right allows a law like Washington's handgun ban. Many constitutional historians have backed the militia reading. Some scholars argue the militia clause was written with Southern slave patrols in mind; other historians, including Stephen Halbrook, answer that no direct evidence supports that thesis and that the English Declaration of 1689 is the real source.</p>
+            <p className="rv">Even the Court's majority drew limits. Heller said the right is not a right to keep and carry any weapon whatsoever in any manner whatsoever and for whatever purpose. In Rahimi, eight justices upheld barring firearms from a person under a domestic-violence restraining order that found a credible threat to another's safety. How far those limits run, and what counts as a tradition that supports a modern law, is what the courts are still working out, including in the AR-15 cases argued on December 2.</p>
           </section>
 
           <section className="sa-sec sa-today">
@@ -471,7 +471,7 @@ export default function Experience({ images }) {
               ))}
             </div>
             <blockquote className="sa-manifesto rv">
-              <p>The Declaration of Independence says people are endowed by their Creator with certain unalienable rights. The founders did not believe a legislature, a court or a party handed you the right to defend your life, your family and your freedom. So they did not believe any of them could take it away.</p>
+              <p>The Declaration of Independence says people are endowed by their Creator with certain unalienable rights. On the founders' reasoning, no legislature, court or party handed you the right to defend your life, your family and your freedom. So none of them could take it away.</p>
               <p>That is why the amendment is written the way it is. It does not say the government grants this right. It says the right shall not be infringed. It was yours before the Constitution, it was yours before the state you live in, and it is yours because you are a free person, not because someone in power is feeling generous.</p>
               <p>Courts will keep deciding how far the law may regulate it, and section 08 above takes that debate seriously. But the starting point is not in doubt for us, or for the people who wrote it down: the right comes first, and everything else has to answer to it.</p>
               <footer>Own it. Learn it. Practice it. Hand it on.</footer>
@@ -481,7 +481,7 @@ export default function Experience({ images }) {
 
           <section className="sa-sec">
             <h2 className="sa-h rv"><span>10</span>Why we keep writing about it</h2>
-            <p className="rv">DownRange exists because we think this right should be understood, not just defended. Twenty-seven words held the line through a Revolution, a Civil War and a long list of court cases. They are worth knowing by heart, and worth practicing safely.</p>
+            <p className="rv">DownRange exists because we think this right should be understood, not just defended. Twenty-seven words have stood since 1791, through wars, a Civil War and a long list of court cases. They are worth knowing by heart, and worth practicing safely.</p>
             <div className="sa-cta rv">
               <Link href="/second-amendment" className="sa-btn">Text, cases and responsibility</Link>
               <Link href="/laws/cases" className="sa-btn ghost">Track the 2A cases</Link>

@@ -1,0 +1,36 @@
+name: Second Amendment article social posts
+
+# Initial post is dispatched manually on Dec 4 2026. Then every other day for 10 days
+# (Dec 6, 8, 10, 12, 14) at 12:30 PM EST = 17:30 UTC. The 17:00 run waits for the slot;
+# the 17:45 run is a backup that only posts if the primary has not logged today.
+on:
+  schedule:
+    - cron: '0 17 6,8,10,12,14 12 *'
+    - cron: '45 17 6,8,10,12,14 12 *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: second-amendment-social
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - uses: actions/checkout@v4
+      - name: Post to social platforms
+        env:
+          ADMIN_KEY: ${{ secrets.ADMIN_KEY }}
+        run: python3 scripts/second_amendment_social.py "${{ github.event_name }}"
+      - name: Commit log
+        if: always()
+        run: |
+          git config user.email "dj@downrangeco.com"
+          git config user.name "DownRange Co. Team"
+          git add data/social/second-amendment-log.json || true
+          git commit -m "chore: second amendment social post log" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
