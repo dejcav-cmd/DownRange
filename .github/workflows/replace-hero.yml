@@ -10,6 +10,14 @@ on:
         description: 'Candidate image URL to apply (blank = dry run)'
         required: false
         default: ''
+      preview:
+        description: '1 = download pick and commit a preview only'
+        required: false
+        default: ''
+      alt:
+        description: 'Alt text to set on apply'
+        required: false
+        default: ''
       source_url:
         description: 'Fallback source page if article has no externalUrl'
         required: false
@@ -31,4 +39,6 @@ jobs:
           SLUG_MATCH: ${{ github.event.inputs.slug_match }}
           PICK: ${{ github.event.inputs.pick }}
           SOURCE_URL: ${{ github.event.inputs.source_url }}
+          PREVIEW: ${{ github.event.inputs.preview }}
+          ALT: ${{ github.event.inputs.alt }}
         run: python3 scripts/replace_hero.py

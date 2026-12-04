@@ -10,9 +10,11 @@ TOKEN = os.environ["SANITY_TOKEN"].replace("ST=", "").strip()
 GH = os.environ.get("GH_PAT", "")
 SLUG = os.environ["SLUG_MATCH"]
 PICK = os.environ.get("PICK", "").strip()
+PREVIEW = os.environ.get("PREVIEW", "") == "1"
+ALT = os.environ.get("ALT", "").strip()
 FALLBACK_SRC = os.environ.get("SOURCE_URL", "").strip()
 P = "vbnsqnkg"
-UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"
+UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36 DownRangeBot/1.0 (https://downrangeco.com; dj@downrangeco.com)"
 BAD = re.compile(r"(logo|icon|sprite|avatar|favicon|badge|emoji|social|spinner|loader|placeholder|blank\.|pixel|1x1|footer|button|gravatar|/themes/|/plugins/|default-?(share|og)|sharing|facebook|twitter|instagram|youtube|\.svg|\.gif|data:image)", re.I)
 out = {"candidates": []}
 
@@ -105,13 +107,21 @@ if not PICK:
             rec["reject"] = f"error: {e}"
         out["candidates"].append(rec)
 else:
-    b, _ = get(PICK, referer=src)
+    same_host = urllib.parse.urlsplit(PICK).netloc.split(".")[-2:] == urllib.parse.urlsplit(src).netloc.split(".")[-2:]
+    b, _ = get(PICK, referer=src if same_host else None)
     k = kind(b); assert k and len(b) >= 15000, "pick failed validation"
     w, h = Image.open(io.BytesIO(b)).size; assert w >= 400 and h >= 240 and 0.45 <= w / h <= 3.3
+    out["pick"] = {"url": PICK, "bytes": len(b), "kind": k, "wh": [w, h]}
+    if PREVIEW:
+        th = Image.open(io.BytesIO(b)).convert("RGB"); th.thumbnail((800, 800)); buf = io.BytesIO(); th.save(buf, "JPEG", quality=80)
+        put_repo_file("docs/hero-candidates/pick.jpg", buf.getvalue(), "chore: hero pick preview")
+        print("PREVIEW ONLY", out["pick"])
+        put_repo_file("docs/hero-replace-result.json", json.dumps(out, indent=2).encode(), "chore: hero replace result")
+        sys.exit(0)
     ct = {"jpeg": "image/jpeg", "png": "image/png", "webp": "image/webp"}[k]
     r = urllib.request.Request(f"https://{P}.api.sanity.io/v2024-01-01/assets/images/production?filename=news-{art['_id'][-8:]}-hero.{k.replace('jpeg','jpg')}", data=b, method="POST", headers={"Authorization": f"Bearer {TOKEN}", "Content-Type": ct})
     doc = json.loads(urllib.request.urlopen(r, timeout=60).read())["document"]
-    mutate([{"patch": {"id": art["_id"], "set": {"heroImage": {"_type": "image", "asset": {"_type": "reference", "_ref": doc["_id"]}}, "imageUrl": doc["url"]}}}])
+    mutate([{"patch": {"id": art["_id"], "set": {"heroImage": {"_type": "image", "asset": {"_type": "reference", "_ref": doc["_id"]}}, "imageUrl": doc["url"], **({"imageAlt": ALT} if ALT else {})}}}])
     out["applied"] = {"asset": doc["_id"], "url": doc["url"], "wh": [w, h], "from": PICK}
     print("APPLIED", out["applied"])
 
