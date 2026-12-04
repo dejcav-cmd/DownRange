@@ -28,41 +28,69 @@ if EVENT == "schedule":
 
 hero = json.load(open("lib/secondAmendmentImages.json"))["hero"]["url"]
 
+# Each variant: (long copy written in complete sentences, extra X/Bluesky hook tags).
+# The long copy is fitted to each platform's real limit at a sentence boundary, so every
+# post uses nearly all the characters the platform allows (updated 2026-12-04).
 V = [
- ("Twenty-seven words. One right. And the reason the founders put it behind every other right.",
-  "Twenty-seven words, written by men who had just beaten the strongest army on earth. What they meant, why they wrote them, and how the Second Amendment stands behind the rest of the Bill of Rights. Our interactive read, with the original sources.",
-  "Twenty-seven words, written by men who had just beaten the strongest army on earth. Why they wrote them, and why the right to arms stands behind every other right. Swipe through the story, then read it in full: link in bio."),
- ("Madison did the math in Federalist 46: a regular army of 25,000 to 30,000 against a militia of nearly half a million citizens with arms.",
-  "In Federalist 46, James Madison reckoned that even a regular army of 25,000 to 30,000 would face a militia of nearly half a million citizens with arms in their hands. That arithmetic is the heart of why the founders wrote the Second Amendment. Read the full interactive story:",
-  "In Federalist 46, James Madison reckoned a regular army of 25,000 to 30,000 would face a militia of nearly half a million armed citizens. That arithmetic is why the Second Amendment exists. Full story: link in bio."),
- ("This is the page the states ratified: the original Bill of Rights. The right to arms was the fourth article on the list.",
-  "This is the page the states ratified: the original Bill of Rights, held by the National Archives. Congress sent twelve articles. The right to keep and bear arms was the fourth on the list, and became the Second Amendment when only ten were ratified. See the original, and Madison's first draft, in our interactive article:",
-  "The original Bill of Rights, held by the National Archives. Congress sent twelve articles to the states. The right to keep and bear arms was the fourth on the list. See the original and Madison's first draft: link in bio."),
- ("What does the Second Amendment mean to you today? Freedom. Protection. Dignity. Legacy.",
-  "What does the Second Amendment mean to you today? Freedom. Protection. Dignity. Legacy. The founders wrote it as a right that comes before any government. We wrote a long read on what it means for you, with the history behind it:",
-  "What does the Second Amendment mean to you today? Freedom. Protection. Dignity. Legacy. The founders wrote it as a right that comes before any government. Read the long story: link in bio."),
- ("Madison's first draft said \"well armed.\" The ratified text doesn't. See exactly what changed between 1789 and 1791.",
-  "James Madison's first draft in June 1789 spoke of a \"well armed and well regulated\" militia. The ratified text kept only \"well regulated\" and reordered the whole sentence. Our interactive article lets you flip between his draft and the final words:",
-  "Madison's first draft said \"well armed.\" The final text doesn't. Flip between his 1789 draft and the ratified words in our interactive article: link in bio."),
- ("Know it. Practice it. Protect it. Pass it on. A last look at the right behind every right.",
-  "Know it. Practice it. Protect it. Pass it on. The right the founders defended was never a right to be careless, and it lives on in the people who use it well. Take the four-part pledge in our interactive article:",
-  "Know it. Practice it. Protect it. Pass it on. Take the four-part pledge in our interactive article on the Second Amendment: link in bio."),
+ ("Twenty-seven words. One right. Written by men who had just beaten the strongest army on earth, they placed it behind every other right in the Bill of Rights. Our interactive read follows the original sources: the 1789 text, Madison's drafts, and what the words meant to the people who wrote them. Start with the founders, then judge for yourself.",
+  "#FoundingFathers"),
+ ("Madison did the math in Federalist 46: a regular army of 25,000 to 30,000 soldiers against a militia of nearly half a million armed citizens. He argued that no ambitious government could overcome a people who kept their arms and their organization. That arithmetic is the heart of why the founders wrote the Second Amendment, and why it still matters. Read the full story, with the sources.",
+  "#Federalist46"),
+ ("This is the page the states ratified: the original Bill of Rights, held by the National Archives. Congress sent twelve articles to the states. The right to keep and bear arms was the fourth on the list, and it became the Second Amendment when ten were ratified. See the original document and Madison's first draft side by side in our interactive article.",
+  "#NationalArchives"),
+ ("What does the Second Amendment mean to you today? Freedom. Protection. Dignity. Legacy. The founders wrote it as a right that comes before any government, one that no state or party grants and none can take away. We wrote a long read on what it means for you, with the history behind it. Read it, then take the four-part pledge.",
+  "#Freedom"),
+ ("Madison's first draft in June 1789 spoke of a \"well armed and well regulated\" militia. The ratified text kept only \"well regulated\" and reordered the whole sentence. What changed between 1789 and 1791, and why does it matter? Our interactive article lets you flip between his draft and the final words, with the sources behind every change.",
+  "#JamesMadison"),
+ ("Know it. Practice it. Protect it. Pass it on. The right the founders defended was never a right to be careless, and it lives on in the people who use it well. Our interactive article closes with a four-part pledge for every gun owner. Read the full story of the right behind every right, and share it with someone who should know it.",
+  "#AmericanHistory"),
 ]
-short, fb, ig = V[idx]
-tags_fb = "\n\n#SecondAmendment #2A #BillOfRights #FoundingFathers #DownRange"
-tags_ig = "\n\n#SecondAmendment #2A #BillOfRights #FoundingFathers #Madison #AmericanHistory #DownRange"
+long_copy, hook = V[idx]
 
-def fit(text, limit):
-    return text if len(text) <= limit else text[:limit - 1].rstrip() + "…"
+import re, unicodedata
+def xw(t):
+    w = 0
+    for tok in re.split(r"(https?://\S+)", t):
+        if tok.startswith("http"): w += 23; continue
+        for ch in tok:
+            w += 2 if (ord(ch) > 0x2E7F) else 1
+    return w
+def gl(t): return len(t)
+def trim(text, limit, weigh):
+    if weigh(text) <= limit: return text
+    out = ""
+    for ch in text:
+        if weigh(out + ch) > limit: break
+        out += ch
+    m = list(re.finditer(r"[.!?](?=\s|$)", out))
+    if m and weigh(out[:m[-1].end()]) >= limit * 0.55: return out[:m[-1].end()].strip()
+    return re.sub(r"[\s,;:\-]+\S*$", "", out).rstrip(",;:- ") + "."
 
-bsky = fit(short, 295 - len(BASE) - 1) + " " + BASE
-tw = fit(short, 275 - 24 - 1) + " " + BASE   # X counts any URL as 23 chars
+tags_x   = f"#SecondAmendment #2A {hook} #DownRange"
+tags_bs  = f"#SecondAmendment #2A {hook}"
+tags_fb  = f"#SecondAmendment #2A #BillOfRights #FoundingFathers {hook} #GunRights #Constitution #DownRange"
+tags_ig  = f"#SecondAmendment #2A #BillOfRights #FoundingFathers {hook} #Madison #AmericanHistory #Constitution #GunRights #GunOwners #Liberty #Freedom #USHistory #DownRange #Patriot #History #RightToBearArms #ConstitutionalRights #LearnHistory"
+
+# X: 280 weighted; link counts 23. Footer = "\n\n" + URL + "\n" + tags
+xfoot = f"\n\n{BASE}\n{tags_x}"
+tw = trim(long_copy, 278 - xw(xfoot), xw) + xfoot
+# Bluesky: 300 graphemes, full URL counts
+bfoot = f"\n\n{BASE}\n{tags_bs}"
+bsky = trim(long_copy, 298 - gl(bfoot), gl) + bfoot
+# Facebook / Instagram: much longer, still sentence-complete
+fbfoot = f"\n\nRead the full article: {BASE}?utm_source=facebook&utm_medium=social&utm_campaign=second_amendment\n\n{tags_fb}"
+INSIDE = " Inside the article: the original 1789 document from the National Archives, Madison's drafts compared with the final text, a timeline of the founding, a clause-by-clause explorer, the founders' own words, the case the other side makes, and a closing section on what this right means to you today. It is free to read, with sources, on downrangeco.com."
+fb = trim(long_copy + INSIDE, 1800, gl) + fbfoot
+igfoot = f"\n\n📖 Full story: link in bio\n\n{tags_ig}"
+ig = trim(long_copy + INSIDE, 2150 - gl(igfoot), gl) + igfoot
+
 posts = [
     {"platform": "bluesky", "content": bsky},
-    {"platform": "facebook", "content": f"{fb}\n\n{BASE}?utm_source=facebook&utm_medium=social&utm_campaign=second_amendment{tags_fb}"},
-    {"platform": "instagram", "content": ig + tags_ig},
+    {"platform": "facebook", "content": fb},
+    {"platform": "instagram", "content": ig},
     {"platform": "twitter", "content": tw},
 ]
+print({p["platform"]: (xw(p["content"]) if p["platform"] == "twitter" else gl(p["content"])) for p in posts})
 
 def send(plist):
     body = json.dumps({"posts": plist, "imageUrl": hero, "title": "The Right Behind Every Right: The Second Amendment and the Founders"}).encode()
