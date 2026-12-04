@@ -140,6 +140,12 @@ export default function SecondAmendmentPage() {
           </div>
         </section>
 
+        <section className="sa-sec" aria-labelledby="sa-feature">
+          <h2 className="sa-h2" id="sa-feature">The long read: <span>the right behind every right</span></h2>
+          <p className="sa-p">What the founders meant, why they wrote it, and how the right to arms stands behind the rest of the Bill of Rights. Interactive, with the primary sources.</p>
+          <div className="sa-btns"><Link href="/second-amendment/the-right-behind-every-right" className="sa-btn sa-btn-main">Read the interactive article</Link></div>
+        </section>
+
         <div className="sa-cta">
           <h2>Stay informed. Stay ready.</h2>
           <p>Get the news, the deals and the law changes that matter to you, checked against your state.</p>

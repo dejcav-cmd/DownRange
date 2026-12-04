@@ -48,6 +48,7 @@ const STATIC_PAGES = [
   { url: `${BASE}/tools/scope-tools`,    priority: 0.7,  changeFrequency: 'monthly' },
   { url: `${BASE}/tools/ammo-cost`,      priority: 0.7,  changeFrequency: 'monthly' },
   { url: `${BASE}/second-amendment`,    priority: 0.8,  changeFrequency: 'monthly' },
+  { url: `${BASE}/second-amendment/the-right-behind-every-right`, priority: 0.8, changeFrequency: 'monthly' },
 
   // CCW / Carry tools — high-intent search queries
   { url: `${BASE}/carry-insurance`,     priority: 0.85, changeFrequency: 'monthly' },
