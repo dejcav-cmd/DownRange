@@ -1,0 +1,24 @@
+[
+  {
+    "at": "2026-12-04T22:16:14Z",
+    "posted": true,
+    "results": {
+      "bluesky": {
+        "ok": true,
+        "error": ""
+      },
+      "facebook": {
+        "ok": true,
+        "error": ""
+      },
+      "instagram": {
+        "ok": true,
+        "error": ""
+      },
+      "twitter": {
+        "ok": true,
+        "error": ""
+      }
+    }
+  }
+]
