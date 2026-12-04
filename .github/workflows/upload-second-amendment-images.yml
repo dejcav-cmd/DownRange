@@ -1,0 +1,32 @@
+name: Upload Second Amendment article images
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/upload_second_amendment_images.py'
+      - '.github/workflows/upload-second-amendment-images.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests
+      - name: Upload
+        env:
+          SANITY_API_TOKEN: ${{ secrets.SANITY_TOKEN }}
+        run: python3 scripts/upload_second_amendment_images.py
+      - name: Commit result
+        run: |
+          git config user.email "dj@downrangeco.com"
+          git config user.name "DownRange Co. Team"
+          git add lib/secondAmendmentImages.json
+          git commit -m "chore: second amendment article images (public-domain paintings via Sanity CDN)" || exit 0
+          git pull --rebase -q && git push
