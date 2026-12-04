@@ -1,51 +1,45 @@
-600 scanned, 44 need a real image, 6 coupon posts skipped
+600 scanned, 38 need a real image, 7 coupon posts skipped
 
-  + Pelican Protector 1740 Case - Holds 3 AR15 Rifle — 290183b 1500x1316 sha=ac1143acaff7
-  + Geissele Automatics Super Dynamic Enhanced AR-15 — 63963b 425x361 sha=800888a39089
-  + Walther Arms P22 22LR 3.42" PINK CHAMP CA 10R -  — 43986b 919x738 sha=2244a3e1eedf
-  + VEVOR 3L Ultrasonic Cleaner with Heated Function — 24168b 500x500 sha=19be3617bb0b
-  + Crimson Trace RAD Micro 5 MOA RMS Footprint Gree — 64601b 457x316 sha=c3b9178b6e99
+  + Hornady Frontier FMJ 5.56mm Rifle Ammunition 150 — 18013b 400x368 sha=acadac5ec0eb
+  + Winchester USA Target FMJ 9mm Handgun Ammunition — 46636b 600x462 sha=ce3ff0fef78b
+  + Hornady Frontier FMJ Ammo Can 5.56x45mm NATO Rif — 30839b 806x530 sha=aaf30ad7b24f
+  + NBS Mil-Spec AR-15 Safety Detent Spring - $1.05 — 35421b 1000x853 sha=02bcb7eab4d2
+  + Hornady 300 Blackout 125 gr FMJ Frontier 20/Box  — 77771b 1000x666 sha=59e76501dd5a
+  + TacFire AR-15 .223 / 5.56 Unassembled Pistol Kit — 52142b 1169x492 sha=7a350f6c88c7
+  + Winchester XPR Extreme 308 Winchester Bolt-Actio — 20191b 1345x190 sha=00925cc892a6
+  + Remington Range .45 ACP 230 Grain FMJ 1000 Rnds  — 67375b 862x469 sha=b87ded6e5829
+  + Remington Express Extra Long Range Loads 20 GA 2 — 21593b 344x380 sha=2846efc669ad
+  + GSG GERG2210FFT FireFly 22 LR 10+1 4" Tan Steel  — 50534b 949x708 sha=a396c98f8a53
+  + ZEV Technologies Optimized Match Grade Threaded  — 81650b 1500x913 sha=305a7254699f
+  + Sig Sauer Romeo3Max Pro Reflex Sight 8 MOA Red D — 33412b 800x566 sha=afe94e020b14
+  + DPMS DP-10 .308 Win 18" Threaded Barrel 20-Round — 14790b 729x169 sha=8957928c9a87
+  + 50% off CVLIFE 3.26" VG10 Damascus Folding Pocke — 53352b 679x730 sha=beb73f613010
+  + 30% off EZshoot 3 MOA Dot & 60 MOA Circle Red/Gr — 18890b 500x500 sha=f37802dca47c
+  + Beretta CX4 Storm Original Hard Case - $127.83 — 298681b 782x619 sha=139c6040d656
+  + 25% off CVLIFE JackalHowl 25MM Obj 3X Red Dot Ma — 29027b 500x500 sha=f3f9f7e8c89e
+  x SGM Tactical .45 ACP 26 Round Extended Magazine  — rejected: extreme portrait (151x600)
+  x ZEV Pro Match Barrel For Glock 17 GEN 5 - $145.5 — image not downloadable
+  x AR-15 4.6 oz H2 Buffer - $29.95 — image not downloadable
+  + NBS 2 to 1 Point Double Bungee Rifle Sling Black — 38383b 1000x853 sha=52240b5312fe
+  + Strike Industries MLOK Rail Covers - V2 - (Black — 76647b 933x700 sha=2dfd4ef095e6
+  + Arken EP-5 GENII 5-25x56 FFP Illuminated VPR/TOR — 89223b 630x630 sha=bafb06986458
+  + Amend2 Mod-3 AR-15 .223/5.56 30 Round Magazine,  — 12285b 636x523 sha=e3cc1a936584
+  + Savage Mark II FV-SR XP 22 WMR Bolt-Action Rimfi — 43372b 1350x526 sha=fa3291d85af6
+  ... 25/38  ok=22 fail=3
+  + Centurion Arms AR-15 5.56 Chrome Sandcutter Bolt — 213880b 1500x1000 sha=875cc3eda95f
+  + Hammerli Force B1 22 LR 16.1" 10-Rd Straight-Pul — 27347b 1350x426 sha=e626eb68e9de
+  + Pioneer Arms AK-47 7.62x39mm 30 Round Magazine ( — 22977b 1000x666 sha=625da63986e0
+  + Vortex Defender-ST Enclosed Solar 3 MOA Red Dot  — 373962b 1000x666 sha=487e839d7883
+  + ETS GEN 2 9mm 32-Round Extended Magazine for Glo — 192489b 890x895 sha=44027ba993a8
+  + Preorder - SIG SAUER P385 9mm 4" Blk X-Ray 3 17r — 15785b 600x420 sha=a8e57631ce84
+  + Marlin Model 1894 Trapper Magpul Edition, 10mm,  — 15336b 844x327 sha=fdb4d87afc52
   x Ruger PC Carbine 9mm Luger – 17-Shot THREADED BB — image not downloadable
-  + The Triggered Company Disruptor AR-15 3 Position — 94072b 706x390 sha=69163d0709bf
-  + ATI Alpha Maxx, 5.56 NATO, 16" Barrel, 60 Rounds — 24303b 909x346 sha=918d09db52a2
-  + Walther PPQ Q5 Match SF Vintage 9mm 5" 15+1 Rd - — 54290b 1000x666 sha=0adb9138bf3a
-  + FN SCAR 20S Rifle 308 10 RD 7.62 Nato 20" Barrel — 24009b 1000x518 sha=5d1efea6ec93
-  + Colt 1911 38 Super El Presidente De Oro Gold Eng — 350857b 1468x1028 sha=ac540a4f3896
-  + Brigade Arms BM9 9mm 5.5" AR Pistol Tungsten - $ — 94989b 1365x663 sha=521371c61505
-  + Barnes Suppressor Series Sierra GameKing .300 Bl — 12934b 476x284 sha=205dba44634a
-  + Hornady Subsonic 9mm 147 GR XTP JHP 25 Rounds -  — 26327b 386x386 sha=b6725449f3b6
-  + Burris Co FastFire E Red-Dot Reflex Sight 1x 3.5 — 17447b 450x344 sha=bbe260e1e05a
-  + PSA AK-V 9mm MOE ALG Railed Triangle Side Foldin — 23603b 1000x434 sha=c64dc98360a4
-  + Vortex Strike Eagle 1-6x24 GEN2 Riflescope w/ AR — 35616b 1000x625 sha=16a4d83873fe
-  + Taurus GX2 Compact 9mm Luger 10+1 3.38" Stainles — 25624b 542x459 sha=f64c18cfb50a
-  + Rise Armament RAVE 140 Drop-in Trigger Flat / Cu — 65570b 1500x1000 sha=4328ecfc1415
-  + Rise Armament Rave 140 Curved Trigger w/ RA-6423 — 34402b 510x340 sha=ed9f2fab1a60
-  + Omega Stock - Black - $16.95 — 35302b 701x563 sha=b08c5be15efa
-  + Magpul MOE Mil-Spec Lower Build Kit - FDE - $109 — 36885b 820x549 sha=d2d73210b147
-  + Hi-Point Hush Point 22 Monocore 1/2x28 Rimfire D — 56161b 1000x666 sha=5782d473e655
-  + NBS SOPMOD Mil-Spec Adjustable AR-15 Stock w/ Ba — 26075b 1000x666 sha=191b851d7498
-  + Magpul PMAG for Glock 17 17RD - Black - $11.95 — 51018b 1000x1000 sha=599e55e19ab6
-  ... 25/44  ok=24 fail=1
-  + Kaw Valley Precision AR-15 .750 Adjustable Low P — 8999b 400x309 sha=320da01e181d
-  + Rise Armament RA-535 Advanced Performance Drop-I — 39323b 605x703 sha=d3be5d4f4ab9
-  + Glock 17 Gen 6 9mm 4.49" Barrel 10-Rounds w/ Aim — 48195b 800x637 sha=c801212027e4
-  + CCI Hunter 22LR 40gr Lead Flat Nose 100 Per Box  — 15841b 386x386 sha=e81c3ffaec3c
-  + SureFire PROCOMP 30 Caliber/7.62mm 5/8x24 Muzzle — 19477b 500x364 sha=a30948da85f2
-  + Beretta 92XI Flecktarn Camo 9MM 15-Round Handgun — 20831b 419x476 sha=8ad674e92aa5
-  + Primary Arms SLx 1X MicroPrism with Red Illumina — 49217b 1070x756 sha=51b7a44747e5
-  + Springfield Armory 1911 DS Prodigy 9mm 5" Bull B — 58331b 990x688 sha=c72328e61a8a
-  + FN America FN15 Patrol Carbine 556 Nato 16" 30-R — 8887b 507x212 sha=77683f2b1b46
-  + Griffin Armament HRT-556 5.56mm Suppressor, W/ M — 10575b 407x184 sha=e36217ecd475
-  + Charles Daly 202A 28 Gauge 26 Inch 2 Rounds Silv — 11450b 773x265 sha=eac26ea5e679
-  + Cyber Week Deals! @Natches Shooting Outdoors — 73186b 571x513 sha=93c9c2935146
-  + Beretta Model 1935, Semi-Auto Pistol, .32 ACP (7 — 32310b 693x581 sha=17fcbb29ba31
-  + Vortex Strike Eagle 1-8x24 Riflescope & Burris A — 44034b 531x806 sha=fed47850679a
   x Nano Roni, Glock 17/19/19X/22/23/25/31/32/45 - F — image not downloadable
   x MAGNUM RESEARCH BFR 350 Legend 7.5" 6rd Revolver — image not downloadable
   x KCI 30 Carbine Magazine 15-Rounder KCI-MZ025 (Bl — image not downloadable
   x Kel-Tec SUB-SDP, 9mm, 6.00" Threaded Barrel, 17  — image not downloadable
   x ATN ThOR 4 Smart HD Thermal Rifle Scope 4.5-18x, — image not downloadable
 
-fixed 38, failed 6  (86% success)
-distinct images: 38 across 38 deals
+fixed 29, failed 9  (76% success)
+distinct images: 29 across 29 deals
 PASS — no image shared between products
