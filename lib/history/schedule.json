@@ -1,142 +1,162 @@
 [
- {
-  "n": 2,
-  "slug": "english-roots-of-the-right-to-arms",
-  "title": "Before 1791: The English Roots of the Right to Arms",
-  "dek": "A king disarmed his Protestant subjects, was driven out, and Parliament wrote a right into law. The founders inherited both the right and the fear.",
-  "releaseAt": "2026-12-05T17:30:00Z",
-  "img": "https://cdn.sanity.io/images/vbnsqnkg/production/b20258b90244b4a52d5929a6de12064e8fc94732-3840x3139.jpg",
-  "readMin": 9,
-  "tag": "#BillOfRights1689"
- },
- {
-  "n": 3,
-  "slug": "lexington-and-concord-why-arms-came-first",
-  "title": "April 19, 1775: Why the Founders Put Arms First",
-  "dek": "The war began over gunpowder and cannon. It explains why the generation that wrote the Bill of Rights treated arms as the first line of defense.",
-  "releaseAt": "2026-12-08T17:30:00Z",
-  "img": "https://cdn.sanity.io/images/vbnsqnkg/production/498b3c0bdcdd298d9e7964bab71b4810c2af2cbe-3840x2989.jpg",
-  "readMin": 9,
-  "tag": "#Lexington"
- },
- {
-  "n": 4,
-  "slug": "state-declarations-and-the-missing-bill-of-rights",
-  "title": "The Missing Bill of Rights: Mason, Henry and the Demand for Amendments",
-  "dek": "The Constitution of 1787 had no bill of rights. The states had already written theirs, and the fight over that gap produced the Second Amendment.",
-  "releaseAt": "2026-12-11T17:30:00Z",
-  "img": "https://cdn.sanity.io/images/vbnsqnkg/production/999c4cd30c9e7355a12b2134e065146e59e53377-772x900.jpg",
-  "readMin": 10,
-  "tag": "#GeorgeMason"
- },
- {
-  "n": 5,
-  "slug": "federalist-papers-armed-people-and-militias",
-  "title": "Federalist 29 and 46: What Hamilton and Madison Said About Arms",
-  "dek": "Two of the most-cited essays on the subject, read in full context, and the Militia Act of 1792.",
-  "releaseAt": "2026-12-14T17:30:00Z",
-  "img": "https://cdn.sanity.io/images/vbnsqnkg/production/2ff5dccb04ab1d9095d8a8448a6d2002951c3107-1920x3056.jpg",
-  "readMin": 10,
-  "tag": "#FederalistPapers"
- },
- {
-  "n": 6,
-  "slug": "reconstruction-freedmen-and-the-right-to-arms",
-  "title": "Reconstruction: The Black Codes, the Freedmen and the Right to Arms",
-  "dek": "Southern states disarmed freed people. Congress answered with the Freedmen's Bureau Act and the Fourteenth Amendment. The record is central to how courts read the right today.",
-  "releaseAt": "2026-12-17T17:30:00Z",
-  "img": "https://cdn.sanity.io/images/vbnsqnkg/production/80403bd0d67d6ea495358ce75e8100de0394a537-3667x2568.jpg",
-  "readMin": 10,
-  "tag": "#Reconstruction"
- },
- {
-  "n": 7,
-  "slug": "the-fourteenth-amendment-and-cruikshank",
-  "title": "The Colfax Massacre and United States v. Cruikshank",
-  "dek": "How a Louisiana massacre and a Supreme Court ruling in 1876 narrowed the reach of the Bill of Rights for nearly a century.",
-  "releaseAt": "2026-12-20T17:30:00Z",
-  "img": "https://cdn.sanity.io/images/vbnsqnkg/production/77c1eec7a8b1aeb60e0ef794850ccfc8b4dad245-1920x2880.jpg",
-  "readMin": 10,
-  "tag": "#Cruikshank"
- },
- {
-  "n": 8,
-  "slug": "nfa-miller-and-the-gun-control-act",
-  "title": "The Gangster Era to 1968: The NFA, Miller and the Gun Control Act",
-  "dek": "The first federal gun laws, the one Supreme Court case on the amendment for 69 years, and the law passed after the assassinations of the 1960s.",
-  "releaseAt": "2026-12-23T17:30:00Z",
-  "img": "https://cdn.sanity.io/images/vbnsqnkg/production/ca5b96b017386f6daa39a22f595d56ac0ea12909-1920x3124.jpg",
-  "readMin": 11,
-  "tag": "#NFA"
- },
- {
-  "n": 9,
-  "slug": "fopa-brady-and-the-assault-weapons-ban",
-  "title": "1986 to 2004: FOPA, the Brady Act and the Assault Weapons Ban",
-  "dek": "A rollback, a background-check law and a ten-year ban. Three laws in 18 years and what the record shows about each.",
-  "releaseAt": "2026-12-26T17:30:00Z",
-  "img": "https://cdn.sanity.io/images/vbnsqnkg/production/c35b4cb0e8fa4c4a6c97520339dd9890d83d1a5b-1000x694.jpg",
-  "readMin": 11,
-  "tag": "#BradyAct"
- },
- {
-  "n": 10,
-  "slug": "heller-and-mcdonald-the-individual-right",
-  "title": "District of Columbia v. Heller and McDonald: The Individual Right Is Recognized",
-  "dek": "In 2008 the Supreme Court said what 217 years of silence had left open. Two years later it applied the right to the states.",
-  "releaseAt": "2026-12-29T17:30:00Z",
-  "img": "https://cdn.sanity.io/images/vbnsqnkg/production/ee371adc31a60b4414d15979e0a9cf52527eb92c-3840x2948.jpg",
-  "readMin": 11,
-  "tag": "#Heller"
- },
- {
-  "n": 11,
-  "slug": "bruen-and-rahimi-history-as-the-test",
-  "title": "Bruen and Rahimi: When History Became the Test",
-  "dek": "The 2022 decision that threw out interest-balancing and the 2024 decision that explained its limits.",
-  "releaseAt": "2027-01-01T17:30:00Z",
-  "img": "https://cdn.sanity.io/images/vbnsqnkg/production/3c288718334ee65b32edbc0f6cf289e06f8c29e8-3840x2979.jpg",
-  "readMin": 11,
-  "tag": "#Bruen"
- },
- {
-  "n": 12,
-  "slug": "the-landscape-today-where-2a-stands",
-  "title": "The Landscape Today: Where the Second Amendment Stands",
-  "dek": "The law, the courts, the states and the numbers, laid out plainly.",
-  "releaseAt": "2027-01-04T17:30:00Z",
-  "img": "https://cdn.sanity.io/images/vbnsqnkg/production/a958b9bb8acb77d70c85d2d6495998b1b106dfff-3840x2896.jpg",
-  "readMin": 12,
-  "tag": "#2ANews"
- },
- {
-  "n": 13,
-  "slug": "what-gun-control-advocates-want",
-  "title": "What the Gun-Control Movement Says It Wants, in Its Own Words",
-  "dek": "Stated goals, written proposals and the difference between a ban, a buyback and confiscation. Primary sources, not slogans.",
-  "releaseAt": "2027-01-07T17:30:00Z",
-  "img": "https://cdn.sanity.io/images/vbnsqnkg/production/0bb5f6ec0f4d0055287382e6f628cf8a3604097f-3840x3043.jpg",
-  "readMin": 12,
-  "tag": "#GunPolicy"
- },
- {
-  "n": 14,
-  "slug": "how-it-reaches-your-life",
-  "title": "How It Reaches Your Life: Permits, Waits, Travel and Cost",
-  "dek": "Where law touches an ordinary gun owner: carrying, buying, moving, storing and paying.",
-  "releaseAt": "2027-01-10T17:30:00Z",
-  "img": "https://cdn.sanity.io/images/vbnsqnkg/production/4dce4e42fe2761c8c3ac26e39229b364f638ba75-3840x2829.jpg",
-  "readMin": 11,
-  "tag": "#GunOwners"
- },
- {
-  "n": 15,
-  "slug": "how-to-protect-your-rights",
-  "title": "How to Protect Your Rights: A Practical Plan",
-  "dek": "Vote, join, fund, train and teach. An interactive plan built from what actually moves laws and courts.",
-  "releaseAt": "2027-01-13T17:30:00Z",
-  "img": "https://cdn.sanity.io/images/vbnsqnkg/production/5d494a91c4ae048ceb8089a21084b5eab5069bec-1920x2952.jpg",
-  "readMin": 10,
-  "tag": "#2AAction"
- }
+  {
+    "n": 2,
+    "slug": "english-roots-of-the-right-to-arms",
+    "title": "Before 1791: The English Roots of the Right to Arms",
+    "dek": "A king disarmed his Protestant subjects, was driven out, and Parliament wrote a right into law. The founders inherited both the right and the fear.",
+    "releaseAt": "2026-12-05T17:30:00Z",
+    "img": "https://cdn.sanity.io/images/vbnsqnkg/production/b20258b90244b4a52d5929a6de12064e8fc94732-3840x3139.jpg",
+    "readMin": 9,
+    "tag": "#BillOfRights1689"
+  },
+  {
+    "n": 3,
+    "slug": "lexington-and-concord-why-arms-came-first",
+    "title": "April 19, 1775: Why the Founders Put Arms First",
+    "dek": "The war began over gunpowder and cannon. It explains why the generation that wrote the Bill of Rights treated arms as the first line of defense.",
+    "releaseAt": "2026-12-08T17:30:00Z",
+    "img": "https://cdn.sanity.io/images/vbnsqnkg/production/498b3c0bdcdd298d9e7964bab71b4810c2af2cbe-3840x2989.jpg",
+    "readMin": 9,
+    "tag": "#Lexington"
+  },
+  {
+    "n": 4,
+    "slug": "state-declarations-and-the-missing-bill-of-rights",
+    "title": "The Missing Bill of Rights: Mason, Henry and the Demand for Amendments",
+    "dek": "The Constitution of 1787 had no bill of rights. The states had already written theirs, and the fight over that gap produced the Second Amendment.",
+    "releaseAt": "2026-12-11T17:30:00Z",
+    "img": "https://cdn.sanity.io/images/vbnsqnkg/production/999c4cd30c9e7355a12b2134e065146e59e53377-772x900.jpg",
+    "readMin": 10,
+    "tag": "#GeorgeMason"
+  },
+  {
+    "n": 5,
+    "slug": "federalist-papers-armed-people-and-militias",
+    "title": "Federalist 29 and 46: What Hamilton and Madison Said About Arms",
+    "dek": "Two of the most-cited essays on the subject, read in full context, and the Militia Act of 1792.",
+    "releaseAt": "2026-12-14T17:30:00Z",
+    "img": "https://cdn.sanity.io/images/vbnsqnkg/production/2ff5dccb04ab1d9095d8a8448a6d2002951c3107-1920x3056.jpg",
+    "readMin": 10,
+    "tag": "#FederalistPapers"
+  },
+  {
+    "n": 6,
+    "slug": "reconstruction-freedmen-and-the-right-to-arms",
+    "title": "Reconstruction: The Black Codes, the Freedmen and the Right to Arms",
+    "dek": "Southern states disarmed freed people. Congress answered with the Freedmen's Bureau Act and the Fourteenth Amendment. The record is central to how courts read the right today.",
+    "releaseAt": "2026-12-17T17:30:00Z",
+    "img": "https://cdn.sanity.io/images/vbnsqnkg/production/80403bd0d67d6ea495358ce75e8100de0394a537-3667x2568.jpg",
+    "readMin": 10,
+    "tag": "#Reconstruction"
+  },
+  {
+    "n": 7,
+    "slug": "the-fourteenth-amendment-and-cruikshank",
+    "title": "The Colfax Massacre and United States v. Cruikshank",
+    "dek": "How a Louisiana massacre and a Supreme Court ruling in 1876 narrowed the reach of the Bill of Rights for nearly a century.",
+    "releaseAt": "2026-12-20T17:30:00Z",
+    "img": "https://cdn.sanity.io/images/vbnsqnkg/production/77c1eec7a8b1aeb60e0ef794850ccfc8b4dad245-1920x2880.jpg",
+    "readMin": 10,
+    "tag": "#Cruikshank"
+  },
+  {
+    "n": 8,
+    "slug": "nfa-miller-and-the-gun-control-act",
+    "title": "The Gangster Era to 1968: The NFA, Miller and the Gun Control Act",
+    "dek": "The first federal gun laws, the one Supreme Court case on the amendment for 69 years, and the law passed after the assassinations of the 1960s.",
+    "releaseAt": "2026-12-23T17:30:00Z",
+    "img": "https://cdn.sanity.io/images/vbnsqnkg/production/ca5b96b017386f6daa39a22f595d56ac0ea12909-1920x3124.jpg",
+    "readMin": 11,
+    "tag": "#NFA"
+  },
+  {
+    "n": 9,
+    "slug": "fopa-brady-and-the-assault-weapons-ban",
+    "title": "1986 to 2004: FOPA, the Brady Act and the Assault Weapons Ban",
+    "dek": "A rollback, a background-check law and a ten-year ban. Three laws in 18 years and what the record shows about each.",
+    "releaseAt": "2026-12-26T17:30:00Z",
+    "img": "https://cdn.sanity.io/images/vbnsqnkg/production/c35b4cb0e8fa4c4a6c97520339dd9890d83d1a5b-1000x694.jpg",
+    "readMin": 11,
+    "tag": "#BradyAct"
+  },
+  {
+    "n": 10,
+    "slug": "heller-and-mcdonald-the-individual-right",
+    "title": "District of Columbia v. Heller and McDonald: The Individual Right Is Recognized",
+    "dek": "In 2008 the Supreme Court said what 217 years of silence had left open. Two years later it applied the right to the states.",
+    "releaseAt": "2026-12-29T17:30:00Z",
+    "img": "https://cdn.sanity.io/images/vbnsqnkg/production/ee371adc31a60b4414d15979e0a9cf52527eb92c-3840x2948.jpg",
+    "readMin": 11,
+    "tag": "#Heller"
+  },
+  {
+    "n": 11,
+    "slug": "bruen-and-rahimi-history-as-the-test",
+    "title": "Bruen and Rahimi: When History Became the Test",
+    "dek": "The 2022 decision that threw out interest-balancing and the 2024 decision that explained its limits.",
+    "releaseAt": "2027-01-01T17:30:00Z",
+    "img": "https://cdn.sanity.io/images/vbnsqnkg/production/3c288718334ee65b32edbc0f6cf289e06f8c29e8-3840x2979.jpg",
+    "readMin": 11,
+    "tag": "#Bruen"
+  },
+  {
+    "n": 12,
+    "slug": "the-landscape-today-where-2a-stands",
+    "title": "The Landscape Today: Where the Second Amendment Stands",
+    "dek": "The law, the courts, the states and the numbers, laid out plainly.",
+    "releaseAt": "2027-01-04T17:30:00Z",
+    "img": "https://cdn.sanity.io/images/vbnsqnkg/production/a958b9bb8acb77d70c85d2d6495998b1b106dfff-3840x2896.jpg",
+    "readMin": 12,
+    "tag": "#2ANews"
+  },
+  {
+    "n": 13,
+    "slug": "what-gun-control-advocates-want",
+    "title": "What the Gun-Control Movement Says It Wants, in Its Own Words",
+    "dek": "Stated goals, written proposals and the difference between a ban, a buyback and confiscation. Primary sources, not slogans.",
+    "releaseAt": "2027-01-07T17:30:00Z",
+    "img": "https://cdn.sanity.io/images/vbnsqnkg/production/0bb5f6ec0f4d0055287382e6f628cf8a3604097f-3840x3043.jpg",
+    "readMin": 12,
+    "tag": "#GunPolicy"
+  },
+  {
+    "n": 14,
+    "slug": "how-it-reaches-your-life",
+    "title": "How It Reaches Your Life: Permits, Waits, Travel and Cost",
+    "dek": "Where law touches an ordinary gun owner: carrying, buying, moving, storing and paying.",
+    "releaseAt": "2027-01-10T17:30:00Z",
+    "img": "https://cdn.sanity.io/images/vbnsqnkg/production/4dce4e42fe2761c8c3ac26e39229b364f638ba75-3840x2829.jpg",
+    "readMin": 11,
+    "tag": "#GunOwners"
+  },
+  {
+    "n": 15,
+    "slug": "how-to-protect-your-rights",
+    "title": "How to Protect Your Rights: A Practical Plan",
+    "dek": "Vote, join, fund, train and teach. An interactive plan built from what actually moves laws and courts.",
+    "releaseAt": "2027-01-13T17:30:00Z",
+    "img": "https://cdn.sanity.io/images/vbnsqnkg/production/5d494a91c4ae048ceb8089a21084b5eab5069bec-1920x2952.jpg",
+    "readMin": 10,
+    "tag": "#2AAction"
+  },
+  {
+    "n": 16,
+    "slug": "2028-blue-wave-court-expansion-and-the-second-amendment",
+    "title": "2028, the Blue Wave and a Bigger Court: What It Could Mean for the Second Amendment",
+    "dek": "Democrats won the House, the Senate and Texas in 2026, and a new campaign pushes a 13-justice Court. What a bigger Court could and could not do to the right.",
+    "releaseAt": "2027-01-16T17:30:00Z",
+    "img": "https://cdn.sanity.io/images/vbnsqnkg/production/a1837c4feaa45d71502b70b8aadaf9c4aa0f0251-3840x2448.jpg",
+    "readMin": 12,
+    "tag": "#2028"
+  },
+  {
+    "n": 17,
+    "slug": "what-socialism-means-today-and-what-it-means-for-gun-rights",
+    "title": "What Socialism Means Today, and What It Means for Gun Rights",
+    "dek": "Socialism, communism and social democracy are not the same. What the American movement proposes, who governs the countries people name, and what each does with guns.",
+    "releaseAt": "2027-01-19T17:30:00Z",
+    "img": "https://cdn.sanity.io/images/vbnsqnkg/production/282bc52dd7663254ed33418ac0099806615b8135-2059x2625.jpg",
+    "readMin": 13,
+    "tag": "#Socialism"
+  }
 ]

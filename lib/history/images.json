@@ -148,5 +148,27 @@
     "source": "https://commons.wikimedia.org/wiki/File:The_Minute_Man,_Concord,_Mass_(66007).jpg",
     "bytes": 1733582,
     "status": 200
+  },
+  "c16": {
+    "url": "https://cdn.sanity.io/images/vbnsqnkg/production/a1837c4feaa45d71502b70b8aadaf9c4aa0f0251-3840x2448.jpg",
+    "w": 3840,
+    "h": 2448,
+    "license": "Public domain",
+    "artist": "Carol M. Highsmith",
+    "source": "https://commons.wikimedia.org/wiki/File:Washington,_D.C._-_2007_aerial_view.jpg",
+    "title": "File:Washington, D.C. - 2007 aerial view.jpg",
+    "bytes": 3142440,
+    "status": 200
+  },
+  "c17": {
+    "url": "https://cdn.sanity.io/images/vbnsqnkg/production/282bc52dd7663254ed33418ac0099806615b8135-2059x2625.jpg",
+    "w": 2059,
+    "h": 2625,
+    "license": "Public domain",
+    "artist": "Carol M. Highsmith",
+    "source": "https://commons.wikimedia.org/wiki/File:National_Mall,_Lincoln_Memorial_04448v.jpg",
+    "title": "File:National Mall, Lincoln Memorial 04448v.jpg",
+    "bytes": 3288277,
+    "status": 200
   }
 }
