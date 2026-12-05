@@ -12,16 +12,6 @@ export const NAV = [
       { label: '🏭 Manufacturer Press Releases',   href: '/news/manufacturer-press-releases', desc: 'New announcements straight from the makers' },
     ]
   },
-  {
-    label: '📚 2A History', href: '/2a-history',
-    children: [
-      { label: '📚 Series hub: all 15 chapters', href: '/2a-history', desc: 'The complete story of the Second Amendment, 1689 to today' },
-      ...PARTS.flatMap(pt => [
-        { header: true, label: `Part ${pt.id} · ${pt.name}`, href: `#part-${pt.id}`, desc: pt.range },
-        ...CHAPTERS.filter(c => c.part === pt.id).map(c => ({ label: `${c.n}. ${c.label}`, href: hrefOf(c), desc: c.title, releaseAt: c.releaseAt })),
-      ]),
-    ]
-  },
   { label: '💰 Deals', href: '/deals' },
   {
     label: '📜 Laws', href: '/laws',
@@ -60,6 +50,16 @@ export const NAV = [
     ]
   },
   { label: '📖 Blog', href: '/blog' },
+  {
+    label: '📚 2A History', href: '/2a-history',
+    children: [
+      { label: '📚 Series hub: all 15 chapters', href: '/2a-history', desc: 'The complete story of the Second Amendment, 1689 to today' },
+      ...PARTS.flatMap(pt => [
+        { header: true, label: `Part ${pt.id} · ${pt.name}`, href: `#part-${pt.id}`, desc: pt.range },
+        ...CHAPTERS.filter(c => c.part === pt.id).map(c => ({ label: `${c.n}. ${c.label}`, href: hrefOf(c), desc: c.title, releaseAt: c.releaseAt })),
+      ]),
+    ]
+  },
   { label: '📺 Videos',    href: '/video'     },
   { label: '🏆 Giveaways', href: '/giveaways' },
 ]
