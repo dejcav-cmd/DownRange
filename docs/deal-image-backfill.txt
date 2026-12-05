@@ -1,34 +1,24 @@
-600 scanned, 28 need a real image, 6 coupon posts skipped
+600 scanned, 18 need a real image, 5 coupon posts skipped
 
-  + HUXWRX SAFETY CO Flow 9k Ti 9mm Black Incl 1/2x2 — 16357b 741x600 sha=64f6ff8dac4e
-  + ATI Alpha Maxx 5.56X45mm 7.5" 60rd Pistol, Black — 34863b 1000x506 sha=68784340db39
-  + Heckler & Koch SP5K 4.5" 9mm Pistol With Century — 13500b 506x324 sha=ab3eb9cd56b7
-  + Scorpion Ammo 300BO 220gr Subsonic FMJ 20rd - $1 — 48232b 800x800 sha=67753320541e
-  + Blazer Ammunition Blazer Brass 9mm 115 Grain Ful — 53457b 800x600 sha=5dd0ebff68cd
-  + Sig Sauer Tango-MSR 1-6x24mm LPVO Rifle Scope +  — 47978b 1210x628 sha=8ecef99d1fc5
-  + Chiappa Honcho Tactical 12 Gauge 14" Bbl 5rd Sho — 12615b 711x155 sha=fe468ed5ae67
-  + Arex Delta L OR 4.5" 9mm 17rd Semi-Automatic Pis — 187481b 1000x666 sha=e157086aff86
-  + Cedar Mill Pick & Pluck Pistol Case - SOCOM Blac — 686004b 745x775 sha=b33b0a0043af
-  + SilencerCo Osprey 45 ACP 2.0 - Silencer - $629.9 — 68429b 597x378 sha=d3a42c4499d4
-  + HI-Point Hush-Point .22 1/2x28 Suppressor - Blac — 46613b 543x232 sha=19ff311f2798
-  + HI-POINT Hush-Point 45/9 1/2x28 & .578x28 Suppre — 54609b 600x600 sha=a2977f6b0c90
-  + Davidson Defense Paladin Nitride Barrel G19 Gen  — 31532b 630x630 sha=1ecfddf0575e
-  + Benelli Tactical M4 EXT 18.5" 12GA 7rd Semi Auto — 140860b 1500x324 sha=f1315961ea6d
-  + Stoeger M3000 M3K 3Gun 12 Gauge 3" 24" 10rd Semi — 22442b 600x129 sha=9cd9af124b69
-  + Ruger Mini-14 Rifle .300 Blackout 16" Barrel 20r — 63298b 773x341 sha=6f01a503f198
-  + Triggertech R700 Single-Stage (Right) Trigger -  — 212686b 981x1000 sha=2e90a9047465
-  + Rugged Suppressors Obsidian 9 - $658 + Free Ship — 22854b 663x947 sha=7022ea50a43d
-  + Glock 42 .380 ACP 3.2" 6RD Custom "Glock & Roses — 167294b 560x384 sha=cf732a9d6bf5
-  + Kimber 1911 Tactical Custom II 45 ACP 5" 8RD Pis — 92991b 566x386 sha=63a1ac4c20ba
-  + Savage Arms 110 Predator 6.5 Creedmoor 24" 6rd R — 116504b 1125x179 sha=5077d1154d52
+  x Springfield 2020 Rimfire Classic .22LR 20" 10RD  — image not downloadable
+  + Remington UMC .223 Rem, 55 Grain FMJ, 300 Round  — 289820b 628x583 sha=fd45864b722d
+  + Winchester Silvertip .300 Blackout Ammunition 15 — 282935b 618x440 sha=a5cee1a92d20
+  + Sig Sauer MCX Spear 7.62x51mm 16" Barrel 20RD Ri — 176763b 899x384 sha=6cf359bcf9f5
+  + Noveske N4 Gen 4 Rifle 5.56 NATO 16” Barrel 30rd — 173919b 1195x430 sha=d746ec635b52
+  + Mossberg 500 Combo Field / Deer 20 GA 22/24" Bbl — 9650b 500x333 sha=07933ef5d901
+  + Desert Tech WLVRN 5.56 NATO 16" barrel 30 Rnds F — 66027b 1500x485 sha=e08f4fa52182
+  + Sig Sauer P365X Shark Coast Tactical Debacle 9mm — 337583b 829x589 sha=56190da42e2c
+  + SLR Rifleworks Premium Bolt Carrier Group Black  — 16455b 780x192 sha=09fabae7be27
+  + Zaffiri Blowhole Compensator for G43x/48 SPECTRU — 19781b 376x383 sha=462f2ffe78d7
+  + CMMG DISSENT Mk4 .300 Blackout 6.5" barrel 30 Rn — 25245b 680x411 sha=501567253b17
+  + Sig Sauer P365 9mm 3.1" Bbl 10rd Micro-Compact P — 267183b 847x709 sha=58cc4a569675
   x Winchester Target & Practice 9mm Luger Ammo 115  — unreachable after retries
-  + Tisas 1911 Duty 9 DS Comp 9mm 5" 17rd Pistol - $ — 15244b 502x407 sha=aed43da67965
   x Ruger PC Carbine 9mm Luger – 17-Shot THREADED BB — image not downloadable
   x Nano Roni, Glock 17/19/19X/22/23/25/31/32/45 - F — image not downloadable
   x MAGNUM RESEARCH BFR 350 Legend 7.5" 6rd Revolver — image not downloadable
   x KCI 30 Carbine Magazine 15-Rounder KCI-MZ025 (Bl — image not downloadable
   x Kel-Tec SUB-SDP, 9mm, 6.00" Threaded Barrel, 17  — image not downloadable
 
-fixed 22, failed 6  (78% success)
-distinct images: 22 across 22 deals
+fixed 11, failed 7  (61% success)
+distinct images: 11 across 11 deals
 PASS — no image shared between products
