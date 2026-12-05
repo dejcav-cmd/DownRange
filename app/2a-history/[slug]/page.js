@@ -64,7 +64,7 @@ export default async function Page({ params }) {
       {schema.map((s, i) => <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(s) }} />)}
       <Masthead />
       <BreakingTicker alerts={alerts} />
-      <Chapter ch={chapter} content={{ ...content, blocks }} hero={hero} prev={nav(CHAPTERS[idx - 1])} next={nav(CHAPTERS[idx + 1])} total={CHAPTERS.length} url={url} />
+      <Chapter ch={chapter} content={{ ...content, blocks }} hero={hero} prev={nav(CHAPTERS[idx - 1])} next={nav(CHAPTERS[idx + 1])} total={CHAPTERS.length} url={url} all={CHAPTERS.map((c) => nav(c))} />
       <Footer />
     </>
   )

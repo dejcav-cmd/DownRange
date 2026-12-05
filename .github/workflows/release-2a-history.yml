@@ -7,6 +7,9 @@ on:
     - cron: '0 17 5,8,11,14,17,20,23,26,29 12 *'
     - cron: '45 17 5,8,11,14,17,20,23,26,29 12 *'
     - cron: '0 17 1,4,7,10,13 1 *'
+    # GitHub can drop or delay scheduled runs; later runs are safe because the log guard blocks duplicates
+    - cron: '15 18,19,20,22 5,8,11,14,17,20,23,26,29 12 *'
+    - cron: '15 18,19,20,22 1,4,7,10,13 1 *'
     - cron: '45 17 1,4,7,10,13 1 *'
   workflow_dispatch:
     inputs:

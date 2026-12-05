@@ -16,6 +16,10 @@ import SocialIcons from '../ui/SocialIcons'
 export default function Masthead() {
   const pathname = usePathname()
   const [dateStr, setDateStr] = useState('')
+  const [nowTs, setNowTs] = useState(0)
+  useEffect(() => { setNowTs(Date.now()) }, [])
+  const resolveKids = (kids) => kids.map(k => (k.releaseAt && nowTs && new Date(k.releaseAt).getTime() > nowTs)
+    ? { ...k, href: '/2a-history', desc: 'Coming ' + new Date(k.releaseAt).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'America/New_York' }) } : k)
   const [menuOpen, setMenuOpen] = useState(false)
   const [openDrop, setOpenDrop] = useState(null)
   const [mobileExpanded, setMobileExpanded] = useState(null)
@@ -166,10 +170,10 @@ export default function Masthead() {
                     {hasChildren && <span style={{ fontSize:'8px', color: active ? '#C8922A' : '#6B7280', marginTop:'1px' }}>▼</span>}
                   </Link>
                   {hasChildren && (
-                    <div className={`nav-drop${isOpen ? ' open' : ''}`}
+                    <div className={`nav-drop${isOpen ? ' open' : ''}`} style={item.children.length > 8 ? { maxHeight: '70vh', overflowY: 'auto' } : undefined}
                       onMouseEnter={() => openDropdown(item.label)}
                       onMouseLeave={closeDropdown}>
-                      {item.children.map(child => (
+                      {resolveKids(item.children).map(child => (
                         <Link key={child.href} href={child.href} className="nav-drop-item">
                           <span className="ndi-label">{child.label}</span>
                           {child.desc && <span className="ndi-desc">{child.desc}</span>}
@@ -256,7 +260,7 @@ export default function Masthead() {
               </button>
               {exp && (
                 <div style={{ background:'var(--bg2)' }}>
-                  {item.children.map(child => (
+                  {resolveKids(item.children).map(child => (
                     <Link key={child.href} href={child.href} onClick={() => setMenuOpen(false)} className="mob-child">
                       {child.label}
                     </Link>

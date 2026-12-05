@@ -186,4 +186,19 @@ a.hx-card:hover .hx-card-img img{transform:scale(1.08)}
 .hx-method p{margin:0;font-size:14px;line-height:1.6;color:#CFCABD}
 @media(max-width:960px){.hx-body{grid-template-columns:1fr}.hx-toc{display:none}.hx-hero-card{display:none}.hx-bar{grid-template-columns:1fr auto}.hx-bar-l{grid-column:1/-1}.hx-pn{grid-template-columns:1fr}.hx-era-card{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.hx-hero-img{animation:none}.hx.js .rv{opacity:1;transform:none;transition:none}}
+.hx-bar{position:sticky;bottom:0;z-index:40;display:flex;align-items:stretch;justify-content:center;gap:0;background:rgba(9,9,11,.94);backdrop-filter:blur(8px);border-top:1px solid #2A2F38}
+.hx-bar-a{flex:0 0 auto;display:flex;align-items:center;gap:6px;padding:14px 18px;font:700 12px 'IBM Plex Mono',monospace;letter-spacing:.08em;color:#E5A83A;text-decoration:none;text-transform:uppercase}
+.hx-bar-a.off{color:#4B5563}
+.hx-bar-a:hover:not(.off){background:#16191F}
+.hx-bar-m{position:relative;flex:1 1 auto;max-width:560px;text-align:center}
+.hx-bar-m summary{list-style:none;cursor:pointer;padding:14px 10px;font:600 11px 'IBM Plex Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:#E5E5E5}
+.hx-bar-m summary::-webkit-details-marker{display:none}
+.hx-bar-m ol{position:absolute;bottom:100%;left:0;right:0;max-height:60vh;overflow-y:auto;margin:0;padding:6px 0;list-style:none;text-align:left;background:#111318;border:1px solid #2A2F38;border-bottom:none}
+.hx-bar-m li a,.hx-bar-m li .soon{display:flex;gap:10px;align-items:baseline;padding:9px 14px;font:500 13px 'IBM Plex Sans',sans-serif;color:#D1D5DB;text-decoration:none}
+.hx-bar-m li a:hover{background:#16191F;color:#fff}
+.hx-bar-m li i{font:700 11px 'IBM Plex Mono',monospace;color:#C8922A;font-style:normal;min-width:20px}
+.hx-bar-m li.on a{color:#E5A83A;background:#16191F}
+.hx-bar-m li .soon{color:#6B7280}
+.hx-bar-m li .soon em{margin-left:auto;font:500 10px 'IBM Plex Mono',monospace;font-style:normal;color:#6B7280}
+@media(max-width:600px){.hx-bar-a{padding:14px 12px}.hx-bar-m summary{font-size:10px}}
 `

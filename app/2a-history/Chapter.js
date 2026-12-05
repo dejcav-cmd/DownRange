@@ -28,7 +28,7 @@ function Block({ b, slug }) {
   }
 }
 
-export default function Chapter({ ch, content, hero, prev, next, total, url }) {
+export default function Chapter({ ch, content, hero, prev, next, total, url, all = [] }) {
   const p = useProgress()
   const [active, setActive] = useState('')
   const [copied, setCopied] = useState(false)
@@ -105,6 +105,24 @@ export default function Chapter({ ch, content, hero, prev, next, total, url }) {
               : <div className="hx-pn-a r soon"><small>Next · Chapter {next.n}</small><b>{next.title}</b><em>Publishes {next.dateLabel}</em></div>) : <Link href="/2a-history" className="hx-pn-a r"><small>You finished the series</small><b>Back to the 2A History hub</b></Link>}
           </nav>
         </article>
+      </div>
+
+      <div className="hx-bar" role="navigation" aria-label="Series navigation">
+        {prev ? <Link href={prev.href} className="hx-bar-a" aria-label={'Previous chapter: ' + prev.title}>← <span>Ch {prev.n}</span></Link> : <span className="hx-bar-a off">←</span>}
+        <details className="hx-bar-m">
+          <summary>Chapter {ch.n} of {total} · All chapters ▴</summary>
+          <ol>
+            <li><Link href="/2a-history">2A History hub</Link></li>
+            {all.map((c) => (
+              <li key={c.n} className={c.n === ch.n ? 'on' : ''}>
+                {c.released
+                  ? <Link href={c.href}><i>{c.n}</i>{c.title}</Link>
+                  : <span className="soon"><i>{c.n}</i>{c.title}<em>{c.dateLabel}</em></span>}
+              </li>
+            ))}
+          </ol>
+        </details>
+        {next && next.released ? <Link href={next.href} className="hx-bar-a" aria-label={'Next chapter: ' + next.title}><span>Ch {next.n}</span> →</Link> : <span className="hx-bar-a off">{next ? 'Soon' : '→'}</span>}
       </div>
     </div>
   )
