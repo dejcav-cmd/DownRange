@@ -19,7 +19,7 @@ export default function Masthead() {
   const [nowTs, setNowTs] = useState(0)
   useEffect(() => { setNowTs(Date.now()) }, [])
   const resolveKids = (kids) => kids.map(k => (k.releaseAt && nowTs && new Date(k.releaseAt).getTime() > nowTs)
-    ? { ...k, href: '/2a-history', desc: 'Coming ' + new Date(k.releaseAt).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'America/New_York' }) } : k)
+    ? { ...k, desc: 'Coming ' + new Date(k.releaseAt).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'America/New_York' }) } : k)
   const [menuOpen, setMenuOpen] = useState(false)
   const [openDrop, setOpenDrop] = useState(null)
   const [mobileExpanded, setMobileExpanded] = useState(null)
