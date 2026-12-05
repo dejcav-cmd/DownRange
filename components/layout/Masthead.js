@@ -23,6 +23,7 @@ export default function Masthead() {
   const [menuOpen, setMenuOpen] = useState(false)
   const [openDrop, setOpenDrop] = useState(null)
   const [mobileExpanded, setMobileExpanded] = useState(null)
+  const [openSub, setOpenSub] = useState(null)
   const [feedbackOpen, setFeedbackOpen] = useState(false)
   const [hiddenNav, setHiddenNav] = useState([])
 
@@ -170,11 +171,29 @@ export default function Masthead() {
                     {hasChildren && <span style={{ fontSize:'8px', color: active ? '#C8922A' : '#6B7280', marginTop:'1px' }}>▼</span>}
                   </Link>
                   {hasChildren && (
-                    <div className={`nav-drop${isOpen ? ' open' : ''}`} style={item.children.length > 8 ? { maxHeight: '70vh', overflowY: 'auto' } : undefined}
+                    <div className={`nav-drop${isOpen ? ' open' : ''}`} 
                       onMouseEnter={() => openDropdown(item.label)}
                       onMouseLeave={closeDropdown}>
-                      {resolveKids(item.children).map(child => child.header ? (
-                        <div key={child.href} style={{ padding:'10px 16px 4px', fontFamily:"'IBM Plex Mono',monospace", fontSize:'10px', fontWeight:700, letterSpacing:'0.12em', textTransform:'uppercase', color:'#C8922A', borderTop:'1px solid #1F2428' }}>{child.label} <span style={{ color:'#6B7280', fontWeight:500 }}>{child.desc}</span></div>
+                      {resolveKids(item.children).map(child => child.children ? (
+                        <div key={child.href} style={{ position:'relative' }}
+                          onMouseEnter={() => setOpenSub(child.href)} onMouseLeave={() => setOpenSub(null)}>
+                          <button type="button" className="nav-drop-item" aria-expanded={openSub === child.href}
+                            onClick={() => setOpenSub(openSub === child.href ? null : child.href)}
+                            style={{ width:'100%', textAlign:'left', background: openSub === child.href ? '#16191F' : 'none', border:'none', cursor:'pointer' }}>
+                            <span className="ndi-label">◂ {child.label}</span>
+                            {child.desc && <span className="ndi-desc">{child.desc}</span>}
+                          </button>
+                          {openSub === child.href && (
+                            <div style={{ position:'absolute', top:-8, right:'100%', minWidth:300, maxHeight:'70vh', overflowY:'auto', background:'#0A0B0C', border:'1px solid #1F2428', borderTop:'2px solid var(--gold)', padding:6, zIndex:210, boxShadow:'0 12px 40px rgba(0,0,0,0.9)' }}>
+                              {resolveKids(child.children).map(g => (
+                                <Link key={g.href} href={g.href} className="nav-drop-item">
+                                  <span className="ndi-label">{g.label}</span>
+                                  {g.desc && <span className="ndi-desc">{g.desc}</span>}
+                                </Link>
+                              ))}
+                            </div>
+                          )}
+                        </div>
                       ) : (
                         <Link key={child.href} href={child.href} className="nav-drop-item">
                           <span className="ndi-label">{child.label}</span>
@@ -262,8 +281,16 @@ export default function Masthead() {
               </button>
               {exp && (
                 <div style={{ background:'var(--bg2)' }}>
-                  {resolveKids(item.children).map(child => child.header ? (
-                    <div key={child.href} style={{ padding:'12px 16px 4px', fontFamily:"'IBM Plex Mono',monospace", fontSize:'10px', fontWeight:700, letterSpacing:'0.12em', textTransform:'uppercase', color:'#C8922A' }}>{child.label}</div>
+                  {resolveKids(item.children).map(child => child.children ? (
+                    <div key={child.href}>
+                      <button type="button" className="mob-child" onClick={() => setOpenSub(openSub === child.href ? null : child.href)}
+                        style={{ width:'100%', textAlign:'left', background:'none', border:'none', display:'flex', justifyContent:'space-between', color:'var(--gold)', fontWeight:700 }}>
+                        <span>{child.label}</span><span>{openSub === child.href ? '▴' : '▾'}</span>
+                      </button>
+                      {openSub === child.href && resolveKids(child.children).map(g => (
+                        <Link key={g.href} href={g.href} onClick={() => setMenuOpen(false)} className="mob-child" style={{ paddingLeft: 32 }}>{g.label} <span style={{ color:'var(--text-dim)', fontSize:11 }}>{g.desc && g.desc.startsWith('Coming') ? g.desc : ''}</span></Link>
+                      ))}
+                    </div>
                   ) : (
                     <Link key={child.href} href={child.href} onClick={() => setMenuOpen(false)} className="mob-child">
                       {child.label}
