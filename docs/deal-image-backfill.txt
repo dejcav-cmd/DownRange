@@ -1,45 +1,34 @@
-600 scanned, 38 need a real image, 7 coupon posts skipped
+600 scanned, 28 need a real image, 6 coupon posts skipped
 
-  + Hornady Frontier FMJ 5.56mm Rifle Ammunition 150 — 18013b 400x368 sha=acadac5ec0eb
-  + Winchester USA Target FMJ 9mm Handgun Ammunition — 46636b 600x462 sha=ce3ff0fef78b
-  + Hornady Frontier FMJ Ammo Can 5.56x45mm NATO Rif — 30839b 806x530 sha=aaf30ad7b24f
-  + NBS Mil-Spec AR-15 Safety Detent Spring - $1.05 — 35421b 1000x853 sha=02bcb7eab4d2
-  + Hornady 300 Blackout 125 gr FMJ Frontier 20/Box  — 77771b 1000x666 sha=59e76501dd5a
-  + TacFire AR-15 .223 / 5.56 Unassembled Pistol Kit — 52142b 1169x492 sha=7a350f6c88c7
-  + Winchester XPR Extreme 308 Winchester Bolt-Actio — 20191b 1345x190 sha=00925cc892a6
-  + Remington Range .45 ACP 230 Grain FMJ 1000 Rnds  — 67375b 862x469 sha=b87ded6e5829
-  + Remington Express Extra Long Range Loads 20 GA 2 — 21593b 344x380 sha=2846efc669ad
-  + GSG GERG2210FFT FireFly 22 LR 10+1 4" Tan Steel  — 50534b 949x708 sha=a396c98f8a53
-  + ZEV Technologies Optimized Match Grade Threaded  — 81650b 1500x913 sha=305a7254699f
-  + Sig Sauer Romeo3Max Pro Reflex Sight 8 MOA Red D — 33412b 800x566 sha=afe94e020b14
-  + DPMS DP-10 .308 Win 18" Threaded Barrel 20-Round — 14790b 729x169 sha=8957928c9a87
-  + 50% off CVLIFE 3.26" VG10 Damascus Folding Pocke — 53352b 679x730 sha=beb73f613010
-  + 30% off EZshoot 3 MOA Dot & 60 MOA Circle Red/Gr — 18890b 500x500 sha=f37802dca47c
-  + Beretta CX4 Storm Original Hard Case - $127.83 — 298681b 782x619 sha=139c6040d656
-  + 25% off CVLIFE JackalHowl 25MM Obj 3X Red Dot Ma — 29027b 500x500 sha=f3f9f7e8c89e
-  x SGM Tactical .45 ACP 26 Round Extended Magazine  — rejected: extreme portrait (151x600)
-  x ZEV Pro Match Barrel For Glock 17 GEN 5 - $145.5 — image not downloadable
-  x AR-15 4.6 oz H2 Buffer - $29.95 — image not downloadable
-  + NBS 2 to 1 Point Double Bungee Rifle Sling Black — 38383b 1000x853 sha=52240b5312fe
-  + Strike Industries MLOK Rail Covers - V2 - (Black — 76647b 933x700 sha=2dfd4ef095e6
-  + Arken EP-5 GENII 5-25x56 FFP Illuminated VPR/TOR — 89223b 630x630 sha=bafb06986458
-  + Amend2 Mod-3 AR-15 .223/5.56 30 Round Magazine,  — 12285b 636x523 sha=e3cc1a936584
-  + Savage Mark II FV-SR XP 22 WMR Bolt-Action Rimfi — 43372b 1350x526 sha=fa3291d85af6
-  ... 25/38  ok=22 fail=3
-  + Centurion Arms AR-15 5.56 Chrome Sandcutter Bolt — 213880b 1500x1000 sha=875cc3eda95f
-  + Hammerli Force B1 22 LR 16.1" 10-Rd Straight-Pul — 27347b 1350x426 sha=e626eb68e9de
-  + Pioneer Arms AK-47 7.62x39mm 30 Round Magazine ( — 22977b 1000x666 sha=625da63986e0
-  + Vortex Defender-ST Enclosed Solar 3 MOA Red Dot  — 373962b 1000x666 sha=487e839d7883
-  + ETS GEN 2 9mm 32-Round Extended Magazine for Glo — 192489b 890x895 sha=44027ba993a8
-  + Preorder - SIG SAUER P385 9mm 4" Blk X-Ray 3 17r — 15785b 600x420 sha=a8e57631ce84
-  + Marlin Model 1894 Trapper Magpul Edition, 10mm,  — 15336b 844x327 sha=fdb4d87afc52
+  + HUXWRX SAFETY CO Flow 9k Ti 9mm Black Incl 1/2x2 — 16357b 741x600 sha=64f6ff8dac4e
+  + ATI Alpha Maxx 5.56X45mm 7.5" 60rd Pistol, Black — 34863b 1000x506 sha=68784340db39
+  + Heckler & Koch SP5K 4.5" 9mm Pistol With Century — 13500b 506x324 sha=ab3eb9cd56b7
+  + Scorpion Ammo 300BO 220gr Subsonic FMJ 20rd - $1 — 48232b 800x800 sha=67753320541e
+  + Blazer Ammunition Blazer Brass 9mm 115 Grain Ful — 53457b 800x600 sha=5dd0ebff68cd
+  + Sig Sauer Tango-MSR 1-6x24mm LPVO Rifle Scope +  — 47978b 1210x628 sha=8ecef99d1fc5
+  + Chiappa Honcho Tactical 12 Gauge 14" Bbl 5rd Sho — 12615b 711x155 sha=fe468ed5ae67
+  + Arex Delta L OR 4.5" 9mm 17rd Semi-Automatic Pis — 187481b 1000x666 sha=e157086aff86
+  + Cedar Mill Pick & Pluck Pistol Case - SOCOM Blac — 686004b 745x775 sha=b33b0a0043af
+  + SilencerCo Osprey 45 ACP 2.0 - Silencer - $629.9 — 68429b 597x378 sha=d3a42c4499d4
+  + HI-Point Hush-Point .22 1/2x28 Suppressor - Blac — 46613b 543x232 sha=19ff311f2798
+  + HI-POINT Hush-Point 45/9 1/2x28 & .578x28 Suppre — 54609b 600x600 sha=a2977f6b0c90
+  + Davidson Defense Paladin Nitride Barrel G19 Gen  — 31532b 630x630 sha=1ecfddf0575e
+  + Benelli Tactical M4 EXT 18.5" 12GA 7rd Semi Auto — 140860b 1500x324 sha=f1315961ea6d
+  + Stoeger M3000 M3K 3Gun 12 Gauge 3" 24" 10rd Semi — 22442b 600x129 sha=9cd9af124b69
+  + Ruger Mini-14 Rifle .300 Blackout 16" Barrel 20r — 63298b 773x341 sha=6f01a503f198
+  + Triggertech R700 Single-Stage (Right) Trigger -  — 212686b 981x1000 sha=2e90a9047465
+  + Rugged Suppressors Obsidian 9 - $658 + Free Ship — 22854b 663x947 sha=7022ea50a43d
+  + Glock 42 .380 ACP 3.2" 6RD Custom "Glock & Roses — 167294b 560x384 sha=cf732a9d6bf5
+  + Kimber 1911 Tactical Custom II 45 ACP 5" 8RD Pis — 92991b 566x386 sha=63a1ac4c20ba
+  + Savage Arms 110 Predator 6.5 Creedmoor 24" 6rd R — 116504b 1125x179 sha=5077d1154d52
+  x Winchester Target & Practice 9mm Luger Ammo 115  — unreachable after retries
+  + Tisas 1911 Duty 9 DS Comp 9mm 5" 17rd Pistol - $ — 15244b 502x407 sha=aed43da67965
   x Ruger PC Carbine 9mm Luger – 17-Shot THREADED BB — image not downloadable
   x Nano Roni, Glock 17/19/19X/22/23/25/31/32/45 - F — image not downloadable
   x MAGNUM RESEARCH BFR 350 Legend 7.5" 6rd Revolver — image not downloadable
   x KCI 30 Carbine Magazine 15-Rounder KCI-MZ025 (Bl — image not downloadable
   x Kel-Tec SUB-SDP, 9mm, 6.00" Threaded Barrel, 17  — image not downloadable
-  x ATN ThOR 4 Smart HD Thermal Rifle Scope 4.5-18x, — image not downloadable
 
-fixed 29, failed 9  (76% success)
-distinct images: 29 across 29 deals
+fixed 22, failed 6  (78% success)
+distinct images: 22 across 22 deals
 PASS — no image shared between products
