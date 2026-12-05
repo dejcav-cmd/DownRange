@@ -173,7 +173,9 @@ export default function Masthead() {
                     <div className={`nav-drop${isOpen ? ' open' : ''}`} style={item.children.length > 8 ? { maxHeight: '70vh', overflowY: 'auto' } : undefined}
                       onMouseEnter={() => openDropdown(item.label)}
                       onMouseLeave={closeDropdown}>
-                      {resolveKids(item.children).map(child => (
+                      {resolveKids(item.children).map(child => child.header ? (
+                        <div key={child.href} style={{ padding:'10px 16px 4px', fontFamily:"'IBM Plex Mono',monospace", fontSize:'10px', fontWeight:700, letterSpacing:'0.12em', textTransform:'uppercase', color:'#C8922A', borderTop:'1px solid #1F2428' }}>{child.label} <span style={{ color:'#6B7280', fontWeight:500 }}>{child.desc}</span></div>
+                      ) : (
                         <Link key={child.href} href={child.href} className="nav-drop-item">
                           <span className="ndi-label">{child.label}</span>
                           {child.desc && <span className="ndi-desc">{child.desc}</span>}
@@ -260,7 +262,9 @@ export default function Masthead() {
               </button>
               {exp && (
                 <div style={{ background:'var(--bg2)' }}>
-                  {resolveKids(item.children).map(child => (
+                  {resolveKids(item.children).map(child => child.header ? (
+                    <div key={child.href} style={{ padding:'12px 16px 4px', fontFamily:"'IBM Plex Mono',monospace", fontSize:'10px', fontWeight:700, letterSpacing:'0.12em', textTransform:'uppercase', color:'#C8922A' }}>{child.label}</div>
+                  ) : (
                     <Link key={child.href} href={child.href} onClick={() => setMenuOpen(false)} className="mob-child">
                       {child.label}
                     </Link>

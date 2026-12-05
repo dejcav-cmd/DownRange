@@ -100,9 +100,7 @@ export default function Chapter({ ch, content, hero, prev, next, total, url, all
 
           <nav className="hx-pn rv" aria-label="Chapters">
             {prev ? <Link href={prev.href} className="hx-pn-a"><small>← Previous · Chapter {prev.n}</small><b>{prev.title}</b></Link> : <span />}
-            {next ? (next.released
-              ? <Link href={next.href} className="hx-pn-a r"><small>Next · Chapter {next.n} →</small><b>{next.title}</b></Link>
-              : <div className="hx-pn-a r soon"><small>Next · Chapter {next.n}</small><b>{next.title}</b><em>Publishes {next.dateLabel}</em></div>) : <Link href="/2a-history" className="hx-pn-a r"><small>You finished the series</small><b>Back to the 2A History hub</b></Link>}
+            {next ? <Link href={next.href} className={'hx-pn-a r' + (next.released ? '' : ' soon')}><small>Next · Chapter {next.n} →</small><b>{next.title}</b>{next.released ? null : <em>Publishes {next.dateLabel}</em>}</Link> : <Link href="/2a-history" className="hx-pn-a r"><small>You finished the series</small><b>Back to the 2A History hub</b></Link>}
           </nav>
         </article>
       </div>
@@ -115,14 +113,12 @@ export default function Chapter({ ch, content, hero, prev, next, total, url, all
             <li><Link href="/2a-history">2A History hub</Link></li>
             {all.map((c) => (
               <li key={c.n} className={c.n === ch.n ? 'on' : ''}>
-                {c.released
-                  ? <Link href={c.href}><i>{c.n}</i>{c.title}</Link>
-                  : <span className="soon"><i>{c.n}</i>{c.title}<em>{c.dateLabel}</em></span>}
+                <Link href={c.href} className={c.released ? '' : 'soon'}><i>{c.n}</i>{c.title}{c.released ? null : <em>{c.dateLabel}</em>}</Link>
               </li>
             ))}
           </ol>
         </details>
-        {next && next.released ? <Link href={next.href} className="hx-bar-a" aria-label={'Next chapter: ' + next.title}><span>Ch {next.n}</span> →</Link> : <span className="hx-bar-a off">{next ? 'Soon' : '→'}</span>}
+        {next ? <Link href={next.href} className="hx-bar-a" aria-label={'Next chapter: ' + next.title}><span>Next: Ch {next.n}</span> →</Link> : <Link href="/2a-history" className="hx-bar-a"><span>Hub</span> →</Link>}
       </div>
     </div>
   )

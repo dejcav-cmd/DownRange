@@ -198,7 +198,7 @@ a.hx-card:hover .hx-card-img img{transform:scale(1.08)}
 .hx-bar-m li a:hover{background:#16191F;color:#fff}
 .hx-bar-m li i{font:700 11px 'IBM Plex Mono',monospace;color:#C8922A;font-style:normal;min-width:20px}
 .hx-bar-m li.on a{color:#E5A83A;background:#16191F}
-.hx-bar-m li .soon{color:#6B7280}
-.hx-bar-m li .soon em{margin-left:auto;font:500 10px 'IBM Plex Mono',monospace;font-style:normal;color:#6B7280}
+.hx-bar-m li a.soon,.hx-bar-m li .soon{color:#6B7280}
+.hx-bar-m li .soon em,.hx-bar-m li a.soon em{margin-left:auto;font:500 10px 'IBM Plex Mono',monospace;font-style:normal;color:#6B7280}
 @media(max-width:600px){.hx-bar-a{padding:14px 12px}.hx-bar-m summary{font-size:10px}}
 `

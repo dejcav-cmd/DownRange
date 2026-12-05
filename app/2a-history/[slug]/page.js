@@ -1,4 +1,5 @@
 import { notFound } from 'next/navigation'
+import Link from 'next/link'
 import Masthead from '../../../components/layout/Masthead'
 import Footer from '../../../components/layout/Footer'
 import BreakingTicker from '../../../components/layout/BreakingTicker'
@@ -24,6 +25,8 @@ function load(slug) {
 
 export async function generateMetadata({ params }) {
   const d = load(params.slug)
+  const pending = bySlug(params.slug)
+  if (!d && pending && !pending.href) return { title: 'Coming ' + fmtDate(pending.releaseAt) + ': ' + pending.title, description: pending.dek, robots: { index: false, follow: true } }
   if (!d) return { title: 'Chapter not published yet | DownRange', robots: { index: false } }
   const { ch, content } = d
   const hero = getImg(ch.hero)
@@ -40,7 +43,37 @@ export async function generateMetadata({ params }) {
 
 export default async function Page({ params }) {
   const d = load(params.slug)
-  if (!d) notFound()
+  if (!d) {
+    const ch = bySlug(params.slug)
+    if (!ch || ch.href || !CONTENT[params.slug]) notFound()
+    // Not released yet: a friendly "coming" page so Next buttons never dead-end
+    let alerts = []
+    try { alerts = await fetchBreakingAlerts() } catch (e) { alerts = [] }
+    const hero = getImg(ch.hero)
+    const i = CHAPTERS.findIndex((c) => c.n === ch.n)
+    const prev = CHAPTERS[i - 1]
+    const gold = '#E5A83A'
+    return (
+      <>
+        <Masthead />
+        <BreakingTicker alerts={alerts} />
+        <main style={{ background: '#09090B', color: '#F0EDE6', minHeight: '70vh', padding: '64px 20px', textAlign: 'center' }}>
+          <div style={{ maxWidth: 720, margin: '0 auto' }}>
+            <div style={{ font: "600 12px 'IBM Plex Mono',monospace", letterSpacing: '.14em', color: gold }}>CHAPTER {ch.n} OF {CHAPTERS.length} · PUBLISHES {fmtDate(ch.releaseAt).toUpperCase()} · 12:30 PM EST</div>
+            {hero ? <img src={hero.url} alt="" style={{ width: '100%', maxHeight: 340, objectFit: 'cover', margin: '24px 0', opacity: 0.55 }} /> : null}
+            <h1 style={{ fontFamily: "'Bebas Neue',cursive", fontSize: 'clamp(2.2rem,6vw,3.6rem)', lineHeight: 1, letterSpacing: '.02em', margin: '8px 0 14px' }}>{ch.title}</h1>
+            <p style={{ color: '#9CA3AF', lineHeight: 1.7, fontSize: 16 }}>{ch.dek}</p>
+            <p style={{ color: '#9CA3AF', marginTop: 24 }}>This chapter is not out yet. It goes live automatically on {fmtDate(ch.releaseAt)}. Bookmark this page and come back, or catch up on what is already published.</p>
+            <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap', marginTop: 28 }}>
+              {prev ? <Link href={hrefOf(prev)} className="dr-btn-primary">← Chapter {prev.n}: {prev.label}</Link> : null}
+              <Link href="/2a-history" className="dr-btn-outline">All chapters</Link>
+            </div>
+          </div>
+        </main>
+        <Footer />
+      </>
+    )
+  }
   const { ch, content } = d
   let alerts = []
   try { alerts = await fetchBreakingAlerts() } catch (e) { alerts = [] }

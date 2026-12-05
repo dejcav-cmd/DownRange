@@ -1,6 +1,6 @@
 // Single source of truth for the top navigation. Masthead renders it and Admin > Nav Visibility lists it,
 // so the two can never drift apart.
-import { CHAPTERS, hrefOf } from '../../lib/history/chapters'
+import { CHAPTERS, PARTS, hrefOf } from '../../lib/history/chapters'
 export const navKey = (l) => String(l || '').replace(/^[^A-Za-z0-9]+/, '').trim().toLowerCase()
 
 export const NAV = [
@@ -16,7 +16,10 @@ export const NAV = [
     label: '📚 2A History', href: '/2a-history',
     children: [
       { label: '📚 Series hub: all 15 chapters', href: '/2a-history', desc: 'The complete story of the Second Amendment, 1689 to today' },
-      ...CHAPTERS.map(c => ({ label: `${c.n}. ${c.label}`, href: hrefOf(c), desc: c.title, releaseAt: c.releaseAt })),
+      ...PARTS.flatMap(pt => [
+        { header: true, label: `Part ${pt.id} · ${pt.name}`, href: `#part-${pt.id}`, desc: pt.range },
+        ...CHAPTERS.filter(c => c.part === pt.id).map(c => ({ label: `${c.n}. ${c.label}`, href: hrefOf(c), desc: c.title, releaseAt: c.releaseAt })),
+      ]),
     ]
   },
   { label: '💰 Deals', href: '/deals' },
