@@ -1,16 +1,16 @@
 name: Release 2A History chapter
 
-# One chapter every 3 days at 12:30 PM EST (17:30 UTC), Dec 5 2026 to Jan 13 2027.
+# One chapter every 3 days at 12:30 PM EST (17:30 UTC), Dec 5 2026 to Jan 19 2027.
 # The 17:00 run waits for the slot; the 17:45 run is a backup that posts only if the primary did not log.
 on:
   schedule:
     - cron: '0 17 5,8,11,14,17,20,23,26,29 12 *'
     - cron: '45 17 5,8,11,14,17,20,23,26,29 12 *'
-    - cron: '0 17 1,4,7,10,13 1 *'
+    - cron: '0 17 1,4,7,10,13,16,19 1 *'
     # GitHub can drop or delay scheduled runs; later runs are safe because the log guard blocks duplicates
     - cron: '15 18,19,20,22 5,8,11,14,17,20,23,26,29 12 *'
-    - cron: '15 18,19,20,22 1,4,7,10,13 1 *'
-    - cron: '45 17 1,4,7,10,13 1 *'
+    - cron: '15 18,19,20,22 1,4,7,10,13,16,19 1 *'
+    - cron: '45 17 1,4,7,10,13,16,19 1 *'
   workflow_dispatch:
     inputs:
       chapter:

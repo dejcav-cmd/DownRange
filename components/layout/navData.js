@@ -53,7 +53,7 @@ export const NAV = [
   {
     label: '📚 2A History', href: '/2a-history',
     children: [
-      { label: '📚 Series hub: all 15 chapters', href: '/2a-history', desc: 'The complete story of the Second Amendment, 1689 to today' },
+      { label: '📚 Series hub: all 17 chapters', href: '/2a-history', desc: 'The complete story of the Second Amendment, 1689 to today' },
       ...PARTS.map(pt => ({
         label: `Part ${pt.id} · ${pt.name}`, href: `/2a-history#part-${pt.id}`, desc: pt.range,
         children: CHAPTERS.filter(c => c.part === pt.id).map(c => ({ label: `${c.n}. ${c.label}`, href: hrefOf(c), desc: c.title, releaseAt: c.releaseAt })),
