@@ -180,11 +180,11 @@ export default function Masthead() {
                           <button type="button" className="nav-drop-item" aria-expanded={openSub === child.href}
                             onClick={() => setOpenSub(openSub === child.href ? null : child.href)}
                             style={{ width:'100%', textAlign:'left', background: openSub === child.href ? '#16191F' : 'none', border:'none', cursor:'pointer' }}>
-                            <span className="ndi-label">◂ {child.label}</span>
+                            <span className="ndi-label">{child.label} ▸</span>
                             {child.desc && <span className="ndi-desc">{child.desc}</span>}
                           </button>
                           {openSub === child.href && (
-                            <div style={{ position:'absolute', top:-8, right:'100%', minWidth:300, maxHeight:'70vh', overflowY:'auto', background:'#0A0B0C', border:'1px solid #1F2428', borderTop:'2px solid var(--gold)', padding:6, zIndex:210, boxShadow:'0 12px 40px rgba(0,0,0,0.9)' }}>
+                            <div style={{ position:'absolute', top:-8, left:'100%', minWidth:300, maxHeight:'70vh', overflowY:'auto', background:'#0A0B0C', border:'1px solid #1F2428', borderTop:'2px solid var(--gold)', padding:6, zIndex:210, boxShadow:'0 12px 40px rgba(0,0,0,0.9)' }}>
                               {resolveKids(child.children).map(g => (
                                 <Link key={g.href} href={g.href} className="nav-drop-item">
                                   <span className="ndi-label">{g.label}</span>
