@@ -1,26 +1,15 @@
-600 scanned, 20 need a real image, 5 coupon posts skipped
+600 scanned, 9 need a real image, 5 coupon posts skipped
 
-  + Tacmod AR-15 Tactical Systems Back-Up 20 AR Fixe — 20390b 689x452 sha=9b6341adff48
-  + PSA 16" Mid-Length 5.56 NATO 1/7 Nitride MOE Upp — 20365b 1000x500 sha=611b957219e6
-  + Benelli M4 Tactical 18.5" 12 Ga 5-Rd Shotgun Pis — 28010b 1406x350 sha=a595d9cda5c4
-  + Strike Industries AR-10 Enhanced Lower Parts Kit — 42259b 1000x666 sha=31b44f431c8e
-  + Brownells BRN 22 Bolt Assembly - Stainless - $79 — 80852b 613x319 sha=cc501504d681
-  + Winchester Target & Training FMJ 9mm 124 Grain H — 241798b 747x545 sha=751abfb489dc
-  + Smith & Wesson M&P Shield EZ M2.0 9mm 3.67" 8RD  — 135583b 570x430 sha=4450a01e605b
-  + Winchester XPR Hunter .400 Legend 22" 3RD Rifle  — 34968b 557x184 sha=8abca1ca5c85
-  + Smith & Wesson M&P Shield EZ .380 ACP 3.7" 8RD P — 173962b 572x403 sha=a544250303cd
-  + AR15 10.5" 556 NATO Pistol Upper Build - Witt Ma — 63341b 919x334 sha=17098dacf7fb
-  + Vortex Triumph 1x Red Dot - 2 MOA Dot, Fogproof  — 65596b 1000x1000 sha=c9ab48be679f
-  + Century Arms Draco Tactical 7.62x39mm 7.5" Barre — 67462b 465x309 sha=0110cc885e44
-  + Sig Sauer P365 .380 ACP 3.1" Bbl 10RD Semi-Auto  — 355541b 782x670 sha=4b8b9e3590fa
-  + More than 400 AR-15 Stripped or Complete Upper R — 313283b 1200x628 sha=a55de87d1bc8
-  + Davidson Defense No-Logo AR-15 Rifle Lower Build — 11324b 630x630 sha=c898f644301b
+  + PSA Sabre Black +5 Mag Extension For PMAG 17 - $ — 87786b 450x900 sha=01b2d592c33b
+  + Remington High Terminal Performance 38 Special + — 52134b 800x600 sha=0d6e7b9bed11
+  + Retay RXP 22LR 13RD Pistol w/ 4″ Threaded Barrel — 110955b 1500x1159 sha=5eb0583cf9a1
+  + Ruger American Ranch Gen2 6.5 Grendel 16" 10RD R — 13001b 800x198 sha=e12c13b56e4c
+  + PSA AK-104 Classic Side Folding Pistol w/ Triang — 43042b 1500x609 sha=07a5881e1fac
   x Winchester Target & Practice 9mm Luger Ammo 115  — unreachable after retries
   x Ruger PC Carbine 9mm Luger – 17-Shot THREADED BB — image not downloadable
   x Nano Roni, Glock 17/19/19X/22/23/25/31/32/45 - F — image not downloadable
   x MAGNUM RESEARCH BFR 350 Legend 7.5" 6rd Revolver — image not downloadable
-  x KCI 30 Carbine Magazine 15-Rounder KCI-MZ025 (Bl — image not downloadable
 
-fixed 15, failed 5  (75% success)
-distinct images: 15 across 15 deals
+fixed 5, failed 4  (55% success)
+distinct images: 5 across 5 deals
 PASS — no image shared between products
