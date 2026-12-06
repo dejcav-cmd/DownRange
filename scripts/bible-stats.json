@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-11-29T07:00:21.506Z",
+  "generatedAt": "2026-12-06T07:00:21.506Z",
   "content": {
-    "newsArticles": 3654,
-    "blogPosts": 70,
-    "legislation": 462,
+    "newsArticles": 3721,
+    "blogPosts": 75,
+    "legislation": 467,
     "firearmReleases": 35,
-    "videos": 1120,
+    "videos": 1201,
     "reviews": 3,
-    "canadaArticles": 113,
-    "brazilArticles": 116
+    "canadaArticles": 116,
+    "brazilArticles": 120
   },
   "operations": {
-    "cronRuns": 4415,
+    "cronRuns": 4483,
     "outreachContacts": 221,
-    "socialPosts": 1949,
+    "socialPosts": 2080,
     "briefings": 126
   },
   "latest": {
-    "newsTitle": "Davenport Teen Party Shooting Leaves One Dead, Second Gunman Unidentified",
-    "newsDate": "2026-11-29T04:09:16.000Z",
+    "newsTitle": "Minneapolis Wants an AR-15 Ban, But State Law Blocks It",
+    "newsDate": "2026-12-05T21:30:00.000Z",
     "briefingDate": "2026-09-28",
     "briefingScore": 0,
     "briefingHeadline": "n/a"
   },
-  "totalContentDocs": 5573
+  "totalContentDocs": 5738
 }
