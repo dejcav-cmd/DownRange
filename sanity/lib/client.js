@@ -213,7 +213,7 @@ export async function fetchAllStateProfiles() {
 // ── VIDEOS ────────────────────────────────────────────────────────────────────
 
 export async function fetchVideos(limit = 10, category = null) {
-  const filter = category ? `&& category == "${category}"` : ''
+  const filter = category ? `&& category == "${category}"` : '&& category != "history"'
   // Use writeClient (no CDN) so newly-added videos appear immediately
   return writeClient.fetch(`
     *[_type == "video" && active != false ${filter}] | order(publishedAt desc, addedAt desc) [0...${limit}] {
@@ -264,7 +264,7 @@ export async function fetchBlogPostsPaginated({ page = 1, perPage = 12, category
   // case ("laws" vs "LAW", "gear" vs "GEAR"), which broke exact-string chip filtering.
   // upper(category) == $cat (with $cat always uppercase) makes this resilient regardless
   // of stored casing, on top of the one-time data normalization pass.
-  const catFilter = category ? `&& upper(category) == $cat` : ''
+  const catFilter = category ? `&& upper(category) == $cat` : '&& category != "history"'
 
   let query, params
   if (search) {

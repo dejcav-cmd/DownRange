@@ -96,7 +96,7 @@ export default async function sitemap() {
          | order(publishedAt desc) [0...20000] { slug, publishedAt }`
       ).catch(() => []),
       sanity.fetch(
-        `*[_type == "blogPost" && status == "published" && defined(slug.current)]
+        `*[_type == "blogPost" && status == "published" && category != "history" && defined(slug.current)]
          | order(publishedAt desc) [0...2000] { slug, publishedAt }`
       ).catch(() => []),
       sanity.fetch(`*[_type == "stateProfile" && defined(abbr)]{ abbr, _updatedAt }`).catch(() => []),

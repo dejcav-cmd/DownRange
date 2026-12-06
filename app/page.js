@@ -80,7 +80,7 @@ async function loadPress() {
 // Latest 10 published blog articles that have a real hosted image
 async function loadBlog() {
   const rows = await client.fetch(
-    `*[_type=="blogPost" && (status=="published" || published==true) && defined(slug.current) && defined(imageUrl) && imageUrl match "*cdn.sanity.io*"] | order(coalesce(publishedAt,_createdAt) desc)[0..9]{
+    `*[_type=="blogPost" && (status=="published" || published==true) && category != "history" && defined(slug.current) && defined(imageUrl) && imageUrl match "*cdn.sanity.io*"] | order(coalesce(publishedAt,_createdAt) desc)[0..9]{
       _id, title, "slug": slug.current, category, imageUrl, publishedAt, _createdAt, readTime
     }`, {}, { next: { revalidate: 120 } })
   return (rows || []).map(b => ({

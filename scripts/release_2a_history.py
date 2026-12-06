@@ -50,7 +50,7 @@ if EVENT == "schedule":
 URL = f"{SITE}/2a-history/{ch['slug']}"
 TOK = os.environ.get("SANITY_API_TOKEN", "").replace("ST=", "").strip()
 
-# 1) Sanity blog entry (shows in the blog list and homepage). Idempotent.
+# 1) (disabled) blog entry creation. Kept for reference only; never called.
 def blog_entry():
     doc = {"_id": f"blog-2a-history-{ch['slug']}"[:120], "_type": "blogPost", "title": ch["title"],
       "slug": {"_type": "slug", "current": ch["slug"]}, "author": "DownRange Co. Intel Desk", "category": "history",
@@ -62,9 +62,8 @@ def blog_entry():
                       json={"mutations": [{"createOrReplace": doc}]}, timeout=60)
     print("sanity", r.status_code); return r.status_code == 200
 
+# DJ's rule: 2A History chapters never appear in the Blog section or the Latest Blog Articles row.
 blog_ok = False
-try: blog_ok = blog_entry()
-except Exception as e: print("blog error", e)
 
 # 2) Make sure the chapter page is live before we point anyone at it.
 live = False
