@@ -1,15 +1,25 @@
-600 scanned, 9 need a real image, 5 coupon posts skipped
+600 scanned, 19 need a real image, 4 coupon posts skipped
 
-  + PSA Sabre Black +5 Mag Extension For PMAG 17 - $ — 87786b 450x900 sha=01b2d592c33b
-  + Remington High Terminal Performance 38 Special + — 52134b 800x600 sha=0d6e7b9bed11
-  + Retay RXP 22LR 13RD Pistol w/ 4″ Threaded Barrel — 110955b 1500x1159 sha=5eb0583cf9a1
-  + Ruger American Ranch Gen2 6.5 Grendel 16" 10RD R — 13001b 800x198 sha=e12c13b56e4c
-  + PSA AK-104 Classic Side Folding Pistol w/ Triang — 43042b 1500x609 sha=07a5881e1fac
-  x Winchester Target & Practice 9mm Luger Ammo 115  — unreachable after retries
+  + Ruger RXM 9mm 4" Barrel 15rd FDE w/ Magpul Grips — 78076b 1280x967 sha=f864cd723eca
+  + Retay USA RA1522 .22LR AR-Style Pistol, 8" Barre — 30608b 1000x666 sha=5921cc1029d4
+  + Hawke Vantage 3-9x50 1" Riflescope - 30/30 Duple — 31329b 1000x442 sha=da46620f1aa3
+  + Ruger 10/22 MR.CRAPPIE Special Edition 22LR BL/W — 34191b 1500x341 sha=e14f5b2ef0a6
+  + RISE Armament RA-240 Gen 2 Enhanced Rifle Trigge — 41694b 559x530 sha=81b53b1edfd7
+  + Vortex 3-15x44 Viper PST Gen II Riflescope - EBR — 163105b 900x580 sha=bc0cb9e247b3
+  + Browning AB3 30-06 Springfield 22" 4rd w/ Thread — 182051b 1199x330 sha=8be0fa5017c6
+  + Canik METE SFT Pro 9mm 5" Barrel 18RD Pistol - S — 368053b 960x728 sha=b639e78fb534
+  + Vortex Defender-XL 8 MOA Red Dot Sight - Delta P — 41877b 1000x774 sha=7a509263fd73
+  + Tisas 1911 Raider 45ACP 5.5" Barrel 8+1 Rds Opti — 235510b 798x528 sha=49b4b3e15aae
+  + Taurus Expedition 6.5 Creedmoor 20" Barrel 5+1 R — 35059b 1500x287 sha=5cd07f46b56f
+  + HK VP9A1 Full Size 9mm 4.53" Barrel 15RD Pistol  — 21508b 500x360 sha=258e87fb0457
+  + Century Arms VSKA 7.62x39mm 16.5" Barrel TAC MOE — 13006b 1000x373 sha=06d25df379ae
+  + Odin Works Tiduro Multi-Caliber Suppressor .22 L — 10346b 630x630 sha=170fe2fb52ed
+  + PSA Mixtape 9mm 158 Grain TMJ Subsonic Ammo 100r — 750030b 1500x750 sha=97ca94f64ee4
+  + Ruger 10/22 22LR Semi-Auto Rifle with Threaded B — 92184b 1299x482 sha=6e611cfab374
+  + SilencerCo AC142 ASR Muzzle Brake Black Steel wi — 12800b 386x386 sha=430a7f772013
+  + Winchester Target & Practice 9mm Luger Ammo 115  — 146641b 597x323 sha=b14681c10d38
   x Ruger PC Carbine 9mm Luger – 17-Shot THREADED BB — image not downloadable
-  x Nano Roni, Glock 17/19/19X/22/23/25/31/32/45 - F — image not downloadable
-  x MAGNUM RESEARCH BFR 350 Legend 7.5" 6rd Revolver — image not downloadable
 
-fixed 5, failed 4  (55% success)
-distinct images: 5 across 5 deals
+fixed 18, failed 1  (94% success)
+distinct images: 18 across 18 deals
 PASS — no image shared between products
