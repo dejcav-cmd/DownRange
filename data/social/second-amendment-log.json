@@ -22,5 +22,29 @@
         "error": ""
       }
     }
+  },
+  {
+    "date": "2026-12-06",
+    "variant": 1,
+    "event": "schedule",
+    "at": "2026-12-06T23:05:29Z",
+    "results": {
+      "bluesky": {
+        "ok": true,
+        "error": ""
+      },
+      "facebook": {
+        "ok": true,
+        "error": ""
+      },
+      "instagram": {
+        "ok": true,
+        "error": ""
+      },
+      "twitter": {
+        "ok": true,
+        "error": ""
+      }
+    }
   }
 ]
