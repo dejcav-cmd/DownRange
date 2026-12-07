@@ -62,12 +62,12 @@ export async function POST(req) {
   const { limit = 10, dryRun = false } = await req.json().catch(() => ({}))
   const remaining = await sanity.fetch(`count(*[${SELECT}])`)
   if (dryRun) return Response.json({ remaining })
-  const docs = await sanity.fetch(`*[${SELECT}] | order(publishedAt desc)[0...$n]{_id,title,sourceTitle,excerpt,summary,source,externalUrl,sourceUrl,category,publishedAt,briefTries}`, { n: Math.min(limit, 25) })
+  const docs = await sanity.fetch(`*[${SELECT}] | order(publishedAt desc)[0...$n]{_id,title,sourceTitle,excerpt,summary,source,externalUrl,sourceUrl,category,publishedAt,briefTries}`, { n: Math.min(limit, 40) })
   const out = []
   const t0 = Date.now()
-  for (let i = 0; i < docs.length; i += 3) {
+  for (let i = 0; i < docs.length; i += 10) {
     if (Date.now() - t0 > 240000) break
-    const res = await Promise.all(docs.slice(i, i + 3).map((d) => convertOne(d).catch((e) => ({ id: d._id, error: e.message }))))
+    const res = await Promise.all(docs.slice(i, i + 10).map((d) => convertOne(d).catch((e) => ({ id: d._id, error: e.message }))))
     out.push(...res)
   }
   return Response.json({
