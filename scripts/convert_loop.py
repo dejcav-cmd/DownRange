@@ -2,7 +2,7 @@ import os, json, subprocess, time
 log=[]
 for i in range(200):
     try:
-        r=subprocess.run(["curl","-s","--max-time","290","-X","POST","-H","x-admin-key: "+os.environ["ADMIN_KEY"],"-H","Content-Type: application/json","-d",'{"limit":30}',"https://www.downrangeco.com/api/admin/convert-to-briefs"],capture_output=True,text=True,timeout=300)
+        r=subprocess.run(["curl","-s","--max-time","290","-X","POST","-H","x-admin-key: "+os.environ["ADMIN_KEY"],"-H","Content-Type: application/json","-d",'{"limit":30,"concurrency":6}',"https://www.downrangeco.com/api/admin/convert-to-briefs"],capture_output=True,text=True,timeout=300)
         d=json.loads(r.stdout)
     except Exception as e:
         print("bad response",e); time.sleep(10); 
