@@ -1,7 +1,3 @@
 {
- "writer": {
-  "ok": false,
-  "error": "Article failed quality gate or image search",
-  "topic": "ATF Proposes Rule on License Status After Business Control Changes"
- }
+ "writer": "An error occurred with your deployment\n\nFUNCTION_INVOCATION_TIMEOUT\n\niad1::hghx7-1796673613372-c5530794f2f1\n"
 }
