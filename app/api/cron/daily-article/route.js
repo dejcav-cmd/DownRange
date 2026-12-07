@@ -43,6 +43,14 @@ function parseJSON(text) {
   return JSON.parse(t)
 }
 
+const tag = (t, n) => { const m = String(t).match(new RegExp('<' + n + '>([\\s\\S]*?)</' + n + '>', 'i')); return m ? m[1].trim() : '' }
+function parseArticle(t) {
+  return {
+    title: tag(t, 'title'), dek: tag(t, 'dek'), summary: tag(t, 'summary'), body: tag(t, 'body'),
+    category: tag(t, 'category') || 'law', tags: tag(t, 'tags').split(',').map(x => x.trim()).filter(Boolean), imageQuery: tag(t, 'imageQuery'),
+  }
+}
+
 // ── 1. CANDIDATES (primary sources only) ─────────────────────────────────────
 async function federalRegister() {
   const since = new Date(Date.now() - 10 * 86400000).toISOString().slice(0, 10)
@@ -127,9 +135,17 @@ HARD RULES
 SOURCE PACKET
 ${packetText(p)}
 
-Return ONLY JSON:
-{"title":"specific headline, max 12 words, do not copy the source title","dek":"one sentence under 30 words","summary":"2 sentences under 280 chars","body":"<html>","category":"law|news","tags":["3-6 kebab-case"],"imageQuery":"3-5 word photo search for a real, relevant stock photo (gavel, courthouse, capitol, rifle, pistol, etc.)"}`
-  return parseJSON(await callAIText({ prompt, useCase: 'default', chain: WRITER_CHAIN, maxTokens: 6000 }))
+Return ONLY these tags, nothing else:
+<title>specific headline, max 12 words, do not copy the source title</title>
+<dek>one sentence under 30 words</dek>
+<summary>2 sentences under 280 characters</summary>
+<category>law or news</category>
+<tags>3 to 6 kebab-case tags, comma separated</tags>
+<imageQuery>3 to 5 word stock photo search (gavel, courthouse, capitol, rifle, pistol, etc.)</imageQuery>
+<body>the HTML article body</body>`
+  const out = parseArticle(await callAIText({ prompt, useCase: 'default', chain: WRITER_CHAIN, maxTokens: 6000 }))
+  if (!out.title || !out.body) throw new Error('writer returned no article')
+  return out
 }
 
 // ── 4. REVIEWER ──────────────────────────────────────────────────────────────
@@ -154,10 +170,22 @@ Dek: ${d.dek}
 Body:
 ${d.body}
 
-Return ONLY JSON:
-{"verdict":"approve|reject","issues":[{"severity":"major|minor","problem":"...","fix":"..."}],"corrected":{"title":"","dek":"","summary":"","body":"<html>","category":"law|news","tags":[],"imageQuery":""}}
-Use "approve" only if the CORRECTED version is accurate and publishable. Use "reject" if the packet is too thin to support an accurate article. List every problem you found in the draft you were given, even if you fixed it. "corrected" must always be the full final text.`
-  return parseJSON(await callAIText({ prompt, useCase: 'default', chain: REVIEWER_CHAIN, maxTokens: 8000 }))
+Return ONLY these tags, nothing else:
+<verdict>approve or reject</verdict>
+<issues>one problem per line, formatted: major|minor :: problem :: fix. Leave empty if none. List every problem you found in the draft you were given, even if you fixed it.</issues>
+<title>corrected headline</title>
+<dek>corrected dek</dek>
+<summary>corrected summary</summary>
+<category>law or news</category>
+<tags>comma separated</tags>
+<imageQuery>3 to 5 word stock photo search</imageQuery>
+<body>the full corrected HTML body</body>
+Use approve only if the corrected version is accurate and publishable. Use reject if the packet is too thin to support an accurate article.`
+  const t = await callAIText({ prompt, useCase: 'default', chain: REVIEWER_CHAIN, maxTokens: 8000 })
+  const issues = tag(t, 'issues').split('\n').map(l => l.trim()).filter(Boolean).map(l => { const [sev, problem, fix] = l.split('::').map(x => (x || '').trim()); return { severity: /^major/i.test(sev) ? 'major' : 'minor', problem, fix } })
+  const corrected = parseArticle(t)
+  if (!corrected.body) throw new Error('reviewer returned no corrected body')
+  return { verdict: /reject/i.test(tag(t, 'verdict')) ? 'reject' : 'approve', issues, corrected }
 }
 
 function gate(c) {

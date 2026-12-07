@@ -26,3 +26,4 @@ jobs:
           git add docs/daily-article-run.json
           git commit -m "chore: daily article test run" || exit 0
           git pull --rebase -q && git push
+# rerun
