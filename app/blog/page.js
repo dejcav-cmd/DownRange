@@ -7,8 +7,9 @@ import JsonLd, { breadcrumb, collectionPage } from '../../components/seo/JsonLd'
 import { displayAuthor } from '../../lib/author'
 
 export const metadata = {
-  title: 'Analysis — DownRange',
-  description: 'Expert analysis, industry commentary, and field intelligence from the DownRange Co. Intel Desk.',
+  title: 'Gun Law and Firearms Analysis',
+  description: 'What the news means for gun owners: plain-English analysis of Second Amendment court cases, ATF rules, state gun laws and the firearms industry from the DownRange Co. Intel Desk.',
+  openGraph: { type: 'website', url: 'https://www.downrangeco.com/blog', title: 'Gun Law and Firearms Analysis | DownRange', description: 'Plain-English analysis of Second Amendment cases, ATF rules and state gun laws.' },
   alternates: { canonical: 'https://www.downrangeco.com/blog' },
 }
 // Reduced from 300s: after fixing category normalization + featured-post ordering

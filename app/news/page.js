@@ -8,7 +8,7 @@ import { fetchArticlesPaginated, fetchBreakingAlerts, fetchLegislation } from '.
 
 export const metadata = {
   title: 'Firearms & 2A News',
-  description: 'Real-time Second Amendment news, ATF updates, gun legislation, and firearms industry coverage.',
+  description: 'Second Amendment news, ATF updates, gun legislation and firearms industry coverage, with the daily DownRange Daily report and links to original sources.',
   alternates: { canonical: 'https://www.downrangeco.com/news' },
   openGraph: {
     type: 'website', url: 'https://www.downrangeco.com/news',
