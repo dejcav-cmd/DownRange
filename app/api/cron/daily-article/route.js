@@ -93,7 +93,7 @@ async function legislationCandidates() {
 }
 
 async function recentlyUsed() {
-  const rows = await sanity.fetch(`*[_type=="newsArticle" && daily==true] | order(_createdAt desc)[0...20]{sourceRefs, title}`).catch(() => [])
+  const rows = await sanity.fetch(`*[_type=="newsArticle" && daily==true && defined(publishedAt)] | order(_createdAt desc)[0...20]{sourceRefs, title}`).catch(() => [])
   return { refs: new Set(rows.flatMap(r => r.sourceRefs || [])), titles: rows.map(r => r.title) }
 }
 
@@ -223,13 +223,19 @@ export async function GET(req) {
     const used = await recentlyUsed()
     const cands = [...(await federalRegister()), ...(await legislationCandidates())].filter(c => !used.refs.has(c.id))
     if (!cands.length) throw new Error('no primary-source candidates today')
-    const { cand, why } = await choose(cands, used)
+    let cand = null, why = '', packet = null
+    let pool = cands
+    for (let attempt = 0; attempt < 4 && pool.length; attempt++) {
+      const pick = await choose(pool, used)
+      if (!pick.cand) { why = pick.why; break }
+      const pk = await buildPacket(pick.cand)
+      if (pk.text.length >= 300 || (pk.abstract || '').length >= 250) { cand = pick.cand; why = pick.why; packet = pk; break }
+      pool = pool.filter(c => c.id !== pick.cand.id)
+    }
     if (!cand) {
       await reportCronRun('daily-article', { status: 'success', ms: Date.now() - t0 })
       return NextResponse.json({ ok: true, skipped: 'nothing substantive today', why })
     }
-    const packet = await buildPacket(cand)
-    if (packet.text.length < 300 && (packet.abstract || '').length < 200) throw new Error('source packet too thin: ' + cand.title)
 
     // writer
     let draft = await write(packet)
