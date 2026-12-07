@@ -12,7 +12,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Wait for deploy
-        run: sleep 150
+        run: sleep 200
       - name: Run
         env:
           ADMIN_KEY: ${{ secrets.ADMIN_KEY }}
@@ -31,3 +31,4 @@ jobs:
 # rerun4
 # rerun5
 # rerun6
+# rerun7
