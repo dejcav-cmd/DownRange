@@ -105,9 +105,12 @@ async function choose(cands, used) {
 CANDIDATES:
 ${list}
 
-Return ONLY JSON: {"index": <number>, "why": "one sentence"}. If nothing is substantive enough, return {"index": -1, "why": "..."}.`
-  const j = parseJSON(await callAIText({ prompt, useCase: 'default', chain: WRITER_CHAIN, maxTokens: 400 }))
-  return { cand: j.index >= 0 ? cands[j.index] : null, why: j.why }
+Reply with ONLY: <index>number</index><why>one short sentence</why>. If nothing is substantive enough, use index -1.`
+  const t = await callAIText({ prompt, useCase: 'default', chain: WRITER_CHAIN, maxTokens: 1500 })
+  const idx = parseInt(tag(t, 'index'), 10)
+  const why = tag(t, 'why').slice(0, 300)
+  if (Number.isNaN(idx)) return { cand: cands[0], why: 'chooser reply unreadable, took newest item' }
+  return { cand: idx >= 0 && cands[idx] ? cands[idx] : null, why }
 }
 
 async function buildPacket(c) {
