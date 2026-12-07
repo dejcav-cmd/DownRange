@@ -108,7 +108,7 @@ export async function getArticleBySuffix(suffix) {
 
 export async function getArticleBySlug(slug) {
   return rf(`
-    *[_type == "newsArticle" && slug.current == $slug][0] {
+    *[_type == "newsArticle" && slug.current == $slug && defined(publishedAt) && approved != false][0] {
       _id, title, slug, excerpt, summary, body, category, urgencyScore, publishedAt,
       author->{name, slug, bio, photo{asset->{url}}},
       heroImage { asset->{url}, alt },

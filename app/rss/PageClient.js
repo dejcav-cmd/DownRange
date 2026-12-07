@@ -100,18 +100,6 @@ const FEEDS = [
     update: 'Every 4 hrs',
     tags:   ['video','review','training'],
   },
-  {
-    id:     'canada',
-    title:  'Canada',
-    emoji:  '🇨🇦',
-    url:    '/feeds/canada',
-    color:  '#dc2626',
-    desc:   'Canadian firearms news — Bill C-21, OIC ban, PAL updates, CCFR legal challenges, and policy coverage.',
-    badge:  null,
-    count:  '30 items',
-    update: 'Twice daily',
-    tags:   ['C-21','PAL','CCFR','OIC'],
-  },
 ]
 
 const READERS = [

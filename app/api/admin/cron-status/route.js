@@ -44,8 +44,6 @@ const ALL_JOBS = [
   { id:'amazon-brands',   paused:true, path:'/api/cron/amazon-brands',          schedule:'0 4,16 * * *',    label:'Amazon Brands Feed',       group:'Content',  icon:'🛒', critical:false, desc:'Paused until Amazon PA API unlocks (3 qualifying sales)' },
   { id:'reddit-deals',    path:'/api/cron/reddit-deals',           schedule:'0 * * * *',       label:'r/gundeals Scraper',       group:'Content', icon:'🟠', critical:false, desc:'r/gundeals hot posts hourly — score≥10, non-expired, <48h old; community upvotes as quality signal' },
   { id:'web-deals', paused:true,       path:'/api/cron/web-deals',              schedule:'0 */12 * * *',    label:'Web Deals Scraper',        group:'Content', icon:'🌐', critical:false, desc:'Brownells Daily Deals, PSA Flash Sales, Natchez, Olight Flash — direct HTML scrape twice daily' },
-  { id:'write-canada', paused:true,     path:'/api/cron/write-canada-articles',  schedule:'20 8 * * *',      label:'Canada Articles',          group:'Content', icon:'🇨🇦', critical:false, desc:'AI-written Canadian firearms articles at 8am and 8pm UTC' },
-  { id:'write-brazil', paused:true, path:'/api/cron/write-brazil-articles',  schedule:'40 9 * * *',      label:'Brazil Articles',          group:'Content', icon:'🇧🇷', critical:false, desc:'AI-written Brazilian firearms articles at 9am and 9pm UTC' },  // fix-images-intl removed from monitoring: not in vercel.json, requires a manual
   // {type: 'canada'|'brazil'|'both'} body param (no default cron would send this usefully).
   // Manual admin tool, not a scheduled job. Was showing permanent false OVERDUE.
   { id:'sitemap-health',   path:'/api/cron/sitemap-health',          schedule:'0 8 * * 1',         label:'Sitemap & SEO Health',     group:'System',  icon:'🗺', critical:false, desc:'Every Monday 8am UTC — fetches live sitemap.xml, HEAD-checks all static URLs, detects 404s/redirects/non-www leakage, runs AI nano analysis, auto-revalidates sitemap on any finding.' },
@@ -65,7 +63,6 @@ const ALL_JOBS = [
   { id:'social-analytics', path:'/api/social/analytics?refresh=1', schedule:'35 */2 * * *', label:'Social Analytics Refresh', group:'Social', icon:'📊', critical:false, desc:'Engagement stats every 2h' },
   { id:'monthly-cleanup', path:'/api/cron/monthly-cleanup', schedule:'20 9 1 * *', label:'Monthly Cleanup (1st, 2:20am PT)', group:'System', icon:'🧹', critical:false, desc:'Deletes deals >60d and news >180d (keeps news linked from blog posts)' },
   // Manual tools: not scheduled, never flagged OVERDUE. Shown in Jobs so every runnable thing lives in one place.
-  { id:'fix-canada-articles', manual:true, path:'/api/admin/fix-canada-articles', schedule:null, label:'Fix Canada Articles (manual)', group:'System', icon:'🔧', critical:false, desc:'Rewrites Canada articles that have no body. Run by hand when needed.' },
 ]
 
 function auth(req) {

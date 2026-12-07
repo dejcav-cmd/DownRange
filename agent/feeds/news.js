@@ -85,20 +85,7 @@ const RSS_FEEDS = [
   // Deals feeds removed — handled by dedicated /api/cron/gun-deals cron (runs every 30min).
   // ── CANADA ONLY — routed to canadaContent, never newsArticle ──────────
   // Note: TheGunBlog.ca weekly digest round-ups ('Week of YYYY') are blocked in GATE 1
-  { name: 'TheGunBlog.ca',          url: 'https://www.thegunblog.ca/feed/',                     cat: 'law',      region: 'canada' },
-  { name: 'NFA Canada',             url: 'https://www.nfa.ca/feed/',                            cat: 'law',      region: 'canada' },
-  { name: 'CSSA',                   url: 'https://www.cdnshootingsports.org/feed/',              cat: 'law',      region: 'canada' },
-  { name: 'Calibre Magazine',       url: 'https://calibremag.ca/feed/',                         cat: 'industry', region: 'canada' },
-  { name: 'CCFR',                   url: 'https://www.firearmrights.ca/feed/',                  cat: 'law',      region: 'canada' },
-  { name: 'Wolverine Supplies Blog',url: 'https://www.wolverinesupplies.com/blog/feed/',        cat: 'industry', region: 'canada' },
-  { name: 'Justice for Gun Owners', url: 'https://justiceforgunowners.ca/feed/',                cat: 'law',      region: 'canada' },
-  { name: 'Calibre Magazine News',  url: 'https://calibremag.ca/category/news/feed/',           cat: 'news',     region: 'canada' },
-  { name: 'Calibre Politics',       url: 'https://calibremag.ca/category/politics/feed/',       cat: 'law',      region: 'canada' },
   // ── BRAZIL ONLY — routed to brazilContent, never newsArticle ──────────
-  { name: 'Firearmsbrasil.com.br',  url: 'https://firearmsbrasil.com.br/feed/',                cat: 'industry', region: 'brazil' },
-  { name: 'CBC Armas',              url: 'https://riobravoarmas.com.br/blog/feed/',             cat: 'industry', region: 'brazil' },
-  { name: 'Legalmente Armado',      url: 'https://legalmentearmado.com.br/feed/',               cat: 'law',      region: 'brazil' },
-  { name: 'CACs e Armas',           url: 'https://www.cacearmas.com.br/feed/',                  cat: 'industry', region: 'brazil' },
 ]
 
 // ── IMAGE EXTRACTION ──────────────────────────────────────────────────────────

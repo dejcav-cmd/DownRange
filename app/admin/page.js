@@ -22,8 +22,6 @@ const NewsArticleManager    = L(() => import('../../components/admin/NewsArticle
 const PressReleaseManager   = L(() => import('../../components/admin/PressReleaseManager'))
 const LegalRadarManager     = L(() => import('../../components/admin/LegalRadarManager'))
 const TodayDashboard        = L(() => import('../../components/admin/TodayDashboard'))
-const CanadaManager         = L(() => import('../../components/admin/CanadaManager'))
-const BrazilManager         = L(() => import('../../components/admin/BrazilManager'))
 const BlogManagerFull       = L(() => import('../../components/admin/BlogManager'))
 const AICostDashboard       = L(() => import('../../components/admin/AICostDashboard'))
 const EnvChecker            = L(() => import('../../components/admin/EnvChecker'))
@@ -67,8 +65,6 @@ const NAV = [
       { id:'radar',        label:'2A Radar',         icon:'⚖️', badge:'new' },
       { id:'blog',         label:'Blog',             icon:'✍'  },
       { id:'deals',        label:'Deals',            icon:'🔥' },
-      { id:'canada',       label:'Canada',           icon:'🇨🇦' },
-      { id:'brazil',       label:'Brasil',           icon:'🇧🇷' },
       { id:'drafts',       label:'Draft Recovery',   icon:'🗂'  },
       { id:'cleanup',      label:'Cleanup',          icon:'🧹' },
       { id:'blacklist',    label:'Writer Blacklist', icon:'🚫', badge:'new' },
@@ -594,7 +590,7 @@ function SystemAlertsPanel({ adminKey }) {
 // ── Inline: SEO panel ─────────────────────────────────────────────────────────
 function SEOPanel() {
   // Live check: fetches each page from this site and reads what Google would read. No hard-coded statuses.
-  const PAGES = ['/', '/news', '/blog', '/laws', '/laws/cases', '/deals', '/ranges', '/ballistics', '/canada', '/brazil', '/video', '/news/manufacturer-press-releases']
+  const PAGES = ['/', '/news', '/blog', '/laws', '/laws/cases', '/deals', '/ranges', '/ballistics', '/video', '/news/manufacturer-press-releases']
   const [rows, setRows] = useState([])
   const [busy, setBusy] = useState(false)
 
@@ -1022,7 +1018,6 @@ function ContentAgentsPanel({ adminKey, setMsg }) {
       <div className="dr-section-title" style={{ marginBottom: 10 }}>Writers</div>
       <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
         <button disabled={busy.blog} onClick={() => runWriter('blog', 'write-blog-articles')} style={btn(busy.blog, '#22c55e')}>{busy.blog ? '⏳ Writing...' : '📝 Write 3 blog drafts'}</button>
-        <button disabled={busy.brazil} onClick={() => runWriter('brazil', 'write-brazil-articles')} style={btn(busy.brazil, '#009C3B')}>{busy.brazil ? '⏳ Writing...' : '🇧🇷 Write Brazil articles'}</button>
       </div>
     </div>
   )
@@ -1831,16 +1826,6 @@ function ContentHub({ adminKey, setPanel, setSection }) {
       desc:     'Opinion · Analysis · Guides · Team voice (DownRange Co. Intel Desk)',
       seedType: 'blog',
       aiAction: { label: 'Generate Posts', path: 'write-blog-articles' },
-    },
-    {
-      key:      'canadaContent',
-      id:       'canada',
-      label:    'Canada',
-      icon:     '🍁',
-      color:    '#ef4444',
-      desc:     'C-21 · PAL · Provincial law · Restricted/prohibited',
-      seedType: 'canada',
-      aiAction: { label: 'AI Write Articles', path: 'write-canada-articles' },
     },
   ]
 
@@ -2711,8 +2696,7 @@ export default function AdminPage() {
             {panel==='presssources' && <PressSourcesPanel adminKey={adminKey} />}
             {panel==='radar'        && <LegalRadarManager adminKey={adminKey} />}
             {panel==='blog'         && <BlogManagerFull     adminKey={adminKey} setMsg={flash} />}
-            {panel==='canada'       && <CanadaManager       adminKey={adminKey} />}
-            {panel==='brazil'       && <BrazilManager       adminKey={adminKey} />}
+
 
             {/* ── PUBLISHING ── */}
             {panel==='schedule'   && <PublicationSchedule secret={adminKey} setMsg={flash} />}

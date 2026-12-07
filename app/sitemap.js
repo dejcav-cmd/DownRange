@@ -69,8 +69,7 @@ const STATIC_PAGES = [
   { url: `${BASE}/training`,            priority: 0.75, changeFrequency: 'monthly' },
 
   // International
-  { url: `${BASE}/canada`,              priority: 0.7,  changeFrequency: 'daily' },
-  { url: `${BASE}/brazil`,              priority: 0.7,  changeFrequency: 'daily' },
+
 
   // Site info
   { url: `${BASE}/about`,               priority: 0.6,  changeFrequency: 'monthly' },
@@ -181,8 +180,7 @@ export default async function sitemap() {
     ]
 
     const intlUrls = [
-      ...canada.map(c => ({ url: `${BASE}/canada/${c.slug.current}`, priority: 0.6, changeFrequency: 'monthly', lastModified: d(c.publishedAt || c._createdAt) })),
-      ...brazil.map(b => ({ url: `${BASE}/brazil/${b.slug.current}`, priority: 0.6, changeFrequency: 'monthly', lastModified: d(b.publishedAt || b._createdAt) })),
+
     ]
 
     // /news reflects the newest article; other static pages carry no lastmod rather than a fake one

@@ -48,6 +48,11 @@ const nextConfig = {
   },
   async redirects() {
     return [
+      { source: '/canada', destination: '/', permanent: true },
+      { source: '/canada/:path*', destination: '/', permanent: true },
+      { source: '/brazil', destination: '/', permanent: true },
+      { source: '/brazil/:path*', destination: '/', permanent: true },
+      { source: '/feeds/canada', destination: '/rss', permanent: true },
       // Gun Encyclopedia removed (Dec 2026)
       { source: '/guns', destination: '/learn', permanent: true },
       { source: '/guns/:path*', destination: '/learn', permanent: true },

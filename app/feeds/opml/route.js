@@ -10,7 +10,6 @@ export async function GET() {
     { title: 'DownRange — Hunting & Outdoors',   url: 'https://www.downrangeco.com/feeds/hunting' },
     { title: 'DownRange — Gun Deals',            url: 'https://www.downrangeco.com/feeds/deals' },
     { title: 'DownRange — Firearms Videos',      url: 'https://www.downrangeco.com/feeds/video' },
-    { title: 'DownRange — Canada',               url: 'https://www.downrangeco.com/feeds/canada' },
   ]
 
   const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')

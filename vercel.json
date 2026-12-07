@@ -289,9 +289,6 @@
     "app/api/cron/nra-law-sync-enhanced/route.js": {
       "maxDuration": 300
     },
-    "app/api/admin/fix-canada-articles/route.js": {
-      "maxDuration": 300
-    },
     "app/api/cron/giveaways/route.js": {
       "maxDuration": 300
     },
