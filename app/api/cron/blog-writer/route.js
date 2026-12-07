@@ -5,6 +5,7 @@ import { NextResponse } from 'next/server'
 import { createClient } from '@sanity/client'
 import { reportCronRun } from '@/lib/cronReporter'
 import { callAIText } from '@/lib/aiClient.js'
+import { pickPoolImage } from '@/lib/imagePool.js'
 import { fetchAndUploadImage } from '@/lib/imageUpload.js'
 
 // DownRange Blog Writer — Tuesdays + Thursdays, 7:32 AM Pacific
@@ -301,7 +302,8 @@ async function writeArticle(topicData) {
   // a generic hotlinked stock photo. If the search comes back empty, we skip
   // this run rather than publish with no image or a wrong one.
   // Releases posts must use a real release image. Never a stock search.
-  const imageUrl = topicData.imageUrl
+  const poolImg = topicData.imageUrl ? null : await pickPoolImage({ title, category: topicData.category, summary: topicData.topic }).catch(() => null)
+  const imageUrl = topicData.imageUrl || poolImg?.url
     || (topicData.requireRealImage ? null : await (async () => {
       for (const q of [topicData.imageQuery, 'federal government building', 'courthouse columns', 'United States capitol building', 'rifle firearm shooting range']) {
         if (!q) continue

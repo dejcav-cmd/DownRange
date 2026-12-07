@@ -20,6 +20,7 @@ import { outreachTemplate } from './outreachTemplate'
 import { outreachSendLog }  from './outreachSendLog'
 import { cronRunStore }     from './cronRunStore'
 import { blogPost }         from './blogPost'
+import { imagePool }        from './imagePool'
 import imageAsset           from './imageAsset'
 import { nfaWaitTime }      from './nfaWaitTime'
 import { cronRun }          from './cronRun'
@@ -45,7 +46,7 @@ export const schemaTypes = [
   brazilContent,
   competition,
   cronRunStore,
-  blogPost,
+  blogPost, imagePool,
   nfaWaitTime,
   cronRun,
   socialPost,

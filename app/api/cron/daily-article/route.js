@@ -6,6 +6,7 @@ import { createClient } from '@sanity/client'
 import { reportCronRun } from '@/lib/cronReporter'
 import { callAIText } from '@/lib/aiClient.js'
 import { fetchAndUploadImage } from '@/lib/imageUpload.js'
+import { pickPoolImage } from '@/lib/imagePool.js'
 import { fetchSourceFacts } from '@/lib/sourceFacts.js'
 import { policyFor } from '@/lib/sourcePolicy.js'
 import { guardWriter } from '@/lib/writerBlacklist'
@@ -263,9 +264,10 @@ export async function GET(req) {
     const blocked = await guardWriter({ title: current.title, body: current.body, url: packet.url }, { where: 'daily-article' })
     const gateFail = final?.ok ? gate(final.article) : null
     let imageUrl = null
+    try { const pi = await pickPoolImage({ title: final?.article?.title || current.title, category: final?.article?.category || current.category, summary: final?.article?.summary }); if (pi) imageUrl = pi.url } catch {}
     if (final?.ok && !gateFail && !blocked) {
       const queries = [final.article.imageQuery, current.imageQuery, 'federal government building', 'courthouse columns', 'United States capitol building', 'rifle firearm shooting range'].filter(Boolean)
-      for (const q of queries) {
+      for (const q of (imageUrl ? [] : queries)) {
         imageUrl = await fetchAndUploadImage(q, 'daily-' + today).catch(() => null)
         if (imageUrl) break
       }
