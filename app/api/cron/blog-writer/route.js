@@ -324,7 +324,14 @@ async function writeArticle(topicData) {
     _type:       'blogPost',
     slug:        { _type: 'slug', current: slug },
     title,
-    excerpt:     topicData.excerpt || (topicData.angle || '').replace(/\s*Link the relevant[^.]*\.?/i, '').trim(),
+    excerpt:     topicData.excerpt || (() => {
+      const text = (gen.body.match(/<p[^>]*>([\s\S]*?)<\/p>/i) || [,''])[1].replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim()
+      if (text.length < 60) return (topicData.angle || '').slice(0, 160)
+      if (text.length <= 175) return text
+      const cut = text.slice(0, 175)
+      const dot = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('? '))
+      return dot > 80 ? cut.slice(0, dot + 1) : cut.slice(0, cut.lastIndexOf(' ')) + '…'
+    })(),
     body:        gen.body,
     imageUrl,
     author:      'DownRange Co. Intel Desk',
