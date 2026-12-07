@@ -3,7 +3,7 @@ export const maxDuration = 300
 
 import { createClient } from '@sanity/client'
 import { POOL_CATS } from '@/lib/imagePoolConfig'
-async function onTopic(buf, ct, topic) {
+async function onTopic(buf, ct, topic, stats) {
   const key = process.env.ANTHROPIC_API_KEY
   if (!key || buf.byteLength > 4_500_000) return false
   try {
@@ -16,8 +16,10 @@ async function onTopic(buf, ct, topic) {
       signal: AbortSignal.timeout(20000),
     })
     const j = await r.json()
-    return /^\s*yes/i.test(j?.content?.[0]?.text || '')
-  } catch { return false }
+    const ans = j?.content?.[0]?.text || ''
+    if (stats && !stats.sample) stats.sample = JSON.stringify(j).slice(0, 220)
+    return /\byes\b/i.test(ans)
+  } catch (e) { if (stats) stats.err = String(e).slice(0, 120); return false }
 }
 
 const sanity = createClient({
@@ -37,7 +39,7 @@ async function worker(cat, p, q, stats) {
   const buf = Buffer.from(await res.arrayBuffer())
   if (buf.byteLength < 60000) { stats.tooSmall++; return }
   const ct = res.headers.get('content-type') || 'image/jpeg'
-  if (!(await onTopic(buf, ct, POOL_CATS[cat].topic))) { stats.offTopic++; return }
+  if (!(await onTopic(buf, ct, POOL_CATS[cat].topic, stats))) { stats.offTopic++; return }
   const asset = await sanity.assets.upload('image', buf, { filename: `pool-${cat}-${p.id}.jpg`, contentType: ct })
   await sanity.createOrReplace({
     _id: id, _type: 'imagePool', category: cat, tags: [q], imageUrl: asset.url,

@@ -1,9 +1,9 @@
 import os, json, subprocess
 K=os.environ["ADMIN_KEY"]; B="https://www.downrangeco.com"
-CATS=os.environ.get("CATS","courts,government,constitution,carry,safety,history,industry,training,gear").split(",")
+CATS=(os.environ.get("CATS") or "courts,government,constitution,carry,safety,history,industry,training,gear").split(",")
 out={}
 for c in CATS:
-    for attempt in range(2):
+    for attempt in range(1):
         r=subprocess.run(["curl","-s","--max-time","295","-H","x-admin-key: "+K,f"{B}/api/admin/build-image-pool?cat={c}&per=14"],capture_output=True,text=True).stdout
         try: j=json.loads(r)
         except Exception: j={"raw":r[:200]}

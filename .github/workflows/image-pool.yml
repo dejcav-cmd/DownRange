@@ -1,6 +1,11 @@
 name: Build image pool
 on:
   workflow_dispatch:
+    inputs:
+      cats:
+        description: comma list
+        required: false
+        default: ''
 permissions:
   contents: write
 jobs:
@@ -12,6 +17,7 @@ jobs:
       - name: Run
         env:
           ADMIN_KEY: ${{ secrets.ADMIN_KEY }}
+          CATS: ${{ github.event.inputs.cats }}
         run: python3 scripts/pool_build.py
       - run: |
           git config user.email "dj@downrangeco.com"
