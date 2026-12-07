@@ -1,3 +1,4 @@
+import { guardWriter } from '@/lib/writerBlacklist'
 import { createClient } from '@sanity/client'
 export const dynamic = 'force-dynamic'
 
@@ -91,6 +92,7 @@ export async function POST(req) {
     if (!draftDoc) return Response.json({ error: 'Draft not found' }, { status: 404 })
     const publishedId = id.replace(/^drafts\./, '')
     const publishedDoc = { ...draftDoc, _id: publishedId, status: 'published', approved: true, publishedAt: new Date().toISOString() }
+    { const hit = await guardWriter(publishedDoc, { where: 'admin/drafts publish' }); if (hit) return Response.json({ error: `Blocked: writer "${hit.name}" is on the writer blacklist. Clear them in Admin > Writer Blacklist first.` }, { status: 403 }) }
     delete publishedDoc._id  // let Sanity assign
     await sanity.createOrReplace({ ...publishedDoc, _id: publishedId })
     await sanity.delete(id)  // remove draft

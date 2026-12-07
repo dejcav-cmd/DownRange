@@ -37,6 +37,7 @@ const SourceManager         = L(() => import('../../components/admin/SourceManag
 const SMSAlertsPanel        = L(() => import('../../components/admin/SMSAlertsPanel'))
 const MailingListManager    = L(() => import('../../components/admin/MailingListManager'))
 const ComplianceRulesPanel  = L(() => import('../../components/admin/ComplianceRulesPanel'))
+const WriterBlacklist       = L(() => import('../../components/admin/WriterBlacklist'))
 
 function PanelLoader() {
   return <div style={{padding:60,textAlign:'center',fontFamily:"'IBM Plex Mono',monospace",fontSize:12,color:'#4b5563',display:'flex',gap:8,alignItems:'center',justifyContent:'center'}}>
@@ -70,6 +71,7 @@ const NAV = [
       { id:'brazil',       label:'Brasil',           icon:'🇧🇷' },
       { id:'drafts',       label:'Draft Recovery',   icon:'🗂'  },
       { id:'cleanup',      label:'Cleanup',          icon:'🧹' },
+      { id:'blacklist',    label:'Writer Blacklist', icon:'🚫', badge:'new' },
     ]
   },
   {
@@ -2427,7 +2429,7 @@ function LegalPanel({ adminKey }) {
 // ── Command palette (Cmd/Ctrl+K or "/"): jump to any panel by typing a few letters ──────────
 const PALETTE_KEYWORDS = {
   today:'home dashboard overview attention status mission control',  hub:'content health scan', news:'articles feed stories', press:'manufacturer releases prn', presssources:'manufacturers brands pull status sources press', radar:'2a legal cases scotus courts',
-  blog:'posts writing', deals:'ammo prices gun deals', drafts:'recover lost', cleanup:'delete purge duplicates',
+  blog:'posts writing', deals:'ammo prices gun deals', drafts:'recover lost', cleanup:'delete purge duplicates', blacklist:'blocked writers authors ban block clear',
   breaking:'alert ticker banner', newsletter:'email digest subscribers send', schedule:'calendar publish',
   seo:'search google meta sitemap', intel:'briefing daily intelligence', statelaws:'states legislation',
   pulllog:'history ingestion log', legal:'compliance copyright',
@@ -2725,6 +2727,7 @@ export default function AdminPage() {
             {panel==='copyright'  && <CopyrightReport adminKey={adminKey} />}
             {panel==='statelaws'  && <StateLawsPanel adminKey={adminKey} setPanel={p=>openPanel('intelligence',p)} setSection={s=>{ const sec=NAV.find(x=>x.id===s); openPanel(s, sec?.panels?.[0]?.id||s) }} />}
             {panel==='compliance' && <ComplianceRulesPanel adminKey={adminKey} />}
+            {panel==='blacklist'  && <WriterBlacklist adminKey={adminKey} />}
             {panel==='legal'      && <LegalPanel adminKey={adminKey} />}
             {panel==='pulllog'    && <PullLogDashboard />}
             {panel==='deals'      && <DealsManager adminKey={adminKey} />}

@@ -1,5 +1,6 @@
 export const dynamic = 'force-dynamic'
 export const maxDuration = 120
+import { guardWriter } from '@/lib/writerBlacklist'
 import { NextResponse } from 'next/server'
 import { createClient } from '@sanity/client'
 import { reportCronRun } from '@/lib/cronReporter'
@@ -424,6 +425,7 @@ export async function GET(req) {
       return NextResponse.json({ ok: false, error: 'Article failed quality gate or image search', topic: topicData.topic }, { status: 500 })
     }
 
+    if (await guardWriter(article, { where: 'cron/blog-writer' })) return NextResponse.json({ ok: false, error: 'Blocked: writer is on the writer blacklist', topic: topicData.topic }, { status: 200 })
     await sanity.create(article)
 
     await reportCronRun('blog-writer', {

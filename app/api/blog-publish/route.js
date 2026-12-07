@@ -1,3 +1,4 @@
+import { guardWriter } from '@/lib/writerBlacklist'
 import { NextResponse } from 'next/server'
 
 export const dynamic = 'force-dynamic'
@@ -59,6 +60,7 @@ export async function POST(req) {
       approved:      action === 'publish',
     }
 
+    { const hit = await guardWriter(doc, { where: 'blog-publish' }); if (hit) return Response.json({ ok: false, error: `Blocked: writer "${hit.name}" is on the writer blacklist. Clear them in Admin > Writer Blacklist first.` }, { status: 403 }) }
     const mutation = { mutations: [{ createOrReplace: doc }] }
     const sanRes = await fetch(
       `https://${PROJECT_ID}.api.sanity.io/v2024-01-01/data/mutate/production`,

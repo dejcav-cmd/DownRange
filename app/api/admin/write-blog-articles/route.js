@@ -1,3 +1,4 @@
+import { guardWriter } from '@/lib/writerBlacklist'
 import { callAIText } from '@/lib/aiClient.js'
 export const dynamic = 'force-dynamic'
 export const maxDuration = 60
@@ -127,6 +128,7 @@ export async function POST(req) {
         _createdAt:  new Date().toISOString(),
       }
 
+      if (await guardWriter(doc, { where: 'write-blog-articles' })) { results.push({ slug: article.slug, status: 'blocked-writer', title: doc.title }); continue }
       if (existing) {
         await sanity.patch(existing._id).set(doc).commit()
         results.push({ slug: article.slug, status: 'updated', title: doc.title })

@@ -1,3 +1,4 @@
+import { guardWriter } from '@/lib/writerBlacklist'
 import { createClient } from '@sanity/client'
 
 import { fetchAndUploadImage } from '@/lib/imageUpload'
@@ -82,6 +83,7 @@ export async function POST(req) {
         publishedAt: null,
         _createdAt:  new Date().toISOString(),
       }
+      { const hit = await guardWriter(doc, { where: 'admin/blog-posts' }); if (hit) return Response.json({ ok: false, error: `Blocked: writer "${hit.name}" is on the writer blacklist. Clear them in Admin > Writer Blacklist first.` }, { status: 403 }) }
       const created = await sanity.create(doc)
       return Response.json({ ok: true, post: created })
     }

@@ -1,6 +1,7 @@
 import Parser from 'rss-parser'
 import crypto from 'crypto'
 import { rewriteWithClaude, isSanityDuplicate, resetDedup, publishToSanity, notifyBreaking, notifyError, sleep, fetchAndUploadOgImage, searchForImage } from '../utils.js'
+import { guardWriter } from '../../lib/writerBlacklist.js'
 import { decodeHtmlEntities, stripCdata } from '../../lib/decodeEntities.js'
 
 // Module-level gate counter — reset by runNewsFeed at the start of each run
@@ -189,6 +190,7 @@ async function fetchOneFeed(feed) {
       publishedAt: i.pubDate || i.isoDate,
       imageUrl:    cleanImageUrl(extractRSSImage(i)),
       imageAlt:    i.title,
+      writer:      i.creator || i.author || i['dc:creator'] || null,
     }))
     console.log('[NEWS] RSS ' + feed.name + ': ' + items.length + ' items')
     return items
@@ -291,6 +293,9 @@ async function processNewsItem(item) {
   _runSeenUrls.add(item.url)
 
   const region = item.region || 'us'
+
+  // Writer blacklist: skip before spending any AI/image work
+  if (await guardWriter(item, { where: 'news/processNewsItem' })) { console.log(`[NEWS] BLOCKED writer: "${(item.title||'').slice(0,60)}"`); return null }
 
   // ── GATE 1: Canada items route to canadaContent, not newsArticle ──────────
   if (region === 'canada') {

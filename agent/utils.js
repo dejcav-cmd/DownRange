@@ -1,6 +1,7 @@
 import { callAIText } from '@/lib/aiClient.js'
 import crypto from 'crypto'
 import { fetchSourceFacts } from '@/lib/sourceFacts.js'
+import { guardWriter, findBlockedWriter, markBlockedSource, isBlockedSource } from '@/lib/writerBlacklist.js'
 import { MIN_PUBLISH_WORDS, TARGET_WORDS, wordsOf } from '@/lib/articleQuality.js'
 
 // ── CLAUDE REWRITER ───────────────────────────────────────────────────
@@ -17,6 +18,8 @@ async function rewriteWithClaude(item, opts = {}) {
   if (inputContent.length < 2500 && item.url) {
     const facts = await fetchSourceFacts(item.url, { maxChars: 6000 })
     if (facts) inputContent = facts
+    // Writer blacklist: the source page credits a blocked writer, so nothing built from it may publish.
+    if (facts && await findBlockedWriter(facts)) { markBlockedSource(item.url); console.warn('[BLACKLIST] source credits a blocked writer:', item.url); return null }
   }
 
   if (lang === 'pt-BR') {
@@ -636,6 +639,12 @@ function fixSlugFromTitle(title, _id) {
 }
 
 async function publishToSanity(doc) {
+  // Writer blacklist gate: every agent-published document passes through here.
+  const _blocked = isBlockedSource(doc) ? { name: 'blocked source' } : await guardWriter(doc, { where: 'agent/publishToSanity' })
+  if (_blocked) {
+    console.warn(`[BLACKLIST] not published (${_blocked.name}): ${doc.title || doc._id}`)
+    return { blocked: true, writer: _blocked.name, results: [] }
+  }
   try {
     // ── SLUG VALIDATION: never allow hash-style slugs (type-xxxxxx...) ──
     if (doc.slug?.current && isHashSlug(doc.slug.current)) {
