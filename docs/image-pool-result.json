@@ -1,50 +1,242 @@
 {
  "handguns": {
-  "raw": "<!DOCTYPE html><html lang=\"en\" data-theme=\"dark\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover\"/><link rel=\"style"
+  "ok": true,
+  "cat": "handguns",
+  "before": 0,
+  "total": 15,
+  "stats": {
+   "added": 15,
+   "exists": 0,
+   "dlFail": 0,
+   "tooSmall": 0,
+   "offTopic": 1,
+   "lowRes": 1
+  },
+  "ms": 19157
  },
  "rifles": {
-  "raw": "<!DOCTYPE html><html lang=\"en\" data-theme=\"dark\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover\"/><link rel=\"style"
+  "ok": true,
+  "cat": "rifles",
+  "before": 0,
+  "total": 14,
+  "stats": {
+   "added": 14,
+   "exists": 0,
+   "dlFail": 0,
+   "tooSmall": 0,
+   "offTopic": 2,
+   "lowRes": 0
+  },
+  "ms": 19280
  },
  "shotguns": {
-  "raw": "<!DOCTYPE html><html lang=\"en\" data-theme=\"dark\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover\"/><link rel=\"style"
+  "ok": true,
+  "cat": "shotguns",
+  "before": 0,
+  "total": 16,
+  "stats": {
+   "added": 16,
+   "exists": 1,
+   "dlFail": 0,
+   "tooSmall": 0,
+   "offTopic": 3,
+   "lowRes": 0
+  },
+  "ms": 21110
  },
  "ammo": {
-  "raw": "<!DOCTYPE html><html lang=\"en\" data-theme=\"dark\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover\"/><link rel=\"style"
+  "ok": true,
+  "cat": "ammo",
+  "before": 0,
+  "total": 14,
+  "stats": {
+   "added": 14,
+   "exists": 9,
+   "dlFail": 0,
+   "tooSmall": 0,
+   "offTopic": 29,
+   "lowRes": 0
+  },
+  "ms": 116884
  },
  "optics": {
-  "raw": "<!DOCTYPE html><html lang=\"en\" data-theme=\"dark\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover\"/><link rel=\"style"
+  "ok": true,
+  "cat": "optics",
+  "before": 0,
+  "total": 12,
+  "stats": {
+   "added": 12,
+   "exists": 23,
+   "dlFail": 0,
+   "tooSmall": 0,
+   "offTopic": 84,
+   "lowRes": 1
+  },
+  "ms": 83122
  },
  "range": {
-  "raw": "<!DOCTYPE html><html lang=\"en\" data-theme=\"dark\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover\"/><link rel=\"style"
+  "ok": true,
+  "cat": "range",
+  "before": 0,
+  "total": 14,
+  "stats": {
+   "added": 14,
+   "exists": 16,
+   "dlFail": 0,
+   "tooSmall": 0,
+   "offTopic": 10,
+   "lowRes": 0
+  },
+  "ms": 28886
  },
  "hunting": {
-  "raw": "<!DOCTYPE html><html lang=\"en\" data-theme=\"dark\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover\"/><link rel=\"style"
+  "ok": true,
+  "cat": "hunting",
+  "before": 0,
+  "total": 16,
+  "stats": {
+   "added": 16,
+   "exists": 8,
+   "dlFail": 0,
+   "tooSmall": 0,
+   "offTopic": 45,
+   "lowRes": 7
+  },
+  "ms": 58024
  },
  "carry": {
-  "raw": "<!DOCTYPE html><html lang=\"en\" data-theme=\"dark\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover\"/><link rel=\"style"
+  "ok": true,
+  "cat": "carry",
+  "before": 1,
+  "total": 1,
+  "stats": {
+   "added": 0,
+   "exists": 59,
+   "dlFail": 0,
+   "tooSmall": 0,
+   "offTopic": 60,
+   "lowRes": 1
+  },
+  "ms": 5055
  },
  "safety": {
-  "raw": "<!DOCTYPE html><html lang=\"en\" data-theme=\"dark\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover\"/><link rel=\"style"
+  "ok": true,
+  "cat": "safety",
+  "before": 0,
+  "total": 0,
+  "stats": {
+   "added": 0,
+   "exists": 72,
+   "dlFail": 0,
+   "tooSmall": 0,
+   "offTopic": 46,
+   "lowRes": 1
+  },
+  "ms": 4486
  },
  "courts": {
-  "raw": "<!DOCTYPE html><html lang=\"en\" data-theme=\"dark\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover\"/><link rel=\"style"
+  "ok": true,
+  "cat": "courts",
+  "before": 0,
+  "total": 0,
+  "stats": {
+   "added": 0,
+   "exists": 0,
+   "dlFail": 0,
+   "tooSmall": 0,
+   "offTopic": 147,
+   "lowRes": 13
+  },
+  "ms": 24445
  },
  "government": {
-  "raw": "<!DOCTYPE html><html lang=\"en\" data-theme=\"dark\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover\"/><link rel=\"style"
+  "ok": true,
+  "cat": "government",
+  "before": 0,
+  "total": 0,
+  "stats": {
+   "added": 0,
+   "exists": 0,
+   "dlFail": 0,
+   "tooSmall": 0,
+   "offTopic": 150,
+   "lowRes": 10
+  },
+  "ms": 46919
  },
  "constitution": {
-  "raw": "<!DOCTYPE html><html lang=\"en\" data-theme=\"dark\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover\"/><link rel=\"style"
+  "ok": true,
+  "cat": "constitution",
+  "before": 0,
+  "total": 0,
+  "stats": {
+   "added": 0,
+   "exists": 0,
+   "dlFail": 0,
+   "tooSmall": 0,
+   "offTopic": 115,
+   "lowRes": 5
+  },
+  "ms": 22131
  },
  "training": {
-  "raw": "<!DOCTYPE html><html lang=\"en\" data-theme=\"dark\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover\"/><link rel=\"style"
+  "ok": true,
+  "cat": "training",
+  "before": 5,
+  "total": 5,
+  "stats": {
+   "added": 0,
+   "exists": 65,
+   "dlFail": 0,
+   "tooSmall": 0,
+   "offTopic": 55,
+   "lowRes": 0
+  },
+  "ms": 5193
  },
  "industry": {
-  "raw": "<!DOCTYPE html><html lang=\"en\" data-theme=\"dark\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover\"/><link rel=\"style"
+  "ok": true,
+  "cat": "industry",
+  "before": 6,
+  "total": 6,
+  "stats": {
+   "added": 0,
+   "exists": 75,
+   "dlFail": 0,
+   "tooSmall": 0,
+   "offTopic": 45,
+   "lowRes": 0
+  },
+  "ms": 10466
  },
  "history": {
-  "raw": "<!DOCTYPE html><html lang=\"en\" data-theme=\"dark\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover\"/><link rel=\"style"
+  "ok": true,
+  "cat": "history",
+  "before": 1,
+  "total": 2,
+  "stats": {
+   "added": 1,
+   "exists": 24,
+   "dlFail": 0,
+   "tooSmall": 0,
+   "offTopic": 133,
+   "lowRes": 2
+  },
+  "ms": 35925
  },
  "gear": {
-  "raw": "<!DOCTYPE html><html lang=\"en\" data-theme=\"dark\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover\"/><link rel=\"style"
+  "ok": true,
+  "cat": "gear",
+  "before": 6,
+  "total": 6,
+  "stats": {
+   "added": 0,
+   "exists": 117,
+   "dlFail": 0,
+   "tooSmall": 0,
+   "offTopic": 38,
+   "lowRes": 3
+  },
+  "ms": 10978
  }
 }
