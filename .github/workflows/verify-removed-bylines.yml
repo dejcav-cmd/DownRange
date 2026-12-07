@@ -1,0 +1,31 @@
+name: Verify removed bylines
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/verify_removed_bylines.py'
+      - '.github/workflows/verify-removed-bylines.yml'
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests
+      - name: Verify
+        env:
+          SANITY_API_TOKEN: ${{ secrets.SANITY_TOKEN }}
+        run: python3 scripts/verify_removed_bylines.py
+      - name: Commit result
+        run: |
+          git config user.email "dj@downrangeco.com"
+          git config user.name "DownRange Co. Team"
+          git add docs/verify-removed-bylines-result.json
+          git commit -m "chore: byline check" || exit 0
+          git pull --rebase -q && git push
