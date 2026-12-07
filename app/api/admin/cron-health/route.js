@@ -119,7 +119,7 @@ export async function GET() {
     { feed: 'state',       schedule: '0 8 * * 0',      label: 'Sunday 8am',        critical: false, desc: 'LegiScan → per-state bill updates weekly' },
     { feed: 'newsletter',  schedule: '0 7 * * 4',      label: 'Thu 7am (weekly)',  critical: false, desc: 'Resend → weekly digest email' },
     { feed: 'gun-deals',   schedule: '*/30 * * * *',   label: 'Every 30 min',      critical: false, desc: 'gun.deals RSS + OG image scrape' },
-    { feed: 'quality-rewrite', schedule: '20 */2 * * *', label: 'Every 2 hrs',       critical: false, desc: 'AI phrase cleanup + bodyless-article backfill on recent articles' },
+    { feed: 'daily-article',  schedule: '30 14 * * *', label: 'Daily 6:30am PT',   critical: true,  desc: 'DownRange Daily: write, Opus review, publish' },
     { feed: 'image-fix',       schedule: '15 * * * *',  label: 'Hourly',            critical: false, desc: 'Fix placeholder images' },
     { feed: 'backup',          schedule: '0 10 * * *',  label: 'Daily 10am',        critical: false, desc: 'Full Sanity backup' },
     { feed: 'giveaways',       schedule: '0 8,14,20 * * *', label: '3× daily',        critical: false, desc: 'Scrape gun giveaways → Sanity' },

@@ -63,7 +63,7 @@ const NAV = [
       { id:'press',        label:'Press Releases',   icon:'🏭', badge:'new' },
       { id:'presssources', label:'Manufacturers',    icon:'🏷️', badge:'new' },
       { id:'radar',        label:'2A Radar',         icon:'⚖️', badge:'new' },
-      { id:'blog',         label:'Blog',             icon:'✍'  },
+      { id:'blog',         label:'Analysis',             icon:'✍'  },
       { id:'deals',        label:'Deals',            icon:'🔥' },
       { id:'drafts',       label:'Draft Recovery',   icon:'🗂'  },
       { id:'cleanup',      label:'Cleanup',          icon:'🧹' },
@@ -349,8 +349,6 @@ function RSSSourcesPanel() {
     { name:'SAF',                   url:'https://www.saf.org/feed/',                   cat:'law',      active:true },
     { name:'AmmoLand',              url:'https://www.ammoland.com/feed/',              cat:'industry', active:true },
     { name:'TheGunFeed',            url:'https://thegunfeed.com/feed/',                cat:'law',      active:true },
-    { name:'TheGunBlog.ca',         url:'https://www.thegunblog.ca/feed/',             cat:'law',      active:true },
-    { name:'NFA Canada',            url:'https://www.nfa.ca/feed/',                    cat:'law',      active:true },
     { name:'CSSA',                  url:'https://www.cdnshootingsports.org/feed/',     cat:'law',      active:true },
     { name:'Gun Owners of America', url:'https://www.gunowners.org/feed/',             cat:'law',      active:true },
     { name:'Gun Owners of America', url:'https://www.gunowners.org/feed/',             cat:'law',      active:true },
@@ -1820,7 +1818,7 @@ function ContentHub({ adminKey, setPanel, setSection }) {
     {
       key:      'blogPost',
       id:       'blog',
-      label:    'Blog Posts',
+      label:    'Analysis Posts',
       icon:     '✍',
       color:    '#22c55e',
       desc:     'Opinion · Analysis · Guides · Team voice (DownRange Co. Intel Desk)',
@@ -1952,7 +1950,7 @@ function ContentHub({ adminKey, setPanel, setSection }) {
               {/* Filters row */}
               <div style={{ display:'flex', gap:6, padding:'10px 20px', borderBottom:'1px solid var(--border)', flexWrap:'wrap', alignItems:'center', background:'rgba(0,0,0,.1)' }}>
                 {/* Type filter */}
-                {[['ALL','All'], ['newsArticle','News'], ['blogPost','Blog'], ['canadaContent','Canada']].map(([k,l]) => (
+                {[['ALL','All'], ['newsArticle','News'], ['blogPost','Analysis']].map(([k,l]) => (
                   <button key={k} onClick={() => { setActiveType(k); setArtPage(1) }}
                     style={{ fontFamily:"'IBM Plex Mono',monospace", fontSize:9, padding:'3px 9px', cursor:'pointer', letterSpacing:'.07em', textTransform:'uppercase', background: activeType===k ? 'rgba(200,146,42,.15)' : 'none', border:`1px solid ${activeType===k ? '#C8922A' : 'rgba(255,255,255,.08)'}`, color: activeType===k ? '#C8922A' : '#6b7280' }}>
                     {l}
@@ -2006,8 +2004,8 @@ function ContentHub({ adminKey, setPanel, setSection }) {
                         <tbody>
                           {pageItems.map((a, idx) => {
                             const scoreColor = a.score >= 70 ? '#22c55e' : a.score >= 50 ? '#f59e0b' : '#ef4444'
-                            const typeLabel = { newsArticle:'NEWS', blogPost:'BLOG', canadaContent:'CANADA' }[a.type] || a.type.toUpperCase()
-                            const typeColor = { newsArticle:'#3b82f6', blogPost:'#22c55e', canadaContent:'#ef4444' }[a.type] || '#6b7280'
+                            const typeLabel = { newsArticle:'NEWS', blogPost:'ANALYSIS' }[a.type] || a.type.toUpperCase()
+                            const typeColor = { newsArticle:'#3b82f6', blogPost:'#22c55e' }[a.type] || '#6b7280'
                             return (
                               <tr key={a._id} style={{ borderBottom:'1px solid rgba(255,255,255,.03)' }}>
                                 <td style={{ fontFamily:"'IBM Plex Mono',monospace", fontSize:9, color:'#374151', padding:'8px 12px', textAlign:'center', width:36 }}>

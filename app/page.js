@@ -4,7 +4,7 @@ import Footer from '../components/layout/Footer'
 import HomeStyles from '../components/home/HomeStyles'
 import HomeHero from '../components/home/HomeHero'
 import AnalysisHero from '../components/home/AnalysisHero'
-import { NewsSection, DealsSection, PressSection, BlogSection, HistorySection } from '../components/home/HomeSections'
+import { NewsSection, DealsSection, PressSection, HistorySection } from '../components/home/HomeSections'
 import { CHAPTERS, hrefOf, isReleased } from '../lib/history/chapters'
 import { getImg } from '../lib/history/img'
 import Link from 'next/link'
@@ -90,17 +90,6 @@ async function loadPress() {
 }
 
 // Latest 10 published blog articles that have a real hosted image
-async function loadBlog() {
-  const rows = await client.fetch(
-    `*[_type=="blogPost" && (status=="published" || published==true) && category != "history" && defined(slug.current) && defined(imageUrl) && imageUrl match "*cdn.sanity.io*"] | order(coalesce(publishedAt,_createdAt) desc)[0..9]{
-      _id, title, "slug": slug.current, category, imageUrl, publishedAt, _createdAt, readTime
-    }`, {}, { next: { revalidate: 120 } })
-  return (rows || []).map(b => ({
-    _id: b._id, title: b.title, slug: b.slug, category: b.category ? String(b.category).replace(/-/g, ' ') : 'Analysis',
-    image: b.imageUrl, publishedAt: b.publishedAt || b._createdAt, readTime: b.readTime,
-  })).filter(b => b.title)
-}
-
 // Rotating Analysis hero: newest Analysis posts + DownRange Daily from the last 14 days, real images only. Shrinks rather than showing stale items.
 async function loadAnalysisHero() {
   const since = new Date(Date.now() - 14 * 86400000).toISOString()
@@ -136,9 +125,8 @@ const TOOLS = [
 
 export default async function HomePage() {
   preload('/img/home-hero.jpg', { as: 'image', fetchPriority: 'high' })
-  const [news, deals, press, stats, blog, radar, hero] = await Promise.allSettled([loadNews(), loadDeals(), loadPress(), loadStats(), loadBlog(), fetchRadarItems(), loadAnalysisHero()])
+  const [news, deals, press, stats, radar, hero] = await Promise.allSettled([loadNews(), loadDeals(), loadPress(), loadStats(), fetchRadarItems(), loadAnalysisHero()])
     .then(r => r.map((p, i) => (p.status === 'fulfilled' ? p.value : (i === 3 ? {} : []))))
-  const heroIds = new Set(hero.map(h => h._id))
 
   return (
     <>
@@ -150,7 +138,6 @@ export default async function HomePage() {
       <NewsSection items={news} />
       <DealsSection items={deals} />
       <PressSection items={press} />
-      <BlogSection items={blog.filter(b => !heroIds.has(b._id))} />
       <HistorySection items={loadHistory()} />
       <RadarSection items={radar} />
 

@@ -88,7 +88,7 @@ const STATIC_PAGES = [
 
 export default async function sitemap() {
   try {
-    const [articles, blogPosts, stateProfiles, canada, brazil, pressReleases] = await Promise.all([
+    const [articles, blogPosts, stateProfiles, pressReleases] = await Promise.all([
       // No cap: the old [0...2000] silently dropped ~470 older articles
       sanity.fetch(
         `*[_type == "newsArticle" && approved == true && defined(slug.current)]
@@ -99,15 +99,6 @@ export default async function sitemap() {
          | order(publishedAt desc) [0...2000] { slug, publishedAt }`
       ).catch(() => []),
       sanity.fetch(`*[_type == "stateProfile" && defined(abbr)]{ abbr, _updatedAt }`).catch(() => []),
-      // Same filters the article pages use, so every URL resolves
-      sanity.fetch(
-        `*[_type == "canadaContent" && type == "article" && active == true && defined(slug.current)]
-         | order(publishedAt desc) { slug, publishedAt, _createdAt }`
-      ).catch(() => []),
-      sanity.fetch(
-        `*[_type == "brazilContent" && type == "artigo" && active == true && defined(slug.current)]
-         | order(publishedAt desc) { slug, publishedAt, _createdAt }`
-      ).catch(() => []),
       sanity.fetch(
         `*[_type == "pressRelease" && approved == true && defined(slug.current) && (defined(heroImage.asset) || imageUrl match "https://cdn.sanity.io/*")]
          | order(publishedAt desc) [0...5000] { slug, publishedAt }`

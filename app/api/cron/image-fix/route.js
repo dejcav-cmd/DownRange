@@ -123,7 +123,7 @@ async function handler(req) {
   const stats = { scanned:0, ogFetched:0, photoFallback:0, alreadyOk:0, failed:0 }
 
   try {
-    // Cover newsArticle + canadaContent articles + brazilContent artigos
+    // newsArticle only
     // Filter in GROQ to only fetch articles that actually need image fixing —
     // this lets us raise the limit without performance hit. Catches /img/photos/
     // fallbacks that were previously stuck permanently.
@@ -141,16 +141,12 @@ async function handler(req) {
         && imageUrl != null
       )
     )`
-    const [newsArts, canadaArts, brazilArts] = await Promise.all([
+    const [newsArts] = await Promise.all([
       sanity.fetch(`*[_type=="newsArticle" && format != "brief" && ${BAD_IMG_FILTER}] | order(publishedAt desc) [0...200] { _id, title, imageUrl, "sourceUrl": externalUrl, category }`),
-      sanity.fetch(`*[_type=="canadaContent" && type=="article" && ${BAD_IMG_FILTER}] | order(publishedAt desc) [0...50] { _id, title, imageUrl, sourceUrl }`),
-      sanity.fetch(`*[_type=="brazilContent" && type=="artigo" && ${BAD_IMG_FILTER}] | order(publishedAt desc) [0...50] { _id, title, imageUrl, sourceUrl }`),
     ])
 
     const allItems = [
       ...newsArts.map(a => ({...a, _country:'us'})),
-      ...canadaArts.map(a => ({...a, _country:'canada'})),
-      ...brazilArts.map(a => ({...a, _country:'brazil'})),
     ]
     stats.scanned = allItems.length
 
@@ -159,8 +155,8 @@ async function handler(req) {
       if (a.imageUrl && !isBad(a.imageUrl)) { stats.alreadyOk++; continue }
       let newUrl = null
       // Country-specific query for intl articles
-      const catOrCountry = a._country !== 'us' ? a._country + ' firearms' : (a.category || '')
-      if (a.sourceUrl) { newUrl = await tryOgImage(a.sourceUrl); if (newUrl) stats.ogFetched++ }
+      const catOrCountry = a.category || ''
+      // Outlet og:image is never used (copyright); only licensed stock sources below.
       if (!newUrl) { newUrl = await searchPixabay(a.title, catOrCountry); if (newUrl) stats.ogFetched++ }
       if (!newUrl) { newUrl = await searchPexels(a.title, catOrCountry); if (newUrl) stats.ogFetched++ }
       if (!newUrl) {
