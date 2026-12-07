@@ -4,7 +4,7 @@ TOK=os.environ["SANITY_API_TOKEN"].replace("ST=","").strip()
 H={"Authorization":f"Bearer {TOK}"}
 API=f"https://{P}.api.sanity.io/v2024-01-01"
 PATTERN=re.compile(r"petrolino", re.I)
-SKIP={"writerBlacklist","writerBlockEvent"}
+SKIP={"writerBlacklist","writerBlockEvent","cronRunStore","cronRun"}  # system logs are never deleted
 
 # 1) Make sure the blacklist doc exists and contains John Petrolino
 doc=requests.get(f"{API}/data/query/{D}",params={"query":'*[_id=="writer-blacklist"][0]'},headers=H,timeout=60).json().get("result")
