@@ -1,5 +1,5 @@
 export const dynamic = 'force-dynamic'
-export const maxDuration = 120
+export const maxDuration = 300
 import { guardWriter } from '@/lib/writerBlacklist'
 import { NextResponse } from 'next/server'
 import { createClient } from '@sanity/client'
