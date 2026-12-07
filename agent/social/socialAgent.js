@@ -263,6 +263,7 @@ async function generateCopy(article, platform, contentType) {
   const brief = [
     `TITLE: ${article.title}`,
     summary ? `SUMMARY: ${summary.slice(0, 400)}` : '',
+    article.bodyText ? `ARTICLE TEXT (use the concrete facts from this):\n${String(article.bodyText).replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').slice(0, 3500)}` : '',
     `CATEGORY: ${article.category || 'news'}`,
     articleTags.length ? `KEYWORDS: ${articleTags.slice(0, 8).join(', ')}` : '',
     `TYPE: ${contentType === 'blog' ? 'DownRange Analysis / Blog' : contentType === 'release' ? 'New Firearm Release' : contentType === 'review' ? 'DownRange Gun Review' : 'Breaking News from DownRange'}`,
@@ -305,7 +306,7 @@ async function generateCopy(article, platform, contentType) {
 
   // Editor-written copy (blogPost.socialCopy.<platform>) wins over AI generation
   const customCopy = (article.socialCopy && typeof article.socialCopy[platform] === 'string') ? article.socialCopy[platform].trim() : ''
-  const raw = customCopy || await callAIText({
+  const aiCall = () => callAIText({
     prompt: `You are the social media editor for DownRange Co — an independent Second Amendment intelligence portal run by the DownRange Co. team, daily carriers in Washington State. DownRange readers are gun owners who follow 2A case law, carry daily, and want real information — not fluff.
 
 ARTICLE TO PROMOTE:
@@ -318,6 +319,22 @@ Write the post body now. Return ONLY the post text. No quotes, no preamble, no "
     useCase: 'social',
     maxTokens: platform === 'facebook' || platform === 'instagram' ? 500 : 300,
   })
+  // Never publish model meta-talk: a reply that talks about its own inputs or limits is not a post.
+  const META = /\b(i don'?t have|i do not have|i can'?t|i cannot|i'?m unable|i am unable|my context|in my context|without the (specific|full)|you can verify|before posting|here'?s what i|here is what i|as an ai|the article'?s body|not provided|i would be guessing|i'?d be guessing|let me know)\b/i
+  const okCopy = (t) => typeof t === 'string' && t.trim().length >= 60 && !META.test(t) && !/^(here|sure|certainly|i )/i.test(t.trim())
+  let raw = customCopy
+  if (!raw) {
+    for (let i = 0; i < 2 && !raw; i++) {
+      const t = await aiCall().catch(() => '')
+      if (okCopy(t)) raw = t
+    }
+    // Deterministic fallback from real article text; never an AI apology.
+    if (!raw) {
+      const base = String(article.summary || article.excerpt || '').replace(/\s+/g, ' ').trim()
+      if (base.length < 60) throw new Error('No valid post copy for "' + (article.title || '').slice(0, 50) + '" - skipped rather than post bad text')
+      raw = article.title + '. ' + base
+    }
+  }
 
   let body = raw
     .replace(/^["'`]|["'`]$/g, '')
@@ -740,7 +757,7 @@ async function fetchCandidates(minUrgency = 5, limit = 20) {
   const news = await sanity.fetch(
     `*[_type == "newsArticle" && daily == true && defined(slug.current) && defined(publishedAt) && publishedAt > $cutoff] | order(publishedAt desc)[0...${limit}]{
       _id, "type":"news", title, summary, excerpt, category, urgencyScore, publishedAt,
-      "slug": slug.current, imageUrl, tags
+      "slug": slug.current, imageUrl, tags, "bodyText": body
     }`, { cutoff }
   ).catch(() => [])
 
@@ -748,7 +765,7 @@ async function fetchCandidates(minUrgency = 5, limit = 20) {
   const blogs = await sanity.fetch(
     `*[_type == "blogPost" && status == "published" && defined(slug.current) && defined(publishedAt) && publishedAt > $cutoff && !defined(socialScheduleAt)] | order(publishedAt desc)[0...10]{
       _id, "type":"blog", title, "summary": excerpt, excerpt, category, publishedAt,
-      "urgencyScore": 6, "slug": slug.current, imageUrl, tags
+      "urgencyScore": 6, "slug": slug.current, imageUrl, tags, "bodyText": body
     }`, { cutoff }
   ).catch(() => [])
 
@@ -774,7 +791,7 @@ export async function runSocialAgent({ platform, count = 2, dryRun = false, forc
 
   let articles
   if (forceArticleId) {
-    const a = await sanity.fetch(`*[(_type == "newsArticle" || _type == "blogPost") && _id == $id][0]{_id, _type, title,summary,excerpt,category,urgencyScore,"slug":slug.current,imageUrl,tags,socialCopy}`, { id: forceArticleId })
+    const a = await sanity.fetch(`*[(_type == "newsArticle" || _type == "blogPost") && _id == $id][0]{_id, _type, title,summary,excerpt,category,urgencyScore,"slug":slug.current,imageUrl,tags,socialCopy,"bodyText":body}`, { id: forceArticleId })
     // Normalize _type to the 'blog'/'news' string used everywhere else in this
     // file (fetchCandidates aliases it the same way) — using the raw _type
     // value here ("blogPost") instead of 'blog' made generateCopy's

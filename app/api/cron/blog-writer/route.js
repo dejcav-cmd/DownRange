@@ -361,13 +361,13 @@ async function buildNewsTopic(used) {
   const rows = await sanity.fetch(
     `*[_type=="newsArticle" && daily==true && defined(publishedAt) && publishedAt > $since && defined(slug.current)]
      | order(publishedAt desc)[0...6]
-     { title, summary, "body": pt::text(body), category, "slug": slug.current, relatedStates }`,
+     { title, summary, "body": body, category, "slug": slug.current, relatedStates }`,
     { since }
   ).catch(() => [])
   const fresh = (rows || []).filter(r => !used.has('news:' + r.slug) && r.title)
   if (!fresh.length) return null
   const lead = fresh[0]
-  const context = `- ${lead.title} — https://www.downrangeco.com/news/${lead.slug}\n  ${String(lead.body || lead.summary).slice(0, 5000)}`
+  const context = `- ${lead.title} — https://www.downrangeco.com/news/${lead.slug}\n  ${String(lead.body || lead.summary).replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').slice(0, 5000)}`
   return {
     source: 'news',
     topic: lead.title,
