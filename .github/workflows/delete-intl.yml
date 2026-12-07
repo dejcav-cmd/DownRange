@@ -1,0 +1,27 @@
+name: Delete Canada and Brazil content
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/delete_intl_content.py'
+      - '.github/workflows/delete-intl.yml'
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests
+      - env:
+          SANITY_API_TOKEN: ${{ secrets.SANITY_TOKEN }}
+        run: python3 scripts/delete_intl_content.py
+      - run: |
+          git config user.email "dj@downrangeco.com"
+          git config user.name "DownRange Co. Team"
+          git add docs/delete-intl-result.json
+          git commit -m "chore: delete Canada and Brazil content" || exit 0
+          git pull --rebase -q && git push
