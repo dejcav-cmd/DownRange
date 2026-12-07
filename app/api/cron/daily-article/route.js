@@ -235,7 +235,7 @@ export async function GET(req) {
       const pick = await choose(pool, used)
       if (!pick.cand) { why = pick.why; break }
       const pk = await buildPacket(pick.cand)
-      if (pk.text.length >= 1500 || (pk.kind === 'bill' && (pk.abstract || '').length >= 400)) { cand = pick.cand; why = pick.why; packet = pk; break }
+      if (pk.text.length >= 4000 || (pk.kind === 'bill' && (pk.abstract || '').length >= 400)) { cand = pick.cand; why = pick.why; packet = pk; break }
       pool = pool.filter(c => c.id !== pick.cand.id)
     }
     if (!cand) {
