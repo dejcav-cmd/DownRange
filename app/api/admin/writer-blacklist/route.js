@@ -39,7 +39,7 @@ export async function POST(req) {
     const name = clean(b.name)
     if (!name) return Response.json({ error: 'Name required' }, { status: 400 })
     if (entries.some((e) => clean(e.name).toLowerCase() === name.toLowerCase())) return Response.json({ error: 'Already on the list' }, { status: 409 })
-    entries = [...entries, { _key: key(), name, aliases: list(b.aliases), reason: clean(b.reason), status: 'blocked', addedAt: now, addedBy: 'admin' }]
+    entries = [...entries, { _key: key(), name, aliases: list(b.aliases), reason: clean(b.reason), type: b.type === 'source' ? 'source' : 'writer', status: 'blocked', addedAt: now, addedBy: 'admin' }]
   } else if (b.action === 'update') {
     entries = entries.map((e) => e._key === b.id ? { ...e, name: clean(b.name) || e.name, aliases: list(b.aliases), reason: clean(b.reason) } : e)
   } else if (b.action === 'clear' || b.action === 'block') {

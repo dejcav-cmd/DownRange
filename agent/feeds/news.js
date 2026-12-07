@@ -60,7 +60,6 @@ const RSS_FEEDS = [
   { name: 'FPC Law',                url: 'https://fpclaw.org/feed/',                            cat: 'law'      },
   { name: 'CleanUpATF',             url: 'https://www.cleanupatf.org/feed/',                    cat: 'law'      },
   { name: 'Duke Firearms Law',      url: 'https://firearmslaw.duke.edu/feed/',                  cat: 'law'      },
-  { name: 'Bearing Arms',           url: 'https://bearingarms.com/feed/',                       cat: 'law'      },
   { name: 'Guns & Patriots',        url: 'https://www.newsmax.com/rss/Guns-And-Patriots/1/',    cat: 'law'      },
   // ── US GOVERNMENT ─────────────────────────────────────────────────────
   { name: 'ATF News',               url: 'https://www.atf.gov/rss/news_whats-new.xml',          cat: 'law'      },
@@ -221,7 +220,7 @@ const ALLOWED_US_DOMAINS = new Set([
   'combathandguns.com','handgunsmag.com','rifleshootermag.com',
   'americanrifleman.org','americanhunter.org','shootingillustrated.com',
   'gunsamerica.com','nraila.org','saf.org','firearmspolicy.org','fpclaw.org',
-  'cleanupatf.org','firearmslaw.duke.edu','bearingarms.com','newsmax.com',
+  'cleanupatf.org','firearmslaw.duke.edu','newsmax.com',
   'atf.gov','congress.gov','gunowners.org','pewpewtactical.com',
   'outdoorhub.com','thearmorylife.com','gunnewsdaily.com',
   'gundigest.com','recoilweb.com',

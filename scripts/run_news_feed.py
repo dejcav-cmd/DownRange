@@ -86,7 +86,6 @@ FEEDS = [
     ("TTAG", "https://www.thetruthaboutguns.com/feed/", "news"),
     # AmmoLand removed per DJ request
     ("NRA-ILA", "https://www.nraila.org/XML/RSS.aspx", "law"),
-    ("Bearing Arms", "https://bearingarms.com/feed/", "news"),
     ("FPC", "https://www.firearmspolicy.org/feed/", "law"),
     ("SAF", "https://www.saf.org/feed/", "law"),
     ("American Rifleman", "https://www.americanrifleman.org/feed/", "industry"),

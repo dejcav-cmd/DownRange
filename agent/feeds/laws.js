@@ -138,7 +138,6 @@ async function fetchLawsFromRSS() {
     { name: 'GOA News',      url: 'https://gunowners.org/feed/',                    cat: 'legal'    },
     { name: 'FPC',           url: 'https://www.firearmspolicycoalition.org/feed/',  cat: 'legal'    },
     { name: 'SAF',           url: 'https://www.saf.org/feed/',                      cat: 'legal'    },
-    { name: 'Bearing Arms',  url: 'https://bearingarms.com/feed/',                  cat: 'news'     },
     { name: 'TTAG Laws',     url: 'https://www.thetruthaboutguns.com/category/gun-laws/feed/', cat: 'legal' },
   ]
   const items = []

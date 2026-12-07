@@ -1,0 +1,29 @@
+name: Blacklist Bearing Arms source
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/blacklist_source_bearingarms.py'
+      - '.github/workflows/blacklist-source-bearingarms.yml'
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests
+      - name: Blacklist source
+        env:
+          SANITY_API_TOKEN: ${{ secrets.SANITY_TOKEN }}
+        run: python3 scripts/blacklist_source_bearingarms.py
+      - name: Commit result
+        run: |
+          git config user.email "dj@downrangeco.com"
+          git config user.name "DownRange Co. Team"
+          git add docs/bearingarms-existing-content.json
+          git commit -m "chore: bearing arms source report" || exit 0
+          git pull --rebase -q && git push

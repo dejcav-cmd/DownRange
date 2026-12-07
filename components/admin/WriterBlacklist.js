@@ -11,7 +11,7 @@ export default function WriterBlacklist({ adminKey }) {
   const [events, setEvents] = useState([])
   const [busy, setBusy] = useState(false)
   const [msg, setMsg] = useState('')
-  const [form, setForm] = useState({ name: '', aliases: '', reason: '' })
+  const [form, setForm] = useState({ name: '', aliases: '', reason: '', type: 'writer' })
   const [edit, setEdit] = useState(null)
   const [test, setTest] = useState({ text: '', result: null })
 
@@ -34,24 +34,28 @@ export default function WriterBlacklist({ adminKey }) {
     if (data.ok) { if (data.entries) setEntries(data.entries); load() } else setMsg(data.error || 'Failed')
     return data
   }
-  const add = async () => { const d = await act({ action: 'add', ...form }); if (d?.ok) setForm({ name: '', aliases: '', reason: '' }) }
+  const add = async () => { const d = await act({ action: 'add', ...form }); if (d?.ok) setForm({ name: '', aliases: '', reason: '', type: 'writer' }) }
   const runTest = async () => { const d = await act({ action: 'check', text: test.text }); if (d) setTest((t) => ({ ...t, result: d })) }
   const blocked = entries.filter((e) => e.status !== 'cleared')
 
   return (
     <div style={{ fontFamily: MONO, color: 'var(--text,#F0EDE6)' }}>
       <div style={{ fontSize: 11, color: 'var(--text-muted,#9CA3AF)', marginBottom: 16, lineHeight: 1.6 }}>
-        Content credited to, written by, or sourced from a blocked writer is never published. Every ingestion feed, the blog writer, the press pipeline and the admin publish routes check this list first. Clearing a writer lets their work through again.
+        Content credited to a blocked writer, or coming from a blocked source (outlet or domain), is never published. Every ingestion feed, the blog writer, the press pipeline and the admin publish routes check this list first. Clearing a writer lets their work through again.
       </div>
       {msg && <div style={{ ...box, borderColor: '#EF4444', color: '#EF4444', fontSize: 12 }}>{msg}</div>}
 
       <div style={box}>
-        <div style={{ fontSize: 12, color: 'var(--gold,#C8922A)', marginBottom: 10 }}>ADD A WRITER</div>
+        <div style={{ fontSize: 12, color: 'var(--gold,#C8922A)', marginBottom: 10 }}>ADD A WRITER OR SOURCE</div>
         <div style={{ display: 'grid', gap: 8 }}>
-          <input style={inp} placeholder="Full name (e.g. Jane Doe)" value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })} />
-          <input style={inp} placeholder="Other names, handles or author URL slugs, comma separated (optional)" value={form.aliases} onChange={(e) => setForm({ ...form, aliases: e.target.value })} />
+          <select style={inp} value={form.type} onChange={(e) => setForm({ ...form, type: e.target.value })}>
+            <option value="writer">Writer (blocks their byline, name and author links)</option>
+            <option value="source">Source / outlet (blocks its feeds, domain and links)</option>
+          </select>
+          <input style={inp} placeholder={form.type === 'source' ? 'Outlet name (e.g. Example News)' : 'Full name (e.g. Jane Doe)'} value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })} />
+          <input style={inp} placeholder={form.type === 'source' ? 'Domains, comma separated (e.g. example.com)' : 'Other names, handles or author URL slugs, comma separated (optional)'} value={form.aliases} onChange={(e) => setForm({ ...form, aliases: e.target.value })} />
           <input style={inp} placeholder="Reason (optional)" value={form.reason} onChange={(e) => setForm({ ...form, reason: e.target.value })} />
-          <div><button disabled={busy || !form.name.trim()} style={btn('#EF4444')} onClick={add}>BLOCK WRITER</button></div>
+          <div><button disabled={busy || !form.name.trim()} style={btn('#EF4444')} onClick={add}>BLOCK</button></div>
         </div>
       </div>
 
@@ -70,7 +74,7 @@ export default function WriterBlacklist({ adminKey }) {
             ) : (
               <>
                 <div style={{ fontSize: 13 }}>
-                  <strong>{e.name}</strong>{' '}
+                  <strong>{e.name}</strong>{' '}<span style={{ fontSize: 10, color: 'var(--text-dim,#6B7280)' }}>{e.type === 'source' ? 'SOURCE' : 'WRITER'}</span>{' '}
                   <span style={{ fontSize: 10, padding: '2px 6px', border: `1px solid ${e.status === 'cleared' ? '#16A34A' : '#EF4444'}`, color: e.status === 'cleared' ? '#16A34A' : '#EF4444' }}>{e.status === 'cleared' ? 'CLEARED' : 'BLOCKED'}</span>
                 </div>
                 {(e.aliases || []).length > 0 && <div style={{ fontSize: 11, color: 'var(--text-muted,#9CA3AF)', marginTop: 4 }}>Also matches: {e.aliases.join(', ')}</div>}

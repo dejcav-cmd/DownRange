@@ -26,6 +26,6 @@ jobs:
         run: |
           git config user.email "dj@downrangeco.com"
           git config user.name "DownRange Co. Team"
-          git add docs/verify-removed-bylines-result.json
+          git add docs/removed-byline-check.json
           git commit -m "chore: byline check" || exit 0
           git pull --rebase -q && git push

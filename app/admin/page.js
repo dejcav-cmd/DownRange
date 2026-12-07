@@ -351,7 +351,6 @@ function RSSSourcesPanel() {
     { name:'NRA-ILA',               url:'https://www.nraila.org/rss/',                 cat:'law',      active:true },
     { name:'ATF News',              url:'https://www.atf.gov/rss/news_whats-new.xml',  cat:'law',      active:true },
     { name:'SAF',                   url:'https://www.saf.org/feed/',                   cat:'law',      active:true },
-    { name:'Bearing Arms',          url:'https://bearingarms.com/feed/',               cat:'news',     active:true },
     { name:'AmmoLand',              url:'https://www.ammoland.com/feed/',              cat:'industry', active:true },
     { name:'TheGunFeed',            url:'https://thegunfeed.com/feed/',                cat:'law',      active:true },
     { name:'TheGunBlog.ca',         url:'https://www.thegunblog.ca/feed/',             cat:'law',      active:true },

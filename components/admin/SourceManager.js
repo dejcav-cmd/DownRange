@@ -14,7 +14,6 @@ const SOURCE_REGISTRY = [
   { id:'gnews',       page:'News',      section:'Feed',       type:'API',     label:'GNews',             cron:'*/15 * * * *',  url:'https://gnews.io',                     cat:'news',       desc:'Secondary news source for broader coverage' },
   { id:'tfb',         page:'News',      section:'RSS',        type:'RSS',     label:'The Firearm Blog',  cron:'*/15 * * * *',  url:'https://www.thefirearmblog.com/blog/feed/', cat:'industry', desc:'Industry news and product reviews' },
   { id:'ttag',        page:'News',      section:'RSS',        type:'RSS',     label:'TTAG',              cron:'*/15 * * * *',  url:'https://www.thetruthaboutguns.com/feed/',  cat:'news',     desc:'Truth About Guns editorial content' },
-  { id:'bearingarms', page:'News',      section:'RSS',        type:'RSS',     label:'Bearing Arms',      cron:'*/15 * * * *',  url:'https://bearingarms.com/feed/',            cat:'news',     desc:'2A news and commentary' },
   { id:'ammoland',    page:'News',      section:'RSS',        type:'RSS',     label:'AmmoLand',          cron:'*/15 * * * *',  url:'https://www.ammoland.com/feed/',           cat:'industry', desc:'Firearms industry trade news' },
   { id:'gunsdotcom',  page:'News',      section:'RSS',        type:'RSS',     label:'Guns.com',          cron:'*/15 * * * *',  url:'https://www.guns.com/feed',                cat:'industry', desc:'Retail and industry news' },
   // ── LEGISLATION & LAW ──────────────────────────────────────────────────────

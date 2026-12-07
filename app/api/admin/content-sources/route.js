@@ -33,7 +33,6 @@ const DEFAULT_SOURCES = {
     { id: 'handgunsmag', name: 'Handguns Magazine', url: 'https://www.handgunsmag.com/feed/', cat: 'industry', type: 'rss' },
     { id: 'gundigest', name: 'Gun Digest', url: 'https://gundigest.com/feed/', cat: 'industry', type: 'rss' },
     { id: 'ammoland', name: 'AmmoLand', url: 'https://www.ammoland.com/feed/', cat: 'news', type: 'rss' },
-    { id: 'bearingarms', name: 'Bearing Arms', url: 'https://bearingarms.com/feed/', cat: 'news', type: 'rss' },
   ],
   laws: [
     { id: 'atf-rss', name: 'ATF News', url: 'https://www.atf.gov/news/rss.xml', cat: 'law', type: 'rss' },

@@ -14,7 +14,7 @@ const sanity = createClient({
 // Domains we know have good og:images
 const GOOD_SOURCES = [
   'thefirearmblog.com', 'thetruthaboutguns.com', 'ammoland.com',
-  'bearingarms.com', 'gunowners.org', 'americanrifleman.org',
+  'gunowners.org', 'americanrifleman.org',
   'guns.com', 'gunsamerica.com', 'outdoorhub.com', 'pewpewtactical.com',
   'gunnewsdaily.com', 'thearmorylife.com', 'gunsandammo.com',
   'shootingillustrated.com', 'offthegridnews.com', 'concealednation.org',

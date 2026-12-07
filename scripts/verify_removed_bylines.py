@@ -30,3 +30,4 @@ for f in rows:
     out.append(rec); time.sleep(1)
 json.dump(out,open("docs/removed-byline-check.json","w"),indent=1)
 print(json.dumps(out,indent=1))
+# rerun
