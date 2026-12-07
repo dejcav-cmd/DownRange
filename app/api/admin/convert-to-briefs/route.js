@@ -59,15 +59,27 @@ async function convertOne(doc) {
 
 export async function POST(req) {
   if (req.headers.get('x-admin-key') !== process.env.ADMIN_KEY) return Response.json({ error: 'Unauthorized' }, { status: 401 })
-  const { limit = 10, dryRun = false } = await req.json().catch(() => ({}))
+  const { limit = 10, dryRun = false, diagnose = false, concurrency = 4 } = await req.json().catch(() => ({}))
   const remaining = await sanity.fetch(`count(*[${SELECT}])`)
   if (dryRun) return Response.json({ remaining })
   const docs = await sanity.fetch(`*[${SELECT}] | order(publishedAt desc)[0...$n]{_id,title,sourceTitle,excerpt,summary,source,externalUrl,sourceUrl,category,publishedAt,briefTries}`, { n: Math.min(limit, 40) })
+  if (diagnose) {
+    const { briefFromSource } = await import('../../../../agent/utils.js')
+    const warns = []; const ow = console.warn
+    console.warn = (...a) => { warns.push(a.join(' ').slice(0, 220)); ow(...a) }
+    const res = []
+    for (const d of docs) {
+      const b = await briefFromSource({ title: d.sourceTitle || d.title, description: (d.excerpt || d.summary || '').slice(0, 500), source: d.source })
+      res.push({ title: d.title, ok: !!b, srcLen: (d.excerpt || d.summary || '').length })
+    }
+    console.warn = ow
+    return Response.json({ res, warns })
+  }
   const out = []
   const t0 = Date.now()
-  for (let i = 0; i < docs.length; i += 10) {
+  for (let i = 0; i < docs.length; i += concurrency) {
     if (Date.now() - t0 > 240000) break
-    const res = await Promise.all(docs.slice(i, i + 10).map((d) => convertOne(d).catch((e) => ({ id: d._id, error: e.message }))))
+    const res = await Promise.all(docs.slice(i, i + concurrency).map((d) => convertOne(d).catch((e) => ({ id: d._id, error: e.message }))))
     out.push(...res)
   }
   return Response.json({
