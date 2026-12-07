@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - '.github/workflows/convert-to-briefs.yml'
+      - 'scripts/convert_loop.py'
 permissions:
   contents: write
 jobs:
@@ -17,23 +18,10 @@ jobs:
       - name: Convert in batches
         env:
           ADMIN_KEY: ${{ secrets.ADMIN_KEY }}
+        run: python3 scripts/convert_loop.py
+      - name: Commit log
+        if: always()
         run: |
-          echo '[]' > log.json
-          for i in $(seq 1 200); do
-            R=$(curl -s --max-time 290 -X POST -H "x-admin-key: $ADMIN_KEY" -H "Content-Type: application/json" -d '{"limit":15}' https://www.downrangeco.com/api/admin/convert-to-briefs || echo '{}')
-            echo "$R" | python3 -c "import sys,json
-try:
-  d=json.load(sys.stdin); print({k:d.get(k) for k in ['remainingBefore','processed','ok','failed','errors','error']})
-  l=json.load(open('log.json')); l.append({k:d.get(k) for k in ['remainingBefore','processed','ok','failed','errors']}); json.dump(l,open('log.json','w'))
-  open('rem','w').write(str(d.get('remainingBefore',-1)) + ' ' + str(d.get('processed',0)))
-except Exception as e:
-  print('bad response',e); open('rem','w').write('-1 0')"
-            read REM PROC < rem
-            if [ "$REM" = "0" ] || { [ "$PROC" = "0" ] && [ "$REM" != "-1" ]; }; then break; fi
-            sleep 3
-          done
-          mkdir -p docs && cp log.json docs/convert-to-briefs-log.json
-      - run: |
           git config user.email "dj@downrangeco.com"
           git config user.name "DownRange Co. Team"
           git add docs/convert-to-briefs-log.json
