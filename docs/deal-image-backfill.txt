@@ -1,25 +1,19 @@
-600 scanned, 19 need a real image, 4 coupon posts skipped
+600 scanned, 13 need a real image, 5 coupon posts skipped
 
-  + Ruger RXM 9mm 4" Barrel 15rd FDE w/ Magpul Grips — 78076b 1280x967 sha=f864cd723eca
-  + Retay USA RA1522 .22LR AR-Style Pistol, 8" Barre — 30608b 1000x666 sha=5921cc1029d4
-  + Hawke Vantage 3-9x50 1" Riflescope - 30/30 Duple — 31329b 1000x442 sha=da46620f1aa3
-  + Ruger 10/22 MR.CRAPPIE Special Edition 22LR BL/W — 34191b 1500x341 sha=e14f5b2ef0a6
-  + RISE Armament RA-240 Gen 2 Enhanced Rifle Trigge — 41694b 559x530 sha=81b53b1edfd7
-  + Vortex 3-15x44 Viper PST Gen II Riflescope - EBR — 163105b 900x580 sha=bc0cb9e247b3
-  + Browning AB3 30-06 Springfield 22" 4rd w/ Thread — 182051b 1199x330 sha=8be0fa5017c6
-  + Canik METE SFT Pro 9mm 5" Barrel 18RD Pistol - S — 368053b 960x728 sha=b639e78fb534
-  + Vortex Defender-XL 8 MOA Red Dot Sight - Delta P — 41877b 1000x774 sha=7a509263fd73
-  + Tisas 1911 Raider 45ACP 5.5" Barrel 8+1 Rds Opti — 235510b 798x528 sha=49b4b3e15aae
-  + Taurus Expedition 6.5 Creedmoor 20" Barrel 5+1 R — 35059b 1500x287 sha=5cd07f46b56f
-  + HK VP9A1 Full Size 9mm 4.53" Barrel 15RD Pistol  — 21508b 500x360 sha=258e87fb0457
-  + Century Arms VSKA 7.62x39mm 16.5" Barrel TAC MOE — 13006b 1000x373 sha=06d25df379ae
-  + Odin Works Tiduro Multi-Caliber Suppressor .22 L — 10346b 630x630 sha=170fe2fb52ed
-  + PSA Mixtape 9mm 158 Grain TMJ Subsonic Ammo 100r — 750030b 1500x750 sha=97ca94f64ee4
-  + Ruger 10/22 22LR Semi-Auto Rifle with Threaded B — 92184b 1299x482 sha=6e611cfab374
-  + SilencerCo AC142 ASR Muzzle Brake Black Steel wi — 12800b 386x386 sha=430a7f772013
-  + Winchester Target & Practice 9mm Luger Ammo 115  — 146641b 597x323 sha=b14681c10d38
+  + Bersa Thunder 9 Magazine 9mm 17 Rounds - Black - — 51888b 602x452 sha=124080133202
+  + Savage Arms 12 Long Range Precision 243 Win 26"  — 27585b 993x299 sha=b2294b865868
+  + BOGO Deal - Buy Pulsar Thermion 2 XG50 Thermal S — 183082b 881x641 sha=1dbdd5f48000
+  + Glock 43X 9mm 3.41″ 15rd MOS, Fixed Sights - $43 — 19365b 488x401 sha=0780b656b60e
+  + Glock 43X 9mm 3.92" 15rd Suppressed Pistol w/ Ho — 9295b 400x250 sha=cdaf03912a72
+  + Athlon Ares ETR 4.5-30x56mm DD SF 34mm APRS1 FFP — 49595b 579x337 sha=5ab8f666a459
+  + Winchester SXP Universal Hunter 20 Gauge 24" Bar — 217558b 1451x412 sha=bfe7aa77ffa0
+  + Vortex Strike Eagle 5-25x56mm EBR-7C MRAD Rifles — 41692b 1200x684 sha=3972858634ee
+  + FN High Power 9mm 4.7" 17rd Pistol, FDE, 2 Magaz — 200531b 657x439 sha=3b6ec4ff0e64
+  + Weatherby Vanguard Mulitcam 6.5 PRC 24" 3RD Rifl — 56355b 800x164 sha=0f5ceedd466d
+  + Winchester SXP Field 12 Gauge 26" Bbl 4RD Pump-A — 15982b 1000x291 sha=faabc8e6d520
+  + Tippmann M4-22 PRO .22 LR 16" 25RD Rifle With Fl — 60322b 682x290 sha=7bd509669c2d
   x Ruger PC Carbine 9mm Luger – 17-Shot THREADED BB — image not downloadable
 
-fixed 18, failed 1  (94% success)
-distinct images: 18 across 18 deals
+fixed 12, failed 1  (92% success)
+distinct images: 12 across 12 deals
 PASS — no image shared between products
