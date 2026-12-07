@@ -26,3 +26,4 @@ jobs:
           git add docs/convert-diagnose.json
           git commit -m "chore: converter diagnose" || exit 0
           git pull --rebase -q && git push
+# rerun

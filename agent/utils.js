@@ -256,7 +256,7 @@ Return ONLY JSON:
       const facts = (Array.isArray(p.facts) ? p.facts : []).map((f) => String(f).trim()).filter(Boolean).slice(0, 4)
       if (!p.title || !p.summary || facts.length < 2) continue
       const draft = [p.title, p.summary, ...facts].join(' ')
-      const sim = tooSimilar(draft, src)
+      const sim = tooSimilar(draft, src, { maxRatio: opts.maxRatio, maxRun: opts.maxRun })
       if (sim.reject) { console.warn(`[BRIEF] too similar to source (ratio ${sim.ratio.toFixed(2)}, run ${sim.longestRun}): "${(item.title||'').slice(0,50)}"`); continue }
       const esc = (t) => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
       const heading = lang === 'pt-BR' ? 'Fatos principais' : 'Key facts'
