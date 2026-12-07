@@ -67,7 +67,7 @@ async function federalRegister() {
       for (const d of j.results || []) {
         out.push({
           kind: 'federal-register', id: 'fr-' + d.document_number, title: d.title, url: d.html_url,
-          date: d.publication_date, type: d.type, abstract: d.abstract || '',
+          date: d.publication_date, type: d.type, abstract: d.abstract || '', rawUrl: d.raw_text_url || '',
           agencies: (d.agencies || []).map(a => a.name).join(', '),
         })
       }
@@ -115,7 +115,13 @@ Reply with ONLY: <index>number</index><why>one short sentence</why>. If nothing 
 
 async function buildPacket(c) {
   let text = ''
-  if (c.url && policyFor(c.url).mode === 'open') text = (await fetchSourceFacts(c.url, { maxChars: 7000 })) || ''
+  if (c.rawUrl) {
+    try {
+      const r = await fetch(c.rawUrl, { signal: AbortSignal.timeout(20000) })
+      if (r.ok) text = (await r.text()).replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 12000)
+    } catch {}
+  }
+  if (!text && c.url && policyFor(c.url).mode === 'open') text = (await fetchSourceFacts(c.url, { maxChars: 7000 })) || ''
   return { ...c, text }
 }
 
@@ -229,7 +235,7 @@ export async function GET(req) {
       const pick = await choose(pool, used)
       if (!pick.cand) { why = pick.why; break }
       const pk = await buildPacket(pick.cand)
-      if (pk.text.length >= 300 || (pk.abstract || '').length >= 250) { cand = pick.cand; why = pick.why; packet = pk; break }
+      if (pk.text.length >= 1500 || (pk.kind === 'bill' && (pk.abstract || '').length >= 400)) { cand = pick.cand; why = pick.why; packet = pk; break }
       pool = pool.filter(c => c.id !== pick.cand.id)
     }
     if (!cand) {
