@@ -738,7 +738,7 @@ async function fetchCandidates(minUrgency = 5, limit = 20) {
   // as a filter (minUrgency) and for "BREAKING" framing in the AI prompt,
   // but must not let an old high-urgency article outrank fresh news.
   const news = await sanity.fetch(
-    `*[_type == "newsArticle" && defined(slug.current) && defined(publishedAt) && publishedAt > $cutoff] | order(publishedAt desc)[0...${limit}]{
+    `*[_type == "newsArticle" && daily == true && defined(slug.current) && defined(publishedAt) && publishedAt > $cutoff] | order(publishedAt desc)[0...${limit}]{
       _id, "type":"news", title, summary, excerpt, category, urgencyScore, publishedAt,
       "slug": slug.current, imageUrl, tags
     }`, { cutoff }

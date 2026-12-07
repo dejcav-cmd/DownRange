@@ -7,7 +7,7 @@ import JsonLd, { breadcrumb, collectionPage } from '../../components/seo/JsonLd'
 import { displayAuthor } from '../../lib/author'
 
 export const metadata = {
-  title: 'The Range Report — DownRange Blog',
+  title: 'Analysis — DownRange',
   description: 'Expert analysis, industry commentary, and field intelligence from the DownRange Co. Intel Desk.',
   alternates: { canonical: 'https://www.downrangeco.com/blog' },
 }
@@ -469,13 +469,13 @@ export default async function BlogPage({ searchParams }) {
   return (
     <>
       <JsonLd data={[
-        { '@context': 'https://schema.org', '@type': 'Blog', name: 'DownRange Blog', url: 'https://www.downrangeco.com/blog',
+        { '@context': 'https://schema.org', '@type': 'Blog', name: 'DownRange Analysis', url: 'https://www.downrangeco.com/blog',
           publisher: { '@type': 'Organization', name: 'DownRange', url: 'https://www.downrangeco.com' },
           blogPost: (sanityPosts || []).slice(0, 10).filter(p => p?.slug?.current).map(p => ({
             '@type': 'BlogPosting', headline: p.title, url: `https://www.downrangeco.com/blog/${p.slug.current}`,
             ...(p.publishedAt ? { datePublished: p.publishedAt } : {}),
           })) },
-        breadcrumb([{ name: 'Blog', path: '/blog' }]),
+        breadcrumb([{ name: 'Analysis', path: '/blog' }]),
       ]} />
       <Masthead />
 
@@ -488,9 +488,9 @@ export default async function BlogPage({ searchParams }) {
 
       {/* ── HERO ── */}
       <PageHero img="/img/blog-hero.jpg" imgSm="/img/blog-hero-sm.jpg" pos="70% 28%" posSm="70% top"
-        eyebrow="The Range Report · Expert analysis"
-        title={<>DownRange blog <span>by the DownRange Co. Intel Desk.</span></>}
-        sub={<>{totalDisplay > 0 ? totalDisplay : BLOG_POSTS.length} articles · Firearms industry analysis, legal intelligence, and buyer guidance</>} />
+        eyebrow="DownRange Analysis"
+        title={<>DownRange analysis <span>from the Intel Desk.</span></>}
+        sub={<>{totalDisplay > 0 ? totalDisplay : BLOG_POSTS.length} pieces · Firearms industry analysis, legal intelligence, and buyer guidance</>} />
 
       {/* ── STICKY NAV BAR — matches News pattern ── */}
       <div style={{ background:'var(--bg2)', borderBottom:'1px solid var(--border)', position:'sticky', top:'60px', zIndex:20 }}>
@@ -530,7 +530,7 @@ export default async function BlogPage({ searchParams }) {
               <input
                 type="search" name="q"
                 defaultValue={search || ''}
-                placeholder="Search blog posts…"
+                placeholder="Search analysis…"
                 style={{ fontFamily:"'IBM Plex Mono',monospace", fontSize:11, background:'var(--bg)',
                   border:'1px solid var(--border)', color:'var(--text)', padding:'5px 10px', width:180, outline:'none' }}
               />

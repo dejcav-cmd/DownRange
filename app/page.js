@@ -95,7 +95,7 @@ async function loadBlog() {
       _id, title, "slug": slug.current, category, imageUrl, publishedAt, _createdAt, readTime
     }`, {}, { next: { revalidate: 120 } })
   return (rows || []).map(b => ({
-    _id: b._id, title: b.title, slug: b.slug, category: b.category ? String(b.category).replace(/-/g, ' ') : 'Blog',
+    _id: b._id, title: b.title, slug: b.slug, category: b.category ? String(b.category).replace(/-/g, ' ') : 'Analysis',
     image: b.imageUrl, publishedAt: b.publishedAt || b._createdAt, readTime: b.readTime,
   })).filter(b => b.title)
 }

@@ -228,6 +228,40 @@ Start directly with the first section h2 or a strong opening paragraph.`
   return null
 }
 
+// Opus review pass: a stronger model than the writer checks the draft for mistakes and corrects it.
+const REVIEWER_CHAIN = 'anthropic:claude-opus-5-5,anthropic:claude-sonnet-5-5'
+async function reviewBody(body, topicData) {
+  const tag = (t, n) => { const m = String(t).match(new RegExp('<' + n + '>([\\s\\S]*?)</' + n + '>', 'i')); return m ? m[1].trim() : '' }
+  const prompt = `You are the senior fact-checking editor at DownRange, a firearms and Second Amendment publication. A staff writer drafted the ANALYSIS article below. Make sure it contains no mistakes, then return the corrected full article.
+
+CHECK
+1. Every specific number, date, statute, case name, court holding, price, statistic or named person must either appear in the CONTEXT below or be a well-established fact you are certain of. Otherwise delete it or rewrite the sentence in general terms. Never add facts of your own that you are not certain of.
+2. No invented quotes. No predictions stated as fact. No legal advice; where a rule varies by state, tell readers to confirm with their state's official source.
+3. Political and legal topics: attribute positions to the people or groups who hold them, present the strongest version of both sides, and mark our own view as DownRange analysis.
+4. Banned words: ${BANNED_PHRASES.join(', ')}.
+5. Keep length 600 to 1,100 words, keep the section structure and the closing "DownRange Bottom Line" section, and use only p, h2, h3, ul, ol, li, strong, em, a tags.
+
+TOPIC: ${topicData.topic}
+CONTEXT:
+${topicData.context || '(none: this is an evergreen piece; be conservative about specifics)'}
+
+DRAFT:
+${body}
+
+Return ONLY these tags:
+<verdict>approve or reject</verdict>
+<issues>one problem per line as: major|minor :: problem :: fix (empty if none)</issues>
+<body>the full corrected HTML</body>
+Use reject only if the draft cannot be made accurate.`
+  try {
+    const t = await callAIText({ prompt, maxTokens: 8000, chain: REVIEWER_CHAIN })
+    const out = tag(t, 'body')
+    const majors = tag(t, 'issues').split('\n').filter(l => /^\s*major/i.test(l)).length
+    if (/reject/i.test(tag(t, 'verdict')) || !out) return { ok: false, issues: tag(t, 'issues') }
+    return { ok: true, body: out, majors, issues: tag(t, 'issues') }
+  } catch (e) { console.error('[blog-writer] review failed:', e.message); return { ok: false, issues: 'review call failed: ' + e.message } }
+}
+
 async function generateTitle(topicData) {
   const titlePrompt = `Write a punchy, direct headline for an article about: ${topicData.topic}
 Angle: ${topicData.angle}
@@ -243,8 +277,14 @@ Return ONLY the headline, nothing else.`
 }
 
 async function writeArticle(topicData) {
-  const gen = await generateArticleBody(topicData)
-  if (!gen) return null
+  const gen0 = await generateArticleBody(topicData)
+  if (!gen0) return null
+  const rev = await reviewBody(gen0.body, topicData)
+  if (!rev.ok) { console.error('[blog-writer] reviewer rejected the draft:', rev.issues); return null }
+  const rwords = rev.body.replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length
+  const rbanned = findBannedPhrase(rev.body)
+  if (rwords < 500 || rbanned || rev.majors > 3) { console.error('[blog-writer] reviewed draft failed gate', { rwords, rbanned, majors: rev.majors }); return null }
+  const gen = { body: rev.body, wordCount: rwords }
 
   const title = await generateTitle(topicData) || (topicData.topic.charAt(0).toUpperCase() + topicData.topic.slice(1))
 
@@ -309,33 +349,27 @@ async function usedSourceRefs() {
 
 // Tuesday: the week's biggest story, plus related coverage for context
 async function buildNewsTopic(used) {
-  const since = new Date(Date.now() - 7 * 86400000).toISOString()
+  // Analysis builds on DownRange Daily articles: they are written from primary sources and already reviewed.
+  const since = new Date(Date.now() - 14 * 86400000).toISOString()
   const rows = await sanity.fetch(
-    `*[_type=="newsArticle" && approved==true && publishedAt > $since && defined(slug.current)
-       && category in ["law","breaking","policy","industry","legal","news"]]
-     | order(coalesce(urgencyScore,0) desc, publishedAt desc)[0...25]
-     { title, summary, category, source, "slug": slug.current, relatedStates, urgencyScore }`,
+    `*[_type=="newsArticle" && daily==true && defined(publishedAt) && publishedAt > $since && defined(slug.current)]
+     | order(publishedAt desc)[0...6]
+     { title, summary, "body": pt::text(body), category, "slug": slug.current, relatedStates }`,
     { since }
   ).catch(() => [])
-  const fresh = (rows || []).filter(r => !used.has('news:' + r.slug) && r.title && r.summary)
-  if (fresh.length < 2) return null
+  const fresh = (rows || []).filter(r => !used.has('news:' + r.slug) && r.title)
+  if (!fresh.length) return null
   const lead = fresh[0]
-  const related = fresh.filter(r => r !== lead && (r.category === lead.category ||
-    (r.relatedStates || []).some(s => (lead.relatedStates || []).includes(s)))).slice(0, 3)
-  const items = [lead, ...related]
-  const context = items.map(r =>
-    `- ${r.title} (${r.source || 'DownRange'}) — https://www.downrangeco.com/news/${r.slug}\n  ${String(r.summary).slice(0, 400)}`
-  ).join('\n')
-  const states = [...new Set(items.flatMap(r => r.relatedStates || []))].slice(0, 6)
+  const context = `- ${lead.title} — https://www.downrangeco.com/news/${lead.slug}\n  ${String(lead.body || lead.summary).slice(0, 5000)}`
   return {
     source: 'news',
     topic: lead.title,
-    angle: `What this week's development means for gun owners${states.length ? ` (especially in ${states.join(', ')})` : ''}, what happens next, and what readers should do now. Link the relevant DownRange state law pages (https://www.downrangeco.com/laws/XX) where states are involved.`,
+    angle: 'Go beyond the daily report: what this means for gun owners and licensees in practice, what questions it leaves open, and what readers should do or watch. Use only the facts in the context; mark opinion as DownRange analysis.',
     category: 'ANALYSIS',
-    tags: [lead.category, ...states].filter(Boolean).slice(0, 6),
-    imageQuery: `${lead.title.split(' ').slice(0, 6).join(' ')} firearm`,
+    tags: [lead.category, ...(lead.relatedStates || [])].filter(Boolean).slice(0, 6),
+    imageQuery: 'courthouse government building',
     context,
-    sourceRefs: items.map(r => 'news:' + r.slug),
+    sourceRefs: ['news:' + lead.slug],
   }
 }
 
@@ -435,6 +469,7 @@ export async function GET(req) {
     })
     return NextResponse.json({
       ok: true,
+      id: article._id,
       ms: Date.now() - t0,
       title: article.title,
       slug: article.slug.current,

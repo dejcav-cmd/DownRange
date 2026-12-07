@@ -120,7 +120,7 @@ export function PressSection({ items }) {
 export function BlogSection({ items }) {
   if (!items.length) return null
   return (
-    <Section id="hr-blog" title="Latest" accent="Blog Articles" sub="Guides, analysis and buyer advice from the DownRange blog" allHref="/blog" allLabel="All articles">
+    <Section id="hr-blog" title="Latest" accent="Analysis" sub="Legal breakdowns, guides and buyer advice from the DownRange Intel Desk" allHref="/blog" allLabel="All analysis">
       {items.map(b => (
         <Card key={b._id} href={'/blog/' + b.slug} img={b.image}
           tag={b.category} title={b.title}

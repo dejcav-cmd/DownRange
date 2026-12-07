@@ -182,7 +182,7 @@ export default async function BlogArticlePage({ params }) {
           '@type': 'BreadcrumbList',
           itemListElement: [
             { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.downrangeco.com' },
-            { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://www.downrangeco.com/blog' },
+            { '@type': 'ListItem', position: 2, name: 'Analysis', item: 'https://www.downrangeco.com/blog' },
             { '@type': 'ListItem', position: 3, name: post.title, item: `https://www.downrangeco.com/blog/${post.slug}` },
           ],
         },

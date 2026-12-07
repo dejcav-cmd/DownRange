@@ -1,0 +1,20 @@
+name: Analysis test publish
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run
+        env:
+          ADMIN_KEY: ${{ secrets.ADMIN_KEY }}
+        run: python3 scripts/analysis_test.py
+      - run: |
+          git config user.email "dj@downrangeco.com"
+          git config user.name "DownRange Co. Team"
+          git add docs/analysis-test-result.json
+          git commit -m "chore: analysis test result" || exit 0
+          git pull --rebase -q && git push
