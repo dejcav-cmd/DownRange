@@ -1,3 +1,77 @@
 {
- "writer": "An error occurred with your deployment\n\nFUNCTION_INVOCATION_TIMEOUT\n\niad1::hghx7-1796673613372-c5530794f2f1\n"
+ "writer": {
+  "ok": true,
+  "id": "blog-dr-20261207-481zai",
+  "ms": 116382,
+  "title": "ATF Proposes New License Rules for Changes in Business Ownership",
+  "slug": "dr-atf-proposes-new-license-rules-for-changes-in-business-ownership-2026",
+  "imageUrl": "https://cdn.sanity.io/images/vbnsqnkg/production/784ec8d3949763be97bd2b7431c103a662989688-940x627.jpg",
+  "message": "Article published live at /blog/dr-atf-proposes-new-license-rules-for-changes-in-business-ownership-2026"
+ },
+ "social": {
+  "bluesky": {
+   "ok": true,
+   "posted": 1,
+   "total": 1,
+   "results": [
+    {
+     "platform": "bluesky",
+     "title": "ATF Proposes New License Rules for Changes in Business Ownership",
+     "status": "posted",
+     "postUrl": "https://bsky.app/profile/did:plc:foglakvv2bev6skq6uzecqrl/post/3n4454vstv62y",
+     "hasImage": true,
+     "docId": "Z4wABYAx3QIe0qS0e2NcgS"
+    }
+   ],
+   "dryRun": false
+  },
+  "twitter": {
+   "ok": true,
+   "posted": 1,
+   "total": 1,
+   "results": [
+    {
+     "platform": "twitter",
+     "title": "ATF Proposes New License Rules for Changes in Business Ownership",
+     "status": "posted",
+     "postUrl": null,
+     "hasImage": true,
+     "docId": "Z4wABYAx3QIe0qS0e2Nde0"
+    }
+   ],
+   "dryRun": false
+  },
+  "facebook": {
+   "ok": true,
+   "posted": 1,
+   "total": 1,
+   "results": [
+    {
+     "platform": "facebook",
+     "title": "ATF Proposes New License Rules for Changes in Business Ownership",
+     "status": "posted",
+     "postUrl": "https://www.facebook.com/photo?fbid=122151370629341798",
+     "hasImage": true,
+     "docId": "Z4wABYAx3QIe0qS0e2Nf2O"
+    }
+   ],
+   "dryRun": false
+  },
+  "instagram": {
+   "ok": true,
+   "posted": 1,
+   "total": 1,
+   "results": [
+    {
+     "platform": "instagram",
+     "title": "ATF Proposes New License Rules for Changes in Business Ownership",
+     "status": "posted",
+     "postUrl": "https://www.instagram.com/p/DgqQEcgl-qu/",
+     "hasImage": true,
+     "docId": "czoIDtyTD65b6SuPnM7FqU"
+    }
+   ],
+   "dryRun": false
+  }
+ }
 }
