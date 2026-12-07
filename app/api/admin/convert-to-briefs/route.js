@@ -31,7 +31,7 @@ async function convertOne(doc) {
     description: (doc.excerpt || doc.summary || '').slice(0, 500),
     source: doc.source || 'the original outlet',
   }
-  const b = await briefFromSource(item, { maxRatio: 0.22, maxRun: 9 })
+  const b = await briefFromSource(item, { maxRatio: 0.12, maxRun: 6, gateText: item.title })
   if (!b) {
     const tries = (doc.briefTries || 0) + 1
     if (tries >= 2) await sanity.patch(doc._id).set({ briefTries: tries, unpublishedReason: 'brief conversion failed; unpublished for copyright review', origPublishedAt: doc.publishedAt }).unset(['publishedAt']).commit()
@@ -69,7 +69,7 @@ export async function POST(req) {
     console.warn = (...a) => { warns.push(a.join(' ').slice(0, 220)); ow(...a) }
     const res = []
     for (const d of docs) {
-      const b = await briefFromSource({ title: d.sourceTitle || d.title, description: (d.excerpt || d.summary || '').slice(0, 500), source: d.source }, { maxRatio: 0.22, maxRun: 9 })
+      const b = await briefFromSource({ title: d.sourceTitle || d.title, description: (d.excerpt || d.summary || '').slice(0, 500), source: d.source }, { maxRatio: 0.12, maxRun: 6, gateText: d.sourceTitle || d.title })
       res.push({ title: d.title, ok: !!b, srcLen: (d.excerpt || d.summary || '').length })
     }
     console.warn = ow
