@@ -6,132 +6,13 @@
   "total": 0,
   "stats": {
    "added": 0,
-   "exists": 0,
-   "dlFail": 0,
-   "tooSmall": 0,
-   "offTopic": 372,
-   "lowRes": 28
-  },
-  "ms": 154298
- },
- "government": {
-  "ok": true,
-  "cat": "government",
-  "before": 7,
-  "total": 9,
-  "stats": {
-   "added": 2,
-   "exists": 9,
-   "dlFail": 0,
-   "tooSmall": 0,
-   "offTopic": 284,
-   "lowRes": 25
-  },
-  "ms": 116610
- },
- "constitution": {
-  "ok": true,
-  "cat": "constitution",
-  "before": 0,
-  "total": 0,
-  "stats": {
-   "added": 0,
    "exists": 2,
    "dlFail": 0,
    "tooSmall": 0,
-   "offTopic": 315,
-   "lowRes": 3
+   "offTopic": 370,
+   "lowRes": 28,
+   "sample": "{\"model\":\"claude-haiku-5-5\",\"id\":\"msg_011ChoFRgCxnyMgHdKbn94v6\",\"type\":\"message\",\"role\":\"assistant\",\"content\":[{\"type\":\"thinking\",\"thinking\":\"\",\"signature\":\"CAQS4wQKEAgUGAI4AUIIdGhpbmtpbmcSDIGpSaWU4Nm9rgoCzRoMEWIj3E0rdwm"
   },
-  "ms": 121281
- },
- "carry": {
-  "ok": true,
-  "cat": "carry",
-  "before": 1,
-  "total": 1,
-  "stats": {
-   "added": 0,
-   "exists": 89,
-   "dlFail": 0,
-   "tooSmall": 0,
-   "offTopic": 229,
-   "lowRes": 2
-  },
-  "ms": 34354
- },
- "safety": {
-  "ok": true,
-  "cat": "safety",
-  "before": 0,
-  "total": 0,
-  "stats": {
-   "added": 0,
-   "exists": 180,
-   "dlFail": 0,
-   "tooSmall": 0,
-   "offTopic": 127,
-   "lowRes": 11
-  },
-  "ms": 16472
- },
- "history": {
-  "ok": true,
-  "cat": "history",
-  "before": 2,
-  "total": 2,
-  "stats": {
-   "added": 0,
-   "exists": 102,
-   "dlFail": 0,
-   "tooSmall": 0,
-   "offTopic": 291,
-   "lowRes": 3
-  },
-  "ms": 111120
- },
- "industry": {
-  "ok": true,
-  "cat": "industry",
-  "before": 6,
-  "total": 6,
-  "stats": {
-   "added": 0,
-   "exists": 119,
-   "dlFail": 0,
-   "tooSmall": 1,
-   "offTopic": 191,
-   "lowRes": 7
-  },
-  "ms": 80547
- },
- "training": {
-  "ok": true,
-  "cat": "training",
-  "before": 5,
-  "total": 5,
-  "stats": {
-   "added": 0,
-   "exists": 166,
-   "dlFail": 0,
-   "tooSmall": 0,
-   "offTopic": 154,
-   "lowRes": 0
-  },
-  "ms": 36341
- },
- "gear": {
-  "ok": true,
-  "cat": "gear",
-  "before": 6,
-  "total": 6,
-  "stats": {
-   "added": 0,
-   "exists": 153,
-   "dlFail": 0,
-   "tooSmall": 0,
-   "offTopic": 154,
-   "lowRes": 6
-  },
-  "ms": 39095
+  "ms": 169944
  }
 }
