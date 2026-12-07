@@ -8,7 +8,7 @@ def post(path,body):
     except Exception: return r.stdout[:500]
 out={"mode":MODE}
 if MODE=="delete+dry":
-    out["deleted"]=post("/api/admin/social-custom",{"deleteDocs":["Z4wABYAx3QIe0qS0e2NcgS","Z4wABYAx3QIe0qS0e2Nf2O","Z4wABYAx3QIe0qS0e2Nde0","czoIDtyTD65b6SuPnM7FqU"]})
+    out["deleted"]=post("/api/admin/social-custom",{"deleteDocs":["Z4wABYAx3QIe0qS0e2Nf2O"]})
 if MODE in("delete+dry","dry"):
     out["dry"]={p:post(f"/api/social/cron/{p}",{"count":1,"forceArticleId":AID,"dryRun":True}) for p in ["bluesky","twitter","facebook","instagram"]}
 if MODE=="post":

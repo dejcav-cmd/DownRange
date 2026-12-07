@@ -45,7 +45,11 @@ export async function POST(req) {
           const r = await fetch('https://bsky.social/xrpc/com.atproto.repo.deleteRecord', { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + a.accessJwt }, body: JSON.stringify({ repo: a.did, collection: 'app.bsky.feed.post', rkey }) })
           out.push({ id, platform: d.platform, ok: r.ok, status: r.status })
         } else if (d.platform === 'facebook') {
-          const r = await fetch('https://graph.facebook.com/v20.0/' + d.postId + '?access_token=' + process.env.FACEBOOK_PAGE_ACCESS_TOKEN, { method: 'DELETE' }).then(r => r.json())
+          let r = null
+          for (const oid of [d.postId, process.env.FACEBOOK_PAGE_ID + '_' + d.postId]) {
+            r = await fetch('https://graph.facebook.com/v20.0/' + oid + '?access_token=' + process.env.FACEBOOK_PAGE_ACCESS_TOKEN, { method: 'DELETE' }).then(r => r.json())
+            if (r.success) break
+          }
           out.push({ id, platform: d.platform, ok: !!r.success, resp: r })
         } else out.push({ id, platform: d.platform, ok: false, error: 'manual removal needed', postUrl: d.postUrl, postId: d.postId })
         if (out[out.length - 1].ok) await sn.patch(id).set({ status: 'deleted' }).commit()
