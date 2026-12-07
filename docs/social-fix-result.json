@@ -1,0 +1,110 @@
+{
+ "mode": "delete+dry",
+ "deleted": {
+  "ok": true,
+  "deleted": [
+   {
+    "id": "Z4wABYAx3QIe0qS0e2NcgS",
+    "platform": "bluesky",
+    "ok": true,
+    "status": 200
+   },
+   {
+    "id": "Z4wABYAx3QIe0qS0e2Nf2O",
+    "platform": "facebook",
+    "ok": false,
+    "resp": {
+     "error": {
+      "message": "Unsupported delete request. Object with ID '122151370629341798' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
+      "type": "GraphMethodException",
+      "code": 100,
+      "error_subcode": 33,
+      "fbtrace_id": "ARmo8-zXjyZ-o474mh-kCFa"
+     }
+    }
+   },
+   {
+    "id": "Z4wABYAx3QIe0qS0e2Nde0",
+    "platform": "twitter",
+    "ok": false,
+    "error": "manual removal needed",
+    "postUrl": null,
+    "postId": "6b1711fb88eddfc40237be57"
+   },
+   {
+    "id": "czoIDtyTD65b6SuPnM7FqU",
+    "platform": "instagram",
+    "ok": false,
+    "error": "manual removal needed",
+    "postUrl": "https://www.instagram.com/p/DgqQEcgl-qu/",
+    "postId": "18121081874464880"
+   }
+  ]
+ },
+ "dry": {
+  "bluesky": {
+   "ok": true,
+   "posted": 0,
+   "total": 1,
+   "results": [
+    {
+     "platform": "bluesky",
+     "title": "ATF Proposes New License Rules for Changes in Business Ownership",
+     "status": "draft",
+     "content": "ATF just proposed a rule (RIN 1140-AB06) on how a change in control of a licensed business entity affects license status and renewal eligibility. Comments close March 1, 2027.\n\n\ud83d\udd17 downrangeco.com/blog/dr-atf-proposes-new-li\u2026\n#ATF #Law #2A",
+     "imageUrl": "https://cdn.sanity.io/images/vbnsqnkg/production/784ec8d3949763be97bd2b7431c103a662989688-940x627.jpg",
+     "docId": "Z4wABYAx3QIe0qS0e2QMXI"
+    }
+   ],
+   "dryRun": true
+  },
+  "twitter": {
+   "ok": true,
+   "posted": 0,
+   "total": 1,
+   "results": [
+    {
+     "platform": "twitter",
+     "title": "ATF Proposes New License Rules for Changes in Business Ownership",
+     "status": "draft",
+     "content": "\ud83d\udea8 ATF just proposed new license rules for changes in business ownership (RIN 1140-AB06). The text doesn't define \"change in control\" yet, and it ties license status to renewal eligibility.\n\n\ud83d\udd17 https://downrangeco.com/blog/dr-atf-proposes-new-license-rules-for-changes-in-business-ownership-2026?utm_source=twitter&utm_medium=social&utm_campaign=blog_analysis\n#ATF #Law #2A #SecondAmendment #DownRange",
+     "imageUrl": "https://cdn.sanity.io/images/vbnsqnkg/production/784ec8d3949763be97bd2b7431c103a662989688-940x627.jpg",
+     "docId": "Z4wABYAx3QIe0qS0e2QNJw"
+    }
+   ],
+   "dryRun": true
+  },
+  "facebook": {
+   "ok": true,
+   "posted": 0,
+   "total": 1,
+   "results": [
+    {
+     "platform": "facebook",
+     "title": "ATF Proposes New License Rules for Changes in Business Ownership",
+     "status": "draft",
+     "content": "ATF just published a proposed rule (RIN 1140-AB06) on December 1, 2026, addressing how a change in control of a licensed business entity affects that entity's license status and renewal eligibility. Public comments are open through March 1, 2027, so the window to weigh in is about three months. Here's the honest part: we have only the summary, not the proposed regulatory text, so we can't yet say what triggers the rule, whether it covers only major ownership shifts, or what licensees would need to show at renewal.\n\nFull article: https://downrangeco.com/blog/dr-atf-proposes-new-license-rules-for-changes-in-business-ownership-2026?utm_source=facebook&utm_medium=social&utm_campaign=blog_analysis\n#ATF #Law #2A #SecondAmendment #DownRange #Firearms",
+     "imageUrl": "https://cdn.sanity.io/images/vbnsqnkg/production/784ec8d3949763be97bd2b7431c103a662989688-940x627.jpg",
+     "docId": "8Ygp8ff5MqcerxnEUasFHE"
+    }
+   ],
+   "dryRun": true
+  },
+  "instagram": {
+   "ok": true,
+   "posted": 0,
+   "total": 1,
+   "results": [
+    {
+     "platform": "instagram",
+     "title": "ATF Proposes New License Rules for Changes in Business Ownership",
+     "status": "draft",
+     "content": "ATF just put a proposed rule on the table that could change how licensed gun businesses handle ownership changes. \ud83d\udea8 Comments are open until March 1, 2027.\n\nHere's what's confirmed under RIN 1140-AB06: the rule would clarify how a change in control of a licensed business entity affects that entity's license status and renewal eligibility. That's the core of it.\n\nWhat we don't know yet is the part that matters most. We haven't seen the regulatory text, so nobody can honestly tell you what it does to your local shop. Key questions: What counts as a change in control? What happens to the license itself? What must a licensee show at renewal, and when? Is this new policy or a codification of existing practice?\n\nDownRange analysis: if you hold an FFL through a business entity, read this closely. Vague rules make it hard to plan a sale, a partner buyout, or a restructuring.\n\n\ud83d\udcd6 Full story \u2014 link in bio",
+     "imageUrl": "https://cdn.sanity.io/images/vbnsqnkg/production/784ec8d3949763be97bd2b7431c103a662989688-940x627.jpg",
+     "docId": "czoIDtyTD65b6SuPnMES5r"
+    }
+   ],
+   "dryRun": true
+  }
+ }
+}
