@@ -3,6 +3,7 @@ import Masthead from '../components/layout/Masthead'
 import Footer from '../components/layout/Footer'
 import HomeStyles from '../components/home/HomeStyles'
 import HomeHero from '../components/home/HomeHero'
+import AnalysisHero from '../components/home/AnalysisHero'
 import { NewsSection, DealsSection, PressSection, BlogSection, HistorySection } from '../components/home/HomeSections'
 import { CHAPTERS, hrefOf, isReleased } from '../lib/history/chapters'
 import { getImg } from '../lib/history/img'
@@ -100,6 +101,18 @@ async function loadBlog() {
   })).filter(b => b.title)
 }
 
+// Rotating Analysis hero: newest Analysis posts + DownRange Daily from the last 14 days, real images only. Shrinks rather than showing stale items.
+async function loadAnalysisHero() {
+  const since = new Date(Date.now() - 14 * 86400000).toISOString()
+  const [posts, daily] = await Promise.all([
+    client.fetch(`*[_type=="blogPost" && (status=="published" || published==true) && category != "history" && defined(slug.current) && imageUrl match "*cdn.sanity.io*" && coalesce(publishedAt,_createdAt) > $since] | order(coalesce(publishedAt,_createdAt) desc)[0...6]{_id,title,"slug":slug.current,excerpt,imageUrl,publishedAt,_createdAt}`, { since }, { next: { revalidate: 120 } }).catch(() => []),
+    client.fetch(`*[_type=="newsArticle" && daily==true && defined(slug.current) && defined(publishedAt) && approved!=false && publishedAt > $since] | order(publishedAt desc)[0...6]{_id,title,"slug":slug.current,summary,excerpt,publishedAt,heroImage{asset->{url}},imageUrl}`, { since }, { next: { revalidate: 120 } }).catch(() => []),
+  ])
+  const a = (posts || []).map(b => ({ _id: b._id, title: b.title, href: '/blog/' + b.slug, tag: 'Analysis', summary: b.excerpt || '', image: b.imageUrl, publishedAt: b.publishedAt || b._createdAt }))
+  const d = (daily || []).map(b => ({ _id: b._id, title: b.title, href: '/news/' + b.slug, tag: 'DownRange Daily', summary: b.summary || b.excerpt || '', image: b.heroImage?.asset?.url || (b.imageUrl && b.imageUrl.includes('cdn.sanity.io') ? b.imageUrl : null), publishedAt: b.publishedAt }))
+  return [...a, ...d].filter(x => x.title && x.image).sort((x, y) => new Date(y.publishedAt) - new Date(x.publishedAt)).slice(0, 5)
+}
+
 // 2A History series: released chapters first (newest first), then the next upcoming ones
 function loadHistory() {
   const now = Date.now()
@@ -123,8 +136,9 @@ const TOOLS = [
 
 export default async function HomePage() {
   preload('/img/home-hero.jpg', { as: 'image', fetchPriority: 'high' })
-  const [news, deals, press, stats, blog, radar] = await Promise.allSettled([loadNews(), loadDeals(), loadPress(), loadStats(), loadBlog(), fetchRadarItems()])
+  const [news, deals, press, stats, blog, radar, hero] = await Promise.allSettled([loadNews(), loadDeals(), loadPress(), loadStats(), loadBlog(), fetchRadarItems(), loadAnalysisHero()])
     .then(r => r.map((p, i) => (p.status === 'fulfilled' ? p.value : (i === 3 ? {} : []))))
+  const heroIds = new Set(hero.map(h => h._id))
 
   return (
     <>
@@ -132,10 +146,11 @@ export default async function HomePage() {
       <HomeStyles />
       <HomeHero stats={stats} />
 
+      <AnalysisHero items={hero} />
       <NewsSection items={news} />
       <DealsSection items={deals} />
       <PressSection items={press} />
-      <BlogSection items={blog} />
+      <BlogSection items={blog.filter(b => !heroIds.has(b._id))} />
       <HistorySection items={loadHistory()} />
       <RadarSection items={radar} />
 
