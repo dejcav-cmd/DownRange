@@ -1,0 +1,115 @@
+{
+ "cutoff": "2026-09-08T16:49:44Z",
+ "types": {
+  "newsArticle": {
+   "new": 1835,
+   "old": 1860,
+   "total": 3695
+  },
+  "breakingAlert": {
+   "new": 261,
+   "old": 441,
+   "total": 702
+  },
+  "legislation": {
+   "new": 146,
+   "old": 323,
+   "total": 469
+  },
+  "blogPost": {
+   "new": 38,
+   "old": 36,
+   "total": 74
+  },
+  "pressRelease": {
+   "new": 34,
+   "old": 146,
+   "total": 180
+  },
+  "gunDeal": {
+   "new": 7918,
+   "old": 0,
+   "total": 7918
+  },
+  "gunRelease": {
+   "new": 0,
+   "old": 0,
+   "total": 0
+  },
+  "video": {
+   "new": 577,
+   "old": 633,
+   "total": 1210
+  }
+ },
+ "recent_news_breakdown": {
+  "full/brief": 1835
+ },
+ "recent_news_categories": {
+  "law": 678,
+  "industry": 366,
+  "news": 602,
+  "breaking": 19,
+  "opinion": 104,
+  "training": 65,
+  "history": 1
+ },
+ "top_hosts": [
+  [
+   "bearingarms.com",
+   632
+  ],
+  [
+   "www.thetruthaboutguns.com",
+   332
+  ],
+  [
+   "www.thefirearmblog.com",
+   305
+  ],
+  [
+   "gunsamerica.com",
+   155
+  ],
+  [
+   "www.breitbart.com",
+   118
+  ],
+  [
+   "saf.org",
+   58
+  ],
+  [
+   "www.outdoorlife.com",
+   52
+  ],
+  [
+   "concealednation.org",
+   49
+  ],
+  [
+   "www.gunowners.org",
+   41
+  ],
+  [
+   "gundigest.com",
+   38
+  ],
+  [
+   "www.recoilweb.com",
+   32
+  ],
+  [
+   "firearmslaw.duke.edu",
+   15
+  ],
+  [
+   "www.nraila.org",
+   7
+  ],
+  [
+   "freebeacon.com",
+   1
+  ]
+ ]
+}
