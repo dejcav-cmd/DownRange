@@ -302,7 +302,14 @@ async function writeArticle(topicData) {
   // this run rather than publish with no image or a wrong one.
   // Releases posts must use a real release image. Never a stock search.
   const imageUrl = topicData.imageUrl
-    || (topicData.requireRealImage ? null : await fetchAndUploadImage(topicData.imageQuery, slug, topicData.imageTopic).catch(() => null))
+    || (topicData.requireRealImage ? null : await (async () => {
+      for (const q of [topicData.imageQuery, 'federal government building', 'courthouse columns', 'United States capitol building', 'rifle firearm shooting range']) {
+        if (!q) continue
+        const u = await fetchAndUploadImage(q, slug, topicData.imageTopic).catch(() => null)
+        if (u) return u
+      }
+      return null
+    })())
   if (!imageUrl) {
     console.error('[blog-writer] no image found for', slug)
     return null
