@@ -1,0 +1,28 @@
+name: Run DownRange Daily
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/run-daily-article.yml'
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Wait for deploy
+        run: sleep 150
+      - name: Run
+        env:
+          ADMIN_KEY: ${{ secrets.ADMIN_KEY }}
+        run: |
+          mkdir -p docs
+          curl -s --max-time 290 -H "x-admin-key: $ADMIN_KEY" "https://www.downrangeco.com/api/cron/daily-article?force=1" > docs/daily-article-run.json || true
+          head -c 2500 docs/daily-article-run.json
+      - run: |
+          git config user.email "dj@downrangeco.com"
+          git config user.name "DownRange Co. Team"
+          git add docs/daily-article-run.json
+          git commit -m "chore: daily article test run" || exit 0
+          git pull --rebase -q && git push

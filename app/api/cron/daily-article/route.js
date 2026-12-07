@@ -1,0 +1,251 @@
+export const dynamic = 'force-dynamic'
+export const maxDuration = 300
+
+import { NextResponse } from 'next/server'
+import { createClient } from '@sanity/client'
+import { reportCronRun } from '@/lib/cronReporter'
+import { callAIText } from '@/lib/aiClient.js'
+import { fetchAndUploadImage } from '@/lib/imageUpload.js'
+import { fetchSourceFacts } from '@/lib/sourceFacts.js'
+import { policyFor } from '@/lib/sourcePolicy.js'
+import { guardWriter } from '@/lib/writerBlacklist'
+import { sendCronAlert } from '@/lib/cronAlert.js'
+
+// DownRange Daily — one original article per day, built only on primary sources
+// (Federal Register documents, official bill data, .gov pages).
+//
+//   1. Gather candidates from primary sources
+//   2. Chooser picks the story with the most reader impact
+//   3. WRITER (Sonnet) drafts from the source packet only
+//   4. REVIEWER (Opus, a stronger model, separate prompt) checks every claim against the packet,
+//      corrects the draft, and returns a verdict. A second review pass must come back clean.
+//   5. Publish only if the final pass approves with no major issues. Otherwise the draft is held
+//      (approved:false, no publishedAt) with the reviewer notes, and an alert is sent.
+
+const sanity = createClient({
+  projectId: process.env.NEXT_PUBLIC_SANITY_PROJECT_ID || 'vbnsqnkg',
+  dataset: 'production', apiVersion: '2024-01-01',
+  token: process.env.SANITY_API_TOKEN, useCdn: false,
+})
+
+const WRITER_CHAIN = 'anthropic:claude-sonnet-5-5,anthropic:claude-haiku-5-5'
+const REVIEWER_CHAIN = 'anthropic:claude-opus-5-5,anthropic:claude-sonnet-5-5'
+const BANNED = ['comprehensive', 'robust', 'leverage', 'seamlessly', 'empower', 'game-changer', 'delve', 'unprecedented', 'dive into', 'landscape']
+
+const pacificDate = (d = new Date()) => d.toLocaleDateString('en-CA', { timeZone: 'America/Los_Angeles' })
+const strip = (h) => String(h || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim()
+const slugify = (t) => String(t || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 70)
+
+function parseJSON(text) {
+  let t = String(text || '').trim()
+  const a = t.indexOf('{'), b = t.lastIndexOf('}')
+  if (a >= 0 && b > a) t = t.slice(a, b + 1)
+  return JSON.parse(t)
+}
+
+// ── 1. CANDIDATES (primary sources only) ─────────────────────────────────────
+async function federalRegister() {
+  const since = new Date(Date.now() - 10 * 86400000).toISOString().slice(0, 10)
+  const out = []
+  const urls = [
+    `https://www.federalregister.gov/api/v1/documents.json?conditions[term]=firearms&conditions[agencies][]=alcohol-tobacco-firearms-and-explosives-bureau&conditions[publication_date][gte]=${since}&per_page=8&order=newest`,
+    `https://www.federalregister.gov/api/v1/documents.json?conditions[term]=%22Second+Amendment%22+OR+firearms+OR+%22machine+gun%22+OR+suppressor&conditions[publication_date][gte]=${since}&per_page=8&order=newest`,
+  ]
+  for (const u of urls) {
+    try {
+      const r = await fetch(u, { signal: AbortSignal.timeout(15000) })
+      if (!r.ok) continue
+      const j = await r.json()
+      for (const d of j.results || []) {
+        out.push({
+          kind: 'federal-register', id: 'fr-' + d.document_number, title: d.title, url: d.html_url,
+          date: d.publication_date, type: d.type, abstract: d.abstract || '',
+          agencies: (d.agencies || []).map(a => a.name).join(', '),
+        })
+      }
+    } catch {}
+  }
+  const seen = new Set()
+  return out.filter(x => !seen.has(x.id) && seen.add(x.id))
+}
+
+async function legislationCandidates() {
+  const since = new Date(Date.now() - 7 * 86400000).toISOString()
+  const rows = await sanity.fetch(
+    `*[_type=="legislation" && coalesce(updatedAt,_updatedAt) > $since && defined(summary)] | order(coalesce(updatedAt,_updatedAt) desc)[0...12]{_id,title,billNumber,level,state,status,summary,impact,sponsor,sourceUrl,lastAction,lastActionDate}`,
+    { since }
+  ).catch(() => [])
+  return rows.map(b => ({
+    kind: 'bill', id: 'bill-' + b._id, title: `${b.billNumber ? b.billNumber + ': ' : ''}${b.title}`, url: b.sourceUrl || '',
+    date: b.lastActionDate || '', abstract: [
+      b.level === 'State' ? `State: ${b.state}` : 'Federal', `Status: ${b.status || 'unknown'}`,
+      b.sponsor ? `Sponsor: ${b.sponsor}` : '', b.lastAction ? `Last action: ${b.lastAction}` : '', `Summary: ${b.summary}`,
+    ].filter(Boolean).join('\n'),
+  }))
+}
+
+async function recentlyUsed() {
+  const rows = await sanity.fetch(`*[_type=="newsArticle" && daily==true] | order(_createdAt desc)[0...20]{sourceRefs, title}`).catch(() => [])
+  return { refs: new Set(rows.flatMap(r => r.sourceRefs || [])), titles: rows.map(r => r.title) }
+}
+
+// ── 2. CHOOSE ────────────────────────────────────────────────────────────────
+async function choose(cands, used) {
+  const list = cands.map((c, i) => `${i}. [${c.kind}] ${c.title} (${c.date || 'n/a'})\n   ${(c.abstract || '').replace(/\s+/g, ' ').slice(0, 260)}`).join('\n')
+  const prompt = `You are the news editor of DownRange, a firearms and Second Amendment news site. Choose the ONE item below that matters most to American gun owners today and has enough substance for a 700 to 900 word explainer. Avoid routine or purely procedural items. Do not repeat these recent topics: ${used.titles.slice(0, 10).join(' | ') || 'none'}.
+
+CANDIDATES:
+${list}
+
+Return ONLY JSON: {"index": <number>, "why": "one sentence"}. If nothing is substantive enough, return {"index": -1, "why": "..."}.`
+  const j = parseJSON(await callAIText({ prompt, useCase: 'default', chain: WRITER_CHAIN, maxTokens: 400 }))
+  return { cand: j.index >= 0 ? cands[j.index] : null, why: j.why }
+}
+
+async function buildPacket(c) {
+  let text = ''
+  if (c.url && policyFor(c.url).mode === 'open') text = (await fetchSourceFacts(c.url, { maxChars: 7000 })) || ''
+  return { ...c, text }
+}
+
+// ── 3. WRITER ────────────────────────────────────────────────────────────────
+const packetText = (p) => `SOURCE: ${p.title}\nURL: ${p.url || 'n/a'}\nDATE: ${p.date || 'n/a'}\nTYPE: ${p.kind}${p.agencies ? '\nAGENCY: ' + p.agencies : ''}\nABSTRACT / DATA:\n${p.abstract}\n\nFULL TEXT EXCERPT:\n${p.text || '(page text not available; use only the abstract/data above)'}`
+
+async function write(p) {
+  const prompt = `You write DownRange Daily, the one original article we publish each day for American gun owners. Byline: DownRange Co. Intel Desk. Use a plain "we" voice. Write like a reporter who reads the primary documents.
+
+HARD RULES
+- Use ONLY facts found in the SOURCE PACKET below. No outside facts, numbers, dates, quotes, names or history unless they are in the packet. If the packet does not say it, do not write it.
+- No direct quotes unless the exact words are in the packet; keep any quote under 15 words.
+- Political and legal topics: state what the document does, then present what supporters and opponents argue ONLY if the packet contains those arguments. If it does not, say plainly that the source does not include reactions. Never invent reactions.
+- Mark our own opinion as "DownRange analysis" and keep it to what follows logically from the packet. No predictions stated as fact. No legal advice.
+- Banned words: ${BANNED.join(', ')}.
+- 700 to 900 words. Short paragraphs. First sentence is the hardest fact.
+- Structure with HTML: <p> lead, then <h2> sections: "What happened", "What the document says", "Who is affected", "What supporters and critics say", "DownRange analysis", "What to watch". Skip a section only if the packet gives nothing for it.
+- Do NOT write a sources list; we add it.
+
+SOURCE PACKET
+${packetText(p)}
+
+Return ONLY JSON:
+{"title":"specific headline, max 12 words, do not copy the source title","dek":"one sentence under 30 words","summary":"2 sentences under 280 chars","body":"<html>","category":"law|news","tags":["3-6 kebab-case"],"imageQuery":"3-5 word photo search for a real, relevant stock photo (gavel, courthouse, capitol, rifle, pistol, etc.)"}`
+  return parseJSON(await callAIText({ prompt, useCase: 'default', chain: WRITER_CHAIN, maxTokens: 6000 }))
+}
+
+// ── 4. REVIEWER ──────────────────────────────────────────────────────────────
+async function review(p, d, round) {
+  const prompt = `You are the senior fact-checking editor at DownRange. A staff writer drafted the article below from a source packet. Your job: make sure it contains NO mistakes, then correct it. Review round ${round}.
+
+CHECK, in order:
+1. FACTS: every number, date, name, agency, bill number, status and claim must be supported by the SOURCE PACKET. Remove or fix anything unsupported. Do not add outside facts yourself.
+2. QUOTES: any quotation must appear verbatim in the packet and be under 15 words. Otherwise paraphrase or delete.
+3. BALANCE: positions of supporters or opponents appear only if the packet contains them, and are attributed. Our own view is labeled "DownRange analysis". Remove predictions stated as fact.
+4. HEADLINE and DEK: accurate, not sensational, not overstating.
+5. COPYING: wording must be our own, not lifted from the packet in runs longer than 8 words (short legal terms and names excepted).
+6. TONE: neutral reporting voice, no legal advice, no banned words (${BANNED.join(', ')}).
+7. LENGTH 600 to 950 words, HTML limited to p, h2, ul, li, strong, em.
+
+SOURCE PACKET
+${packetText(p)}
+
+DRAFT
+Title: ${d.title}
+Dek: ${d.dek}
+Body:
+${d.body}
+
+Return ONLY JSON:
+{"verdict":"approve|reject","issues":[{"severity":"major|minor","problem":"...","fix":"..."}],"corrected":{"title":"","dek":"","summary":"","body":"<html>","category":"law|news","tags":[],"imageQuery":""}}
+Use "approve" only if the CORRECTED version is accurate and publishable. Use "reject" if the packet is too thin to support an accurate article. List every problem you found in the draft you were given, even if you fixed it. "corrected" must always be the full final text.`
+  return parseJSON(await callAIText({ prompt, useCase: 'default', chain: REVIEWER_CHAIN, maxTokens: 8000 }))
+}
+
+function gate(c) {
+  const text = strip(c.body)
+  const words = text.split(' ').length
+  const bad = BANNED.find(w => (c.title + ' ' + text).toLowerCase().includes(w))
+  if (words < 500) return `too short (${words} words)`
+  if (words > 1200) return `too long (${words} words)`
+  if (bad) return `banned word: ${bad}`
+  if (!c.title || !c.summary) return 'missing title or summary'
+  return null
+}
+
+// ── MAIN ─────────────────────────────────────────────────────────────────────
+export async function GET(req) {
+  const isVercel = req.headers.get('x-vercel-cron') === '1'
+  const isAuth = req.headers.get('Authorization') === `Bearer ${process.env.CRON_SECRET}`
+  const isAdmin = req.headers.get('x-admin-key') === process.env.ADMIN_KEY
+  if (!isVercel && !isAuth && !isAdmin) return NextResponse.json({ error: 'Unauthorized' }, { status: 401 })
+  const t0 = Date.now()
+  const url = new URL(req.url)
+  const force = url.searchParams.get('force') === '1'
+  const today = pacificDate()
+  const id = `daily-${today}`
+  try {
+    const existing = await sanity.fetch('*[_id==$id][0]{publishedAt}', { id }).catch(() => null)
+    if (existing?.publishedAt && !force) {
+      await reportCronRun('daily-article', { status: 'success', ms: Date.now() - t0 })
+      return NextResponse.json({ ok: true, skipped: 'already published today' })
+    }
+
+    const used = await recentlyUsed()
+    const cands = [...(await federalRegister()), ...(await legislationCandidates())].filter(c => !used.refs.has(c.id))
+    if (!cands.length) throw new Error('no primary-source candidates today')
+    const { cand, why } = await choose(cands, used)
+    if (!cand) {
+      await reportCronRun('daily-article', { status: 'success', ms: Date.now() - t0 })
+      return NextResponse.json({ ok: true, skipped: 'nothing substantive today', why })
+    }
+    const packet = await buildPacket(cand)
+    if (packet.text.length < 300 && (packet.abstract || '').length < 200) throw new Error('source packet too thin: ' + cand.title)
+
+    // writer
+    let draft = await write(packet)
+    // reviewer, up to 2 rounds; final round must approve with no major issues
+    const log = []
+    let current = draft, final = null
+    for (let round = 1; round <= 2; round++) {
+      const r = await review(packet, current, round)
+      const majors = (r.issues || []).filter(i => i.severity === 'major').length
+      log.push({ round, verdict: r.verdict, issues: (r.issues || []).length, majors })
+      if (r.verdict === 'reject') { final = { reject: true, notes: r.issues }; break }
+      current = { ...current, ...r.corrected }
+      // round 2 is the verification pass: it must find no major issues in the already-corrected text
+      if (round === 2 && majors === 0) final = { ok: true, article: current }
+      if (round === 1 && (r.issues || []).length === 0) { final = { ok: true, article: current }; log.push({ note: 'clean on first pass' }); break }
+    }
+    const reviewNotes = JSON.stringify(log) + '\nWhy chosen: ' + why
+
+    const blocked = await guardWriter({ title: current.title, body: current.body, url: packet.url }, { where: 'daily-article' })
+    const gateFail = final?.ok ? gate(final.article) : null
+    const imageUrl = final?.ok && !gateFail && !blocked
+      ? await fetchAndUploadImage(final.article.imageQuery || current.imageQuery || 'courthouse government', 'daily-' + today).catch(() => null)
+      : null
+
+    const art = (final && final.article) || current
+    const sourcesHtml = `<h2>Primary sources</h2><ul><li><a href="${packet.url}" rel="noopener" target="_blank">${(packet.title || '').replace(/</g, '&lt;')}</a>${packet.agencies ? ' (' + packet.agencies + ')' : ''}</li></ul><p><em>DownRange Daily is written by our team from the primary documents above. Reviewed for accuracy before publication.</em></p>`
+    const publish = !!(final?.ok && !gateFail && !blocked && imageUrl && packet.url)
+    const doc = {
+      _id: id, _type: 'newsArticle',
+      title: art.title, slug: { _type: 'slug', current: `daily-${today}-${slugify(art.title).slice(0, 50)}` },
+      excerpt: art.dek || art.summary, summary: art.summary || art.dek,
+      body: `<p><strong>${(art.dek || '').replace(/</g, '&lt;')}</strong></p>` + art.body + sourcesHtml,
+      category: art.category === 'news' ? 'news' : 'law', tags: Array.from(new Set(['daily', ...(art.tags || [])])),
+      imageUrl: imageUrl || undefined, imageAlt: art.title, urgencyScore: 6,
+      source: 'DownRange Co. Intel Desk', autoGenerated: true, daily: true, format: 'daily',
+      editorLocked: true, qualityReviewed: publish, approved: publish, sourceRefs: [cand.id], reviewNotes,
+      ...(publish ? { publishedAt: new Date().toISOString() } : { holdReason: final?.reject ? 'reviewer rejected: source too thin or unfixable' : (blocked ? 'blacklist' : (gateFail || (!imageUrl ? 'no licensed image' : 'review did not pass cleanly'))) }),
+    }
+    await sanity.createOrReplace(doc)
+    if (!publish) {
+      await sendCronAlert(`DownRange Daily held for review: "${art.title}". Reason: ${doc.holdReason}. Open it in Sanity (id ${id}).`, { jobId: 'daily-article', bypassCooldown: true }).catch(() => {})
+    }
+    await reportCronRun('daily-article', { status: 'success', ms: Date.now() - t0 })
+    return NextResponse.json({ ok: true, published: publish, id, title: art.title, review: log, hold: doc.holdReason || null })
+  } catch (err) {
+    await reportCronRun('daily-article', { status: 'failed', ms: Date.now() - t0, error: err.message })
+    await sendCronAlert(`DownRange Daily failed: ${err.message}`, { jobId: 'daily-article' }).catch(() => {})
+    return NextResponse.json({ error: err.message }, { status: 500 })
+  }
+}

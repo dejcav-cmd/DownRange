@@ -49,7 +49,7 @@ export const NAV = [
       { label: 'All tools →',              href: '/tools',                 desc: 'Every DownRange tool in one place' },
     ]
   },
-  { label: '📖 Blog', href: '/blog' },
+  { label: '📖 Analysis', href: '/blog' },
   {
     label: '📚 2A History', href: '/2a-history',
     children: [
