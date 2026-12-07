@@ -250,9 +250,14 @@ export async function GET(req) {
 
     const blocked = await guardWriter({ title: current.title, body: current.body, url: packet.url }, { where: 'daily-article' })
     const gateFail = final?.ok ? gate(final.article) : null
-    const imageUrl = final?.ok && !gateFail && !blocked
-      ? await fetchAndUploadImage(final.article.imageQuery || current.imageQuery || 'courthouse government', 'daily-' + today).catch(() => null)
-      : null
+    let imageUrl = null
+    if (final?.ok && !gateFail && !blocked) {
+      const queries = [final.article.imageQuery, current.imageQuery, 'federal government building', 'courthouse columns', 'United States capitol building', 'rifle firearm shooting range'].filter(Boolean)
+      for (const q of queries) {
+        imageUrl = await fetchAndUploadImage(q, 'daily-' + today).catch(() => null)
+        if (imageUrl) break
+      }
+    }
 
     const art = (final && final.article) || current
     const sourcesHtml = `<h2>Primary sources</h2><ul><li><a href="${packet.url}" rel="noopener" target="_blank">${(packet.title || '').replace(/</g, '&lt;')}</a>${packet.agencies ? ' (' + packet.agencies + ')' : ''}</li></ul><p><em>DownRange Daily is written by our team from the primary documents above. Reviewed for accuracy before publication.</em></p>`
