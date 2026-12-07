@@ -3,7 +3,22 @@ export const maxDuration = 300
 
 import { createClient } from '@sanity/client'
 import { POOL_CATS } from '@/lib/imagePoolConfig'
-import { isOnTopicImage } from '@/lib/imageVerify.js'
+async function onTopic(buf, ct, topic) {
+  const key = process.env.ANTHROPIC_API_KEY
+  if (!key || buf.byteLength > 4_500_000) return false
+  try {
+    const mt = /png/i.test(ct) ? 'image/png' : /webp/i.test(ct) ? 'image/webp' : 'image/jpeg'
+    const r = await fetch('https://api.anthropic.com/v1/messages', {
+      method: 'POST', headers: { 'x-api-key': key, 'anthropic-version': '2023-06-01', 'content-type': 'application/json' },
+      body: JSON.stringify({ model: 'claude-haiku-5-5', max_tokens: 5, messages: [{ role: 'user', content: [
+        { type: 'image', source: { type: 'base64', media_type: mt, data: Buffer.from(buf).toString('base64') } },
+        { type: 'text', text: `A news site wants this as a photo that clearly shows: ${topic}. Is the main subject of the image that, in a sharp, professional, well-composed photo with no text overlays, logos or watermarks? Answer one word: YES or NO.` }] }] }),
+      signal: AbortSignal.timeout(20000),
+    })
+    const j = await r.json()
+    return /^\s*yes/i.test(j?.content?.[0]?.text || '')
+  } catch { return false }
+}
 
 const sanity = createClient({
   projectId: process.env.NEXT_PUBLIC_SANITY_PROJECT_ID || 'vbnsqnkg', dataset: 'production', apiVersion: '2024-01-01',
@@ -22,7 +37,7 @@ async function worker(cat, p, q, stats) {
   const buf = Buffer.from(await res.arrayBuffer())
   if (buf.byteLength < 60000) { stats.tooSmall++; return }
   const ct = res.headers.get('content-type') || 'image/jpeg'
-  if (!(await isOnTopicImage(buf, ct, POOL_CATS[cat].topic))) { stats.offTopic++; return }
+  if (!(await onTopic(buf, ct, POOL_CATS[cat].topic))) { stats.offTopic++; return }
   const asset = await sanity.assets.upload('image', buf, { filename: `pool-${cat}-${p.id}.jpg`, contentType: ct })
   await sanity.createOrReplace({
     _id: id, _type: 'imagePool', category: cat, tags: [q], imageUrl: asset.url,
@@ -47,9 +62,13 @@ export async function GET(req) {
   let added0 = 0
   for (const q of POOL_CATS[cat].q) {
     if (stats.added >= per || Date.now() - t0 > 240000) break
-    const r = await fetch(`https://api.pexels.com/v1/search?query=${encodeURIComponent(q)}&per_page=40&orientation=landscape&size=large`, { headers: { Authorization: key }, signal: AbortSignal.timeout(15000) }).then(r => r.json()).catch(() => ({}))
-    const photos = (r.photos || []).filter(p => p.width >= MIN_W && p.width / p.height >= MIN_RATIO)
-    stats.lowRes += (r.photos || []).length - photos.length
+    let photos = []
+    for (const page of [1, 2]) {
+      const r = await fetch(`https://api.pexels.com/v1/search?query=${encodeURIComponent(q)}&per_page=40&page=${page}&orientation=landscape&size=large`, { headers: { Authorization: key }, signal: AbortSignal.timeout(15000) }).then(r => r.json()).catch(() => ({}))
+      const good = (r.photos || []).filter(p => p.width >= MIN_W && p.width / p.height >= MIN_RATIO)
+      stats.lowRes += (r.photos || []).length - good.length
+      photos = photos.concat(good)
+    }
     for (let i = 0; i < photos.length && stats.added < per && Date.now() - t0 < 240000; i += 4) {
       await Promise.all(photos.slice(i, i + 4).map(p => worker(cat, p, q, stats).catch(() => { stats.dlFail++ })))
     }

@@ -1,6 +1,6 @@
 import os, json, subprocess
 K=os.environ["ADMIN_KEY"]; B="https://www.downrangeco.com"
-CATS=["handguns","rifles","shotguns","ammo","optics","range","hunting","carry","safety","courts","government","constitution","training","industry","history","gear"]
+CATS=os.environ.get("CATS","courts,government,constitution,carry,safety,history,industry,training,gear").split(",")
 out={}
 for c in CATS:
     for attempt in range(2):
