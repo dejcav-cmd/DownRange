@@ -30,9 +30,9 @@ export async function GET() {
         // Older alerts have no articleSlug — match our article by source URL / headline
         // Our articles are AI-retitled, so match on the original source URL first
         "matchedSlug": coalesce(
-          *[_type == "newsArticle" && approved == true && defined(externalUrl)
+          *[_type == "newsArticle" && approved == true && defined(publishedAt) && defined(externalUrl)
             && (externalUrl == ^.sourceUrl || externalUrl == ^.url)][0].slug.current,
-          *[_type == "newsArticle" && approved == true && title == ^.headline][0].slug.current
+          *[_type == "newsArticle" && approved == true && defined(publishedAt) && title == ^.headline][0].slug.current
         )
       }
     `, { cutoff }).catch(() => [])
@@ -61,7 +61,7 @@ export async function GET() {
 
     // Source 2: high-urgency articles from last 48h
     const urgent = await client.fetch(`
-      *[_type == "newsArticle" && approved == true
+      *[_type == "newsArticle" && approved == true && defined(publishedAt)
         && urgencyScore >= 7
         && publishedAt > "${cutoff}"]
       | order(urgencyScore desc, publishedAt desc) [0...10] {
@@ -83,7 +83,7 @@ export async function GET() {
 
     // Source 3: latest articles regardless of urgency — always show something fresh
     const latest = await client.fetch(`
-      *[_type == "newsArticle" && approved == true]
+      *[_type == "newsArticle" && approved == true && defined(publishedAt)]
       | order(publishedAt desc) [0...8] {
         _id, title, slug, urgencyScore, source, publishedAt, category
       }

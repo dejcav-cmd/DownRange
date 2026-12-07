@@ -11,7 +11,7 @@ const sanity = createClient({
 const TYPES = {
   newsArticle: {
     label: 'News',
-    filter: 'approved == true',
+    filter: 'approved == true && defined(publishedAt)',
     fields: ['title','summary','body','source','tags'],
     project: '_id, _type, title, "slug": slug.current, summary, category, publishedAt, imageUrl, "heroImg": heroImage.asset->url, source',
     date: 'publishedAt',

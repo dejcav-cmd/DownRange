@@ -76,7 +76,7 @@ async function loadStats() {
   const since = new Date(Date.now() - 24 * 3600 * 1000).toISOString()
   try {
     const r = await client.fetch(
-      `{"newsToday": count(*[_type=="newsArticle" && approved==true && defined(slug.current) && category!="deals" && publishedAt>=$since]),
+      `{"newsToday": count(*[_type=="newsArticle" && approved == true && defined(publishedAt) && defined(slug.current) && category!="deals" && publishedAt>=$since]),
         "dealsToday": count(*[_type=="gunDeal" && approved==true && publishedAt>=$since]),
         "press": count(*[_type=="pressRelease" && approved==true && defined(slug.current) && (defined(heroImage.asset) || imageUrl match "https://cdn.sanity.io/*")])}`,
       { since }, { next: { revalidate: 300 } })

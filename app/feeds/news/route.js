@@ -3,7 +3,7 @@ import { buildFeed, sanity } from '@/lib/feedHelper'
 
 export async function GET() {
   const articles = await sanity.fetch(
-    `*[_type=="newsArticle"&&approved==true]|order(publishedAt desc)[0...50]{title,slug,summary,excerpt,category,publishedAt,imageUrl,source}`
+    `*[_type=="newsArticle"&&approved == true && defined(publishedAt)]|order(publishedAt desc)[0...50]{title,slug,summary,excerpt,category,publishedAt,imageUrl,source}`
   ).catch(() => [])
 
   let items = []

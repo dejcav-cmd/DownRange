@@ -16,7 +16,7 @@ export async function GET(req) {
 
     // Top 6 news from the past week
     const news = await client.fetch(`
-      *[_type == "newsArticle" && publishedAt > $time && approved == true]
+      *[_type == "newsArticle" && publishedAt > $time && approved == true && defined(publishedAt)]
       | order(publishedAt desc)[0...6] {
         _id, title, slug, summary, category, urgencyScore,
         imageUrl, publishedAt, author->{name}

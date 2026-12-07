@@ -95,7 +95,9 @@ export async function GET(req) {
 
   const results = {}
   for (const [sanityType, indexName] of Object.entries(INDEX_MAP)) {
-    const docs = await sanity.fetch(`*[_type == "${sanityType}"][0...500]`)
+    // Only published content: unpublished articles would 404 from search results
+    const pubFilter = (sanityType === 'newsArticle' ? ' && defined(publishedAt) && approved != false' : '')
+    const docs = await sanity.fetch(`*[_type == "${sanityType}"${pubFilter}][0...500]`)
     const index = getAlgolia().initIndex(indexName)
     await index.saveObjects(docs.map(flattenDoc))
     results[indexName] = docs.length

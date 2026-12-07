@@ -91,7 +91,7 @@ export default async function sitemap() {
     const [articles, blogPosts, stateProfiles, pressReleases] = await Promise.all([
       // No cap: the old [0...2000] silently dropped ~470 older articles
       sanity.fetch(
-        `*[_type == "newsArticle" && approved == true && defined(slug.current)]
+        `*[_type == "newsArticle" && approved == true && defined(publishedAt) && defined(slug.current)]
          | order(publishedAt desc) [0...20000] { slug, publishedAt }`
       ).catch(() => []),
       sanity.fetch(
