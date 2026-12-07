@@ -10,13 +10,13 @@ async function onTopic(buf, ct, topic, stats) {
     const mt = /png/i.test(ct) ? 'image/png' : /webp/i.test(ct) ? 'image/webp' : 'image/jpeg'
     const r = await fetch('https://api.anthropic.com/v1/messages', {
       method: 'POST', headers: { 'x-api-key': key, 'anthropic-version': '2023-06-01', 'content-type': 'application/json' },
-      body: JSON.stringify({ model: 'claude-haiku-5-5', max_tokens: 5, messages: [{ role: 'user', content: [
+      body: JSON.stringify({ model: 'claude-haiku-5-5', max_tokens: 400, messages: [{ role: 'user', content: [
         { type: 'image', source: { type: 'base64', media_type: mt, data: Buffer.from(buf).toString('base64') } },
         { type: 'text', text: `A news site wants this as a photo that clearly shows: ${topic}. Is the main subject of the image that, in a sharp, professional, well-composed photo with no text overlays, logos or watermarks? Answer one word: YES or NO.` }] }] }),
       signal: AbortSignal.timeout(20000),
     })
     const j = await r.json()
-    const ans = j?.content?.[0]?.text || ''
+    const ans = (j?.content || []).filter(b => b.type === 'text').map(b => b.text).join(' ')
     if (stats && !stats.sample) stats.sample = JSON.stringify(j).slice(0, 220)
     return /\byes\b/i.test(ans)
   } catch (e) { if (stats) stats.err = String(e).slice(0, 120); return false }
