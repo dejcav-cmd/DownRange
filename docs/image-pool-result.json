@@ -1,139 +1,4 @@
 {
- "handguns": {
-  "ok": true,
-  "cat": "handguns",
-  "before": 0,
-  "total": 15,
-  "stats": {
-   "added": 15,
-   "exists": 0,
-   "dlFail": 0,
-   "tooSmall": 0,
-   "offTopic": 1,
-   "lowRes": 1
-  },
-  "ms": 19157
- },
- "rifles": {
-  "ok": true,
-  "cat": "rifles",
-  "before": 0,
-  "total": 14,
-  "stats": {
-   "added": 14,
-   "exists": 0,
-   "dlFail": 0,
-   "tooSmall": 0,
-   "offTopic": 2,
-   "lowRes": 0
-  },
-  "ms": 19280
- },
- "shotguns": {
-  "ok": true,
-  "cat": "shotguns",
-  "before": 0,
-  "total": 16,
-  "stats": {
-   "added": 16,
-   "exists": 1,
-   "dlFail": 0,
-   "tooSmall": 0,
-   "offTopic": 3,
-   "lowRes": 0
-  },
-  "ms": 21110
- },
- "ammo": {
-  "ok": true,
-  "cat": "ammo",
-  "before": 0,
-  "total": 14,
-  "stats": {
-   "added": 14,
-   "exists": 9,
-   "dlFail": 0,
-   "tooSmall": 0,
-   "offTopic": 29,
-   "lowRes": 0
-  },
-  "ms": 116884
- },
- "optics": {
-  "ok": true,
-  "cat": "optics",
-  "before": 0,
-  "total": 12,
-  "stats": {
-   "added": 12,
-   "exists": 23,
-   "dlFail": 0,
-   "tooSmall": 0,
-   "offTopic": 84,
-   "lowRes": 1
-  },
-  "ms": 83122
- },
- "range": {
-  "ok": true,
-  "cat": "range",
-  "before": 0,
-  "total": 14,
-  "stats": {
-   "added": 14,
-   "exists": 16,
-   "dlFail": 0,
-   "tooSmall": 0,
-   "offTopic": 10,
-   "lowRes": 0
-  },
-  "ms": 28886
- },
- "hunting": {
-  "ok": true,
-  "cat": "hunting",
-  "before": 0,
-  "total": 16,
-  "stats": {
-   "added": 16,
-   "exists": 8,
-   "dlFail": 0,
-   "tooSmall": 0,
-   "offTopic": 45,
-   "lowRes": 7
-  },
-  "ms": 58024
- },
- "carry": {
-  "ok": true,
-  "cat": "carry",
-  "before": 1,
-  "total": 1,
-  "stats": {
-   "added": 0,
-   "exists": 59,
-   "dlFail": 0,
-   "tooSmall": 0,
-   "offTopic": 60,
-   "lowRes": 1
-  },
-  "ms": 5055
- },
- "safety": {
-  "ok": true,
-  "cat": "safety",
-  "before": 0,
-  "total": 0,
-  "stats": {
-   "added": 0,
-   "exists": 72,
-   "dlFail": 0,
-   "tooSmall": 0,
-   "offTopic": 46,
-   "lowRes": 1
-  },
-  "ms": 4486
- },
  "courts": {
   "ok": true,
   "cat": "courts",
@@ -144,25 +9,25 @@
    "exists": 0,
    "dlFail": 0,
    "tooSmall": 0,
-   "offTopic": 147,
-   "lowRes": 13
+   "offTopic": 372,
+   "lowRes": 28
   },
-  "ms": 24445
+  "ms": 154298
  },
  "government": {
   "ok": true,
   "cat": "government",
-  "before": 0,
-  "total": 0,
+  "before": 7,
+  "total": 9,
   "stats": {
-   "added": 0,
-   "exists": 0,
+   "added": 2,
+   "exists": 9,
    "dlFail": 0,
    "tooSmall": 0,
-   "offTopic": 150,
-   "lowRes": 10
+   "offTopic": 284,
+   "lowRes": 25
   },
-  "ms": 46919
+  "ms": 116610
  },
  "constitution": {
   "ok": true,
@@ -171,28 +36,58 @@
   "total": 0,
   "stats": {
    "added": 0,
-   "exists": 0,
+   "exists": 2,
    "dlFail": 0,
    "tooSmall": 0,
-   "offTopic": 115,
-   "lowRes": 5
+   "offTopic": 315,
+   "lowRes": 3
   },
-  "ms": 22131
+  "ms": 121281
  },
- "training": {
+ "carry": {
   "ok": true,
-  "cat": "training",
-  "before": 5,
-  "total": 5,
+  "cat": "carry",
+  "before": 1,
+  "total": 1,
   "stats": {
    "added": 0,
-   "exists": 65,
+   "exists": 89,
    "dlFail": 0,
    "tooSmall": 0,
-   "offTopic": 55,
-   "lowRes": 0
+   "offTopic": 229,
+   "lowRes": 2
   },
-  "ms": 5193
+  "ms": 34354
+ },
+ "safety": {
+  "ok": true,
+  "cat": "safety",
+  "before": 0,
+  "total": 0,
+  "stats": {
+   "added": 0,
+   "exists": 180,
+   "dlFail": 0,
+   "tooSmall": 0,
+   "offTopic": 127,
+   "lowRes": 11
+  },
+  "ms": 16472
+ },
+ "history": {
+  "ok": true,
+  "cat": "history",
+  "before": 2,
+  "total": 2,
+  "stats": {
+   "added": 0,
+   "exists": 102,
+   "dlFail": 0,
+   "tooSmall": 0,
+   "offTopic": 291,
+   "lowRes": 3
+  },
+  "ms": 111120
  },
  "industry": {
   "ok": true,
@@ -201,28 +96,28 @@
   "total": 6,
   "stats": {
    "added": 0,
-   "exists": 75,
+   "exists": 119,
+   "dlFail": 0,
+   "tooSmall": 1,
+   "offTopic": 191,
+   "lowRes": 7
+  },
+  "ms": 80547
+ },
+ "training": {
+  "ok": true,
+  "cat": "training",
+  "before": 5,
+  "total": 5,
+  "stats": {
+   "added": 0,
+   "exists": 166,
    "dlFail": 0,
    "tooSmall": 0,
-   "offTopic": 45,
+   "offTopic": 154,
    "lowRes": 0
   },
-  "ms": 10466
- },
- "history": {
-  "ok": true,
-  "cat": "history",
-  "before": 1,
-  "total": 2,
-  "stats": {
-   "added": 1,
-   "exists": 24,
-   "dlFail": 0,
-   "tooSmall": 0,
-   "offTopic": 133,
-   "lowRes": 2
-  },
-  "ms": 35925
+  "ms": 36341
  },
  "gear": {
   "ok": true,
@@ -231,12 +126,12 @@
   "total": 6,
   "stats": {
    "added": 0,
-   "exists": 117,
+   "exists": 153,
    "dlFail": 0,
    "tooSmall": 0,
-   "offTopic": 38,
-   "lowRes": 3
+   "offTopic": 154,
+   "lowRes": 6
   },
-  "ms": 10978
+  "ms": 39095
  }
 }
