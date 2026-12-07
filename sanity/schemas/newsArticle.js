@@ -29,6 +29,7 @@ export default {
 { name: 'approved',   title: 'Approved for Publish', type: 'boolean', initialValue: true },
     { name: 'tags',       title: 'Tags', type: 'array', of: [{ type: 'string' }] },
     { name: 'relatedStates', title: 'Related States', type: 'array', of: [{ type: 'string' }] },
+    { name: 'format',    title: 'Format (brief = link-out summary, no rewrite)', type: 'string', options: { list: ['full', 'brief'] } },
     { name: 'dedupHash',  title: 'Dedup Hash (internal)', type: 'string' },
     { name: 'qualityReviewed', title: 'Quality Reviewed (AI standard met)', type: 'boolean', initialValue: false },
   ],

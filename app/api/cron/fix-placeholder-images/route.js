@@ -294,6 +294,7 @@ async function handler(req) {
     // Only cdn.sanity.io URLs are considered stable.
     const articles = await sanity.fetch(
       `*[_type == "newsArticle"
+        && format != "brief"
         && defined(externalUrl)
         && category != "deals"
         && (

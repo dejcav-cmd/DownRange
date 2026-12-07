@@ -356,10 +356,10 @@ export default async function ArticlePage({ params }) {
                   <div style={{ margin: '2.5rem 0 0', padding: '1.25rem 1.5rem', background: 'rgba(200,146,42,0.06)', border: '1px solid rgba(200,146,42,0.25)', borderLeft: '4px solid #C8922A', display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: 12 }}>
                     <div>
                       <div style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: '0.65rem', color: '#C8922A', letterSpacing: '0.15em', fontWeight: 700, marginBottom: 4 }}>
-                        ORIGINAL SOURCE
+                        {article.format === 'brief' ? 'FULL STORY' : 'ORIGINAL SOURCE'}
                       </div>
                       <div style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: '0.8rem', color: '#6B7280', lineHeight: 1.6 }}>
-                        This editorial was written by DownRange based on the original article. Read the primary source for additional detail.
+                        {article.format === 'brief' ? `This is a DownRange brief. The reporting is by ${article.source || 'the original outlet'}. Read the full story there.` : 'This editorial was written by DownRange based on the original article. Read the primary source for additional detail.'}
                       </div>
                     </div>
                     <a
@@ -368,7 +368,7 @@ export default async function ArticlePage({ params }) {
                       rel="noopener noreferrer"
                       style={{ display: 'inline-flex', alignItems: 'center', gap: 8, background: '#C8922A', color: '#000', padding: '0.6rem 1.4rem', fontFamily: "'IBM Plex Mono', monospace", fontWeight: 700, fontSize: '0.75rem', textDecoration: 'none', letterSpacing: '0.06em', whiteSpace: 'nowrap', flexShrink: 0 }}
                     >
-                      READ ORIGINAL ↗
+                      {article.format === 'brief' ? `READ AT ${(article.source || 'THE SOURCE').toUpperCase()} ↗` : 'READ ORIGINAL ↗'}
                     </a>
                   </div>
                 )}

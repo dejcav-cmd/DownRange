@@ -18,7 +18,7 @@ function auth(req) {
 
 // Live articles only: slug + publishedAt, same rule the public site uses.
 const LIVE = '_type == "newsArticle" && defined(slug.current) && defined(publishedAt)'
-const THIN = `(!defined(body) || length(body) < ${THIN_CHARS})`
+const THIN = `(format != "brief" && (!defined(body) || length(body) < ${THIN_CHARS}))`
 const BAD_IMG = '(!defined(imageUrl) || imageUrl == "" || string::startsWith(imageUrl, "/img/") || imageUrl match "*.svg*")'
 
 const JOBS = [

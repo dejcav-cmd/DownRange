@@ -113,7 +113,7 @@ export async function getArticleBySlug(slug) {
       author->{name, slug, bio, photo{asset->{url}}},
       heroImage { asset->{url}, alt },
       imageUrl, imageAlt,
-      source, externalUrl, tags, relatedStates
+      source, externalUrl, tags, relatedStates, format
     }
   `, { slug })
 }

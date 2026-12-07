@@ -1,6 +1,8 @@
 import { callAIText } from '@/lib/aiClient.js'
 import crypto from 'crypto'
 import { fetchSourceFacts } from '@/lib/sourceFacts.js'
+import { policyFor } from '@/lib/sourcePolicy.js'
+import { tooSimilar } from '@/lib/similarity.js'
 import { guardWriter, findBlockedWriter, markBlockedSource, isBlockedSource } from '@/lib/writerBlacklist.js'
 import { MIN_PUBLISH_WORDS, TARGET_WORDS, wordsOf } from '@/lib/articleQuality.js'
 
@@ -15,7 +17,7 @@ async function rewriteWithClaude(item, opts = {}) {
   let inputContent = (item.description || item.content || item.contentSnippet || '').slice(0, 400)
   // A 400-char RSS snippet is not enough to write a full article from. Pull the source page text
   // (facts only; the prompt forbids copying structure or wording) so the body is built on real details.
-  if (inputContent.length < 2500 && item.url) {
+  if (inputContent.length < 2500 && item.url && policyFor(item.url).mode === 'open') {
     const facts = await fetchSourceFacts(item.url, { maxChars: 6000 })
     if (facts) inputContent = facts
     // Writer blacklist: the source page credits a blocked writer, so nothing built from it may publish.
@@ -217,6 +219,53 @@ Start with { end with }. No markdown fences.`
     // Return null body so backfill-articles cron can retry with AI later
     return null
   }
+}
+
+
+// ── BRIEF WRITER (link-out format) ─────────────────────────────────────
+// For outlets we do not have rights to rewrite: our own headline, one summary sentence and 2-4 plain facts,
+// then the page links to the original. Built only from the title and the short RSS excerpt the outlet itself
+// publishes for syndication. No page text is fetched. A draft that overlaps the source wording is rejected.
+async function briefFromSource(item, opts = {}) {
+  const lang = opts.lang || 'en'
+  const src = `${item.title || ''}\n${(item.description || item.content || item.contentSnippet || '').slice(0, 500)}`
+  const srcName = item.source || 'the original outlet'
+  const langRule = lang === 'pt-BR' ? 'Write ALL text in Brazilian Portuguese.' : 'Write in English.'
+  const mk = (strict) => `You write short news briefs for DownRange, a firearms and Second Amendment portal. ${langRule}
+
+RULES (mandatory):
+- Use ONLY the facts below. Add nothing you cannot see in them. No opinion, no analysis, no predictions.
+- Use your own words. Never repeat more than 3 words in a row from the source. No quotation marks, no quotes from people.
+- Do not name the source's author or reporter.
+- headline: your own, specific, max 12 words, different wording from the source title.
+- summary: ONE sentence, max 30 words.
+- facts: 2 to 4 short plain statements of who, what, when, where or numbers. Max 18 words each.${strict ? '\n- YOUR LAST DRAFT COPIED THE SOURCE WORDING. Rephrase every line completely.' : ''}
+
+SOURCE (outlet: ${srcName}):
+${src}
+
+Return ONLY JSON:
+{"title":"","summary":"","facts":["",""],"category":"one of: breaking|news|law|industry|opinion|training","urgencyScore":1,"tags":["3-6 kebab-case tags"],"relatedStates":["state abbreviations"],"isBreaking":false}`
+  for (const strict of [false, true]) {
+    try {
+      const text = await callAIText({ prompt: mk(strict), useCase: 'news', maxTokens: 900 })
+      let clean = text.split('```json').join('').split('```').join('').trim()
+      const a = clean.indexOf('{'), b = clean.lastIndexOf('}')
+      if (a >= 0 && b > a) clean = clean.slice(a, b + 1)
+      const p = JSON.parse(clean)
+      const facts = (Array.isArray(p.facts) ? p.facts : []).map((f) => String(f).trim()).filter(Boolean).slice(0, 4)
+      if (!p.title || !p.summary || facts.length < 2) continue
+      const draft = [p.title, p.summary, ...facts].join(' ')
+      const sim = tooSimilar(draft, src)
+      if (sim.reject) { console.warn(`[BRIEF] too similar to source (ratio ${sim.ratio.toFixed(2)}, run ${sim.longestRun}): "${(item.title||'').slice(0,50)}"`); continue }
+      const esc = (t) => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      const heading = lang === 'pt-BR' ? 'Fatos principais' : 'Key facts'
+      const note = lang === 'pt-BR' ? `Resumo da DownRange. Reportagem original: ${srcName}.` : `DownRange brief. Original reporting by ${srcName}.`
+      const body = `<p>${esc(p.summary)}</p><h3>${heading}</h3><ul>${facts.map((f) => `<li>${esc(f)}</li>`).join('')}</ul><p><em>${esc(note)}</em></p>`
+      return { title: p.title, summary: p.summary, body, category: p.category, urgencyScore: p.urgencyScore, tags: p.tags, relatedStates: p.relatedStates, isBreaking: !!p.isBreaking, format: 'brief' }
+    } catch (e) { console.warn('[BRIEF] draft failed:', e.message) }
+  }
+  return null
 }
 
 // ── CLAUDE LAW ENRICHER ────────────────────────────────────────────────
@@ -724,4 +773,4 @@ async function rateLimitedBatch(items, fn, delayMs = 1000) {
   return results
 }
 
-export { rewriteWithClaude, enrichLawWithClaude, hashUrl, isDuplicate, resetDedup, discordNotify, notifyStatus, notifyBreaking, notifyError, publishToSanity, sleep, rateLimitedBatch, fetchAndUploadOgImage, searchForImage, isPhotographicImage }
+export { briefFromSource, policyFor, rewriteWithClaude, enrichLawWithClaude, hashUrl, isDuplicate, resetDedup, discordNotify, notifyStatus, notifyBreaking, notifyError, publishToSanity, sleep, rateLimitedBatch, fetchAndUploadOgImage, searchForImage, isPhotographicImage }

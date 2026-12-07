@@ -142,7 +142,7 @@ async function handler(req) {
       )
     )`
     const [newsArts, canadaArts, brazilArts] = await Promise.all([
-      sanity.fetch(`*[_type=="newsArticle" && ${BAD_IMG_FILTER}] | order(publishedAt desc) [0...200] { _id, title, imageUrl, "sourceUrl": externalUrl, category }`),
+      sanity.fetch(`*[_type=="newsArticle" && format != "brief" && ${BAD_IMG_FILTER}] | order(publishedAt desc) [0...200] { _id, title, imageUrl, "sourceUrl": externalUrl, category }`),
       sanity.fetch(`*[_type=="canadaContent" && type=="article" && ${BAD_IMG_FILTER}] | order(publishedAt desc) [0...50] { _id, title, imageUrl, sourceUrl }`),
       sanity.fetch(`*[_type=="brazilContent" && type=="artigo" && ${BAD_IMG_FILTER}] | order(publishedAt desc) [0...50] { _id, title, imageUrl, sourceUrl }`),
     ])
