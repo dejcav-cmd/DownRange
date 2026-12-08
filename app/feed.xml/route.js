@@ -5,7 +5,7 @@ import { displayAuthor } from '@/lib/author'
 export async function GET() {
   // Master feed — combines news + blog, most recent 60 items
   const [news, blog] = await Promise.all([
-    sanity.fetch('*[_type=="newsArticle"&&approved == true && defined(publishedAt)]|order(publishedAt desc)[0...40]{title,slug,summary,excerpt,category,publishedAt,imageUrl,source}').catch(()=>[]),
+    sanity.fetch('*[_type=="newsArticle"&&approved == true && defined(publishedAt) && daily != true]|order(publishedAt desc)[0...40]{title,slug,summary,excerpt,category,publishedAt,imageUrl,source}').catch(()=>[]),
     sanity.fetch('*[_type=="blogPost"&&status=="published"]|order(publishedAt desc)[0...10]{title,slug,excerpt,category,publishedAt,imageUrl,author}').catch(()=>[]),
   ])
 

@@ -35,15 +35,7 @@ const cleanDealTitle = (t = '') => t.replace(/^\[(handgun|rifle|shotgun|ammo|opt
 
 // Rule: every card has a real image. Items without one are skipped, never given a placeholder.
 async function loadNews() {
-  // DownRange Daily leads the news block while it is fresh (36 hours)
-  const dailyRows = await client.fetch(
-    `*[_type=="newsArticle" && daily==true && defined(publishedAt) && approved!=false && publishedAt > $since] | order(publishedAt desc)[0...1]{_id,title,slug,summary,excerpt,publishedAt,heroImage{asset->{url}},imageUrl}`,
-    { since: new Date(Date.now() - 36 * 3600 * 1000).toISOString() }, { next: { revalidate: 120 } }).catch(() => [])
-  const daily = (dailyRows || []).filter(a => a.slug?.current).map(a => ({
-    _id: a._id, title: a.title, slug: a.slug.current, category: 'DownRange Daily', source: 'DownRange Co. Intel Desk',
-    summary: a.summary || a.excerpt || '', publishedAt: a.publishedAt,
-    image: a.heroImage?.asset?.url || (a.imageUrl && a.imageUrl.includes('cdn.sanity.io') ? a.imageUrl : null),
-  })).filter(a => a.image)
+  const daily = [] // DownRange Daily lives in the Analysis hero only, never in News
   const rows = await fetchArticles(40)
   return (rows || [])
     .filter(a => a.slug?.current)
