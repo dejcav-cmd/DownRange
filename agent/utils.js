@@ -239,13 +239,14 @@ RULES (mandatory):
 - Do not name the source's author or reporter.
 - headline: your own, specific, max 12 words, different wording from the source title.
 - summary: ONE sentence, max 30 words.
-- facts: 2 to 4 short plain statements of who, what, when, where or numbers. Max 18 words each.${strict ? '\n- YOUR LAST DRAFT COPIED THE SOURCE WORDING. Rephrase every line completely.' : ''}
+- facts: 2 to 4 short plain statements of who, what, when, where or numbers. Max 18 words each.
+- matters: 1 to 2 sentences, max 45 words total, written as the DownRange Intel Desk ("we"). Say why this matters to gun owners, dealers or ranges, using only what the facts above support plus well-known, uncontroversial background on how this kind of rule, ruling or event works. No predictions, no invented numbers, no names, no repeating the facts word for word. If nothing useful can be said without guessing, return an empty string.${strict ? '\n- YOUR LAST DRAFT COPIED THE SOURCE WORDING. Rephrase every line completely.' : ''}
 
 SOURCE (outlet: ${srcName}):
 ${src}
 
 Return ONLY JSON:
-{"title":"","summary":"","facts":["",""],"category":"one of: breaking|news|law|industry|opinion|training","urgencyScore":1,"tags":["3-6 kebab-case tags"],"relatedStates":["state abbreviations"],"isBreaking":false}`
+{"title":"","summary":"","facts":["",""],"matters":"","category":"one of: breaking|news|law|industry|opinion|training","urgencyScore":1,"tags":["3-6 kebab-case tags"],"relatedStates":["state abbreviations"],"isBreaking":false}`
   for (const strict of [false, true]) {
     try {
       const text = await callAIText({ prompt: mk(strict), useCase: 'news', maxTokens: 900 })
@@ -255,13 +256,17 @@ Return ONLY JSON:
       const p = JSON.parse(clean)
       const facts = (Array.isArray(p.facts) ? p.facts : []).map((f) => String(f).trim()).filter(Boolean).slice(0, 4)
       if (!p.title || !p.summary || facts.length < 2) continue
+      let matters = String(p.matters || '').trim()
+      if (matters && (matters.length < 40 || matters.length > 400 || /^(i |as an ai)/i.test(matters) || tooSimilar(matters, src, { maxRatio: 0.2, maxRun: 5 }).reject)) matters = ''
       const draft = [p.title, p.summary, ...facts].join(' ')
       const sim = tooSimilar(draft, opts.gateText != null ? opts.gateText : src, { maxRatio: opts.maxRatio, maxRun: opts.maxRun })
       if (sim.reject) { console.warn(`[BRIEF] too similar to source (ratio ${sim.ratio.toFixed(2)}, run ${sim.longestRun}): "${(item.title||'').slice(0,50)}"`); continue }
       const esc = (t) => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
       const heading = lang === 'pt-BR' ? 'Fatos principais' : 'Key facts'
       const note = lang === 'pt-BR' ? `Resumo da DownRange. Reportagem original: ${srcName}.` : `DownRange brief. Original reporting by ${srcName}.`
-      const body = `<p>${esc(p.summary)}</p><h3>${heading}</h3><ul>${facts.map((f) => `<li>${esc(f)}</li>`).join('')}</ul><p><em>${esc(note)}</em></p>`
+      const whyH = lang === 'pt-BR' ? 'Por que importa' : 'Why it matters'
+      const why = matters ? `<h3>${whyH}</h3><p>${esc(matters)}</p>` : ''
+      const body = `<p>${esc(p.summary)}</p><h3>${heading}</h3><ul>${facts.map((f) => `<li>${esc(f)}</li>`).join('')}</ul>${why}<p><em>${esc(note)}</em></p>`
       return { title: p.title, summary: p.summary, body, category: p.category, urgencyScore: p.urgencyScore, tags: p.tags, relatedStates: p.relatedStates, isBreaking: !!p.isBreaking, format: 'brief' }
     } catch (e) { console.warn('[BRIEF] draft failed:', e.message) }
   }
