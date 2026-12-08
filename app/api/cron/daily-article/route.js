@@ -1,6 +1,7 @@
 export const dynamic = 'force-dynamic'
 export const maxDuration = 300
 
+import { blastSocial } from '@/lib/socialBlast'
 import { NextResponse } from 'next/server'
 import { createClient } from '@sanity/client'
 import { reportCronRun } from '@/lib/cronReporter'
@@ -288,11 +289,13 @@ export async function GET(req) {
       ...(publish ? { publishedAt: new Date().toISOString() } : { holdReason: final?.reject ? 'reviewer rejected: source too thin or unfixable' : (blocked ? 'blacklist' : (gateFail || (!imageUrl ? 'no licensed image' : 'review did not pass cleanly'))) }),
     }
     await sanity.createOrReplace(doc)
+    let social = null
+    if (publish) social = await blastSocial(sanity, id, doc.slug.current).catch(e => ({ error: e.message }))
     if (!publish) {
       await sendCronAlert(`DownRange Daily held for review: "${art.title}". Reason: ${doc.holdReason}. Open it in Sanity (id ${id}).`, { jobId: 'daily-article', bypassCooldown: true }).catch(() => {})
     }
     await reportCronRun('daily-article', { status: 'success', ms: Date.now() - t0 })
-    return NextResponse.json({ ok: true, published: publish, id, title: art.title, review: log, hold: doc.holdReason || null })
+    return NextResponse.json({ ok: true, published: publish, social, id, title: art.title, review: log, hold: doc.holdReason || null })
   } catch (err) {
     await reportCronRun('daily-article', { status: 'failed', ms: Date.now() - t0, error: err.message })
     await sendCronAlert(`DownRange Daily failed: ${err.message}`, { jobId: 'daily-article' }).catch(() => {})

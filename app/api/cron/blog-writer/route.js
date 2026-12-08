@@ -1,5 +1,6 @@
 export const dynamic = 'force-dynamic'
 export const maxDuration = 300
+import { blastSocial } from '@/lib/socialBlast'
 import { guardWriter } from '@/lib/writerBlacklist'
 import { NextResponse } from 'next/server'
 import { createClient } from '@sanity/client'
@@ -477,6 +478,8 @@ export async function GET(req) {
 
     if (await guardWriter(article, { where: 'cron/blog-writer' })) return NextResponse.json({ ok: false, error: 'Blocked: writer is on the writer blacklist', topic: topicData.topic }, { status: 200 })
     await sanity.create(article)
+    // Publish to every social network right away instead of waiting for the next slot
+    const social = article.status === 'published' ? await blastSocial(sanity, article._id, article.slug.current).catch(e => ({ error: e.message })) : null
 
     await reportCronRun('blog-writer', {
       status: 'success',
@@ -485,6 +488,7 @@ export async function GET(req) {
     })
     return NextResponse.json({
       ok: true,
+      social,
       id: article._id,
       ms: Date.now() - t0,
       title: article.title,
