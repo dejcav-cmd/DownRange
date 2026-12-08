@@ -1,7 +1,7 @@
 import os, json, subprocess, sys
 K=os.environ["ADMIN_KEY"]; B="https://www.downrangeco.com"
 MODE=open("scripts/social_fix_mode.txt").read().strip()
-AID="blog-dr-20261207-481zai"
+AID="news-3aa15495282de015bcf3d9dc1c772dc9"
 def post(path,body):
     r=subprocess.run(["curl","-s","--max-time","200","-X","POST","-H","x-admin-key: "+K,"-H","Content-Type: application/json","-d",json.dumps(body),B+path],capture_output=True,text=True)
     try: return json.loads(r.stdout)
