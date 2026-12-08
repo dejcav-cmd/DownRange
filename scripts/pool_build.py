@@ -14,5 +14,5 @@ for i in range(6):
     if isinstance(j,dict) and j.get("remaining",1)==0: break
 # 2. grow every theme
 for c in CATS:
-    j=get(f"/api/admin/build-image-pool?cat={c}&per={PER}&pages=3"); out[c]=j; print(c,json.dumps(j)[:230],flush=True)
+    j=get(f"/api/admin/build-image-pool?cat={c}&per={PER}&pages=4"); out[c]=j; print(c,json.dumps(j)[:230],flush=True)
 os.makedirs("docs",exist_ok=True); json.dump(out,open("docs/image-pool-result.json","w"),indent=1)
