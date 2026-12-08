@@ -5,6 +5,7 @@ export const navKey = (l) => String(l || '').replace(/^[^A-Za-z0-9]+/, '').trim(
 
 export const NAV = [
   { label: '🏠 Home', href: '/', exact: true },
+  { label: '📖 Analysis', href: '/blog' },
   {
     label: '📰 News', href: '/news',
     children: [
@@ -49,7 +50,6 @@ export const NAV = [
       { label: 'All tools →',              href: '/tools',                 desc: 'Every DownRange tool in one place' },
     ]
   },
-  { label: '📖 Analysis', href: '/blog' },
   {
     label: '📚 2A History', href: '/2a-history',
     children: [
