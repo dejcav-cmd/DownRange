@@ -1,38 +1,6 @@
 {
  "mode": "dry",
  "dry": {
-  "bluesky": {
-   "ok": true,
-   "posted": 0,
-   "total": 1,
-   "results": [
-    {
-     "platform": "bluesky",
-     "title": "Gun Shops in California Must Record Customer Interactions Around the Clock",
-     "status": "draft",
-     "content": "California now requires licensed gun dealers to record customer interactions and retain those recordings, and the rule covers firearm retail sales.\n\n\ud83d\udd17 downrangeco.com/news/california-forces-gun-\u2026\n#California #FirearmsDealers #2A",
-     "imageUrl": "https://images.pexels.com/photos/5202438/pexels-photo-5202438.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-     "docId": "FUdMLIu3Jab2sGuS5N5doQ"
-    }
-   ],
-   "dryRun": true
-  },
-  "twitter": {
-   "ok": true,
-   "posted": 0,
-   "total": 1,
-   "results": [
-    {
-     "platform": "twitter",
-     "title": "Gun Shops in California Must Record Customer Interactions Around the Clock",
-     "status": "draft",
-     "content": "\ud83d\udea8 California now requires licensed gun dealers to record customer interactions and keep those recordings on file.\n\n\ud83d\udd17 https://downrangeco.com/news/california-forces-gun-dealers-to-record-you-24-7-3aa154?utm_source=twitter&utm_medium=social&utm_campaign=news_law\n#California #FirearmsDealers #2A #SecondAmendment #DownRange",
-     "imageUrl": "https://images.pexels.com/photos/5202438/pexels-photo-5202438.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-     "docId": "OcpoDFNLd0s6tKnFXkrdxL"
-    }
-   ],
-   "dryRun": true
-  },
   "facebook": {
    "ok": true,
    "posted": 0,
@@ -40,11 +8,11 @@
    "results": [
     {
      "platform": "facebook",
-     "title": "Gun Shops in California Must Record Customer Interactions Around the Clock",
+     "title": "ATF Proposes New License Rules for Changes in Business Ownership",
      "status": "draft",
-     "content": "California now requires licensed gun dealers to record customer interactions and retain those recordings, according to original reporting by TTAG. The requirement applies to firearm retail sales in California, meaning every counter transaction at a licensed dealer falls under the rule. Commentary on the change asks whether similar surveillance and record-retention rules could reach other licensed businesses beyond gun shops. For Second Amendment supporters, this raises real questions about privacy, how long footage of lawful customers is kept, and whether recording mandates become a template for other states or sectors.\n\nFull article: https://downrangeco.com/news/california-forces-gun-dealers-to-record-you-24-7-3aa154?utm_source=facebook&utm_medium=social&utm_campaign=news_law\n#California #FirearmsDealers #2A #SecondAmendment #DownRange #Surveillance",
-     "imageUrl": "https://images.pexels.com/photos/5202438/pexels-photo-5202438.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-     "docId": "FUdMLIu3Jab2sGuS5N5ljG"
+     "content": "ATF just published a proposed rule (RIN 1140-AB06) on December 1, 2026, addressing how a change in control of a licensed business entity affects that entity's license status and renewal eligibility. Public comments are open through March 1, 2027, so if you hold a federal firearms license through a business, the clock is already running. Here's what we know for certain: the rule is about change in control, and that's it. The excerpt we reviewed doesn't include the regulatory text, so we can't yet say what triggers the rule, whether it covers only major ownership shifts, what happens to the license, or what licensees must show at renewal.\n\nFull article: https://downrangeco.com/blog/dr-atf-proposes-new-license-rules-for-changes-in-business-ownership-2026?utm_source=facebook&utm_medium=social&utm_campaign=blog_analysis\n#ATF #Law #2A #SecondAmendment #DownRange #Firearms",
+     "imageUrl": "https://cdn.sanity.io/images/vbnsqnkg/production/13c62000f5b23f950a93386c9232a1ee148da3e6-2400x1600.jpg",
+     "docId": "NH0mi8VnECvfh75e6OOrhO"
     }
    ],
    "dryRun": true
@@ -56,11 +24,27 @@
    "results": [
     {
      "platform": "instagram",
-     "title": "Gun Shops in California Must Record Customer Interactions Around the Clock",
+     "title": "ATF Proposes New License Rules for Changes in Business Ownership",
      "status": "draft",
-     "content": "California gun dealers are now required to record customer interactions. \ud83c\udfa5\ud83d\udd2b\n\nUnder the new rule, licensed gun dealers in California must capture and store footage of customer interactions. The requirement applies to firearm retail sales, and dealers must also retain those recordings.\n\nThe story comes from original reporting by TTAG, and it's raising questions beyond the gun counter. Commentary is asking whether similar surveillance rules could reach other licensed businesses.\n\nFor Second Amendment supporters, this is a development to watch. A rule covering the point of sale, combined with mandatory retention, changes what a routine firearm purchase looks like in one of the most regulated states in the country. \u2696\ufe0f\n\nWhether these requirements expand is still an open question, and the discussion is just getting started.\n\n\ud83d\udcd6 Full story \u2014 link in bio",
-     "imageUrl": "https://images.pexels.com/photos/5202438/pexels-photo-5202438.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-     "docId": "FUdMLIu3Jab2sGuS5N5pME"
+     "content": "ATF just proposed a new rule on license changes for business ownership, and comments are open until March 1, 2027. \ud83d\udea8\n\nRIN 1140-AB06 was published December 1, 2026. The proposal would clarify how a change in control of a licensed business entity affects that entity's license status and renewal eligibility. That's the confirmed core. \ud83d\udccb\n\nHere's what we don't know yet. The excerpt we reviewed doesn't include the regulatory text, so we won't pretend to know the mechanics. What counts as a \"change in control\"? Does it cover only major ownership shifts? Does it terminate a license or allow continuation? What must a licensee show at renewal, and on what timeline?\n\nWhy it matters for 2A: if you hold a license through a business entity, a rule this vague makes buyouts, partner changes, and restructuring risky to plan. Renewal surprises are where compliance traps live.\n\n\ud83d\udcd6 Full story \u2014 link in bio",
+     "imageUrl": "https://cdn.sanity.io/images/vbnsqnkg/production/13c62000f5b23f950a93386c9232a1ee148da3e6-2400x1600.jpg",
+     "docId": "NH0mi8VnECvfh75e6OOsNy"
+    }
+   ],
+   "dryRun": true
+  },
+  "twitter": {
+   "ok": true,
+   "posted": 0,
+   "total": 1,
+   "results": [
+    {
+     "platform": "twitter",
+     "title": "ATF Proposes New License Rules for Changes in Business Ownership",
+     "status": "draft",
+     "content": "\ud83d\udea8 ATF just proposed new rules on what happens to a licensed business's license when control changes hands. Comments are open until March 1, 2027, but the text is still unclear on what triggers it.\n\n\ud83d\udd17 https://downrangeco.com/blog/dr-atf-proposes-new-license-rules-for-changes-in-business-ownership-2026?utm_source=twitter&utm_medium=social&utm_campaign=blog_analysis\n#ATF #Law #2A #SecondAmendment #DownRange",
+     "imageUrl": "https://cdn.sanity.io/images/vbnsqnkg/production/13c62000f5b23f950a93386c9232a1ee148da3e6-2400x1600.jpg",
+     "docId": "A6I03TGSJstvnFdLl34kEb"
     }
    ],
    "dryRun": true
