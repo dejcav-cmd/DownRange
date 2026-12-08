@@ -3,6 +3,11 @@ export const maxDuration = 300
 
 import { createClient } from '@sanity/client'
 import { POOL_CATS } from '@/lib/imagePoolConfig'
+const sanity = createClient({
+  projectId: process.env.NEXT_PUBLIC_SANITY_PROJECT_ID || 'vbnsqnkg', dataset: 'production', apiVersion: '2024-01-01',
+  useCdn: false, token: process.env.SANITY_API_TOKEN,
+})
+
 // One vision call: is this a sharp, usable photo of the topic, and what is in it (subject + search tags)?
 async function inspect(buf, ct, topic, stats) {
   const key = process.env.ANTHROPIC_API_KEY
