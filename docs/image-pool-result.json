@@ -4,70 +4,198 @@
   "done": 0,
   "failed": 0,
   "remaining": 0,
-  "ms": 311
+  "ms": 215
  },
- "carry": {
+ "legislature": {
   "ok": true,
-  "cat": "carry",
-  "before": 3,
-  "total": 3,
+  "cat": "legislature",
+  "before": 0,
+  "total": 11,
   "stats": {
-   "added": 0,
-   "exists": 140,
-   "dlFail": 0,
-   "tooSmall": 0,
-   "offTopic": 353,
-   "lowRes": 4,
-   "sample": "{\"ok\":false,\"subject\":\"Brown leather cartridge belt with loops, buckle, and rustic accessories\",\"tags\":[\"cartridge-belt\",\"ammunition\",\"leather-gear\",\"hunting\",\"shotgun-shells\",\"rustic\",\"holiday-decor\""
-  },
-  "ms": 244065
- },
- "safety": {
-  "ok": true,
-  "cat": "safety",
-  "before": 1,
-  "total": 1,
-  "stats": {
-   "added": 0,
-   "exists": 190,
-   "dlFail": 0,
-   "tooSmall": 0,
-   "offTopic": 151,
-   "lowRes": 13,
-   "sample": "{\"ok\":false,\"subject\":\"Rows of mounted steering wheels with key locks on white wall panels\",\"tags\":[\"steering wheel\",\"car keys\",\"ignition lock\",\"wall display\",\"automotive\",\"key cylinder\",\"shallow dept"
-  },
-  "ms": 240408
- },
- "industry": {
-  "ok": true,
-  "cat": "industry",
-  "before": 6,
-  "total": 6,
-  "stats": {
-   "added": 0,
-   "exists": 167,
+   "added": 11,
+   "exists": 19,
    "dlFail": 0,
    "tooSmall": 0,
    "offTopic": 171,
-   "lowRes": 13,
-   "sample": "{\"ok\":false,\"subject\":\"Western cowboy boots on retail store shelves with price tags\",\"tags\":[\"cowboy-boots\",\"footwear\",\"western-wear\",\"leather-boots\",\"retail-store\",\"shoe-display\",\"merchandise\",\"shelv"
+   "lowRes": 15,
+   "sample": "{\"ok\":true,\"subject\":\"Empty national legislative chamber with green seats and Canadian flag\",\"tags\":[\"legislature\",\"parliament\",\"ch"
   },
-  "ms": 240763
+  "ms": 242169
  },
- "training": {
+ "federal": {
   "ok": true,
-  "cat": "training",
-  "before": 10,
-  "total": 10,
+  "cat": "federal",
+  "before": 0,
+  "total": 11,
   "stats": {
-   "added": 0,
-   "exists": 143,
+   "added": 11,
+   "exists": 19,
    "dlFail": 0,
    "tooSmall": 0,
-   "offTopic": 164,
-   "lowRes": 0,
-   "sample": "{\"ok\":false,\"subject\":\"Blurred shooter's arm aiming at paper target indoors\",\""
+   "offTopic": 174,
+   "lowRes": 14,
+   "sample": "{\"ok\":true,\"subject\":\"Department of Agriculture federal building facade with carved lettering under blue sky\",\"tags\":[\"federal-building\",\"government\",\"usda\",\"agency\",\"architecture\",\"washington-dc\",\"fa"
   },
-  "ms": 241022
+  "ms": 243092
+ },
+ "documents": {
+  "ok": true,
+  "cat": "documents",
+  "before": 0,
+  "total": 16,
+  "stats": {
+   "added": 16,
+   "exists": 0,
+   "dlFail": 0,
+   "tooSmall": 0,
+   "offTopic": 52,
+   "lowRes": 0,
+   "sample": "{\"ok\":true,\"subject\":\"Hands signing a contract document at a desk with laptop\",\"tags\":[\"contract\",\"signature\",\"paperwork\",\"agreement\",\"legal\",\"desk\",\"document\",\"pen\"],\"mood\":\"bright\"}"
+  },
+  "ms": 101834
+ },
+ "rally": {
+  "ok": true,
+  "cat": "rally",
+  "before": 0,
+  "total": 8,
+  "stats": {
+   "added": 8,
+   "exists": 3,
+   "dlFail": 0,
+   "tooSmall": 0,
+   "offTopic": 171,
+   "lowRes": 3,
+   "sample": "{\"ok\":true,\"subject\":\"Crowd with flags rallying in plaza before large hotel\",\"tags\":[\"rally\",\"crowd\",\"flag\",\"demonstration\",\"podium\",\"speaker\",\"protest\",\"plaza\",\"washington\",\"hotel\"],\"mood\":\"action\"}"
+  },
+  "ms": 244155
+ },
+ "voting": {
+  "ok": true,
+  "cat": "voting",
+  "before": 0,
+  "total": 16,
+  "stats": {
+   "added": 16,
+   "exists": 0,
+   "dlFail": 0,
+   "tooSmall": 1,
+   "offTopic": 95,
+   "lowRes": 0,
+   "sample": "{\"ok\":true,\"subject\":\"Person inserting ballot marked VOTE into ballot box\",\"tags\":"
+  },
+  "ms": 158659
+ },
+ "retail": {
+  "ok": true,
+  "cat": "retail",
+  "before": 0,
+  "total": 16,
+  "stats": {
+   "added": 16,
+   "exists": 0,
+   "dlFail": 0,
+   "tooSmall": 1,
+   "offTopic": 115,
+   "lowRes": 13,
+   "sample": "{\"ok\":true,\"subject\":\"Red sale price tags arranged diagonally on a red background\",\"tags\":[\"sale\",\"price-tags\",\"shopping\",\"discount\",\"retail\",\"store\",\"promotion\",\"bargain\"],\"mood\":\"bright\"}"
+  },
+  "ms": 187710
+ },
+ "outdoors": {
+  "ok": true,
+  "cat": "outdoors",
+  "before": 0,
+  "total": 18,
+  "stats": {
+   "added": 18,
+   "exists": 0,
+   "dlFail": 0,
+   "tooSmall": 2,
+   "offTopic": 4,
+   "lowRes": 2,
+   "sample": "{\"ok\":true,\"subject\":\"Hazy dawn view of forested mountain valley with hillside town\",\"tags\":[\"mountains\",\"forest\",\"sunrise\",\"wilderness\",\"valley\",\"hills\",\"landscape\",\"dawn\"],\"mood\":\"bright\"}"
+  },
+  "ms": 37872
+ },
+ "security": {
+  "ok": true,
+  "cat": "security",
+  "before": 0,
+  "total": 16,
+  "stats": {
+   "added": 16,
+   "exists": 0,
+   "dlFail": 0,
+   "tooSmall": 0,
+   "offTopic": 20,
+   "lowRes": 5,
+   "sample": "{\"ok\":true,\"subject\":\"Keys hanging from a white lock on a wooden door\",\"tags\":[\"door-lock\",\"home-security\",\"house-keys\",\"wooden-door\",\"key-ring\",\"residential\",\"front-door\",\"lock-and-key\"],\"mood\":\"seri"
+  },
+  "ms": 57068
+ },
+ "family": {
+  "ok": true,
+  "cat": "family",
+  "before": 0,
+  "total": 1,
+  "stats": {
+   "added": 1,
+   "exists": 48,
+   "dlFail": 0,
+   "tooSmall": 0,
+   "offTopic": 159,
+   "lowRes": 0,
+   "sample": "{\"ok\":false,\"subject\":\"Woman drawing recurve bow at indoor archery range\",\"tags\":[\"archery\",\"recurve-bow\",\"indoor-range\",\"bow-and-arrow\",\"womens-sports\",\"target-sport\",\"archer\",\"practice\"],\"mood\":\"act"
+  },
+  "ms": 243876
+ },
+ "competition": {
+  "ok": true,
+  "cat": "competition",
+  "before": 0,
+  "total": 0,
+  "stats": {
+   "added": 0,
+   "exists": 107,
+   "dlFail": 3,
+   "tooSmall": 0,
+   "offTopic": 135,
+   "lowRes": 1,
+   "sample": "{\"ok\":false,\"subject\":\"Archer drawing bow at outdoor archery range with targets\",\"tags\":[\"archery\",\"bow-and-arrow\",\"archery-range\",\"target-shooting\",\"recurve-bow\",\"outdoor-sports\",\"competition\",\"arche"
+  },
+  "ms": 241030
+ },
+ "veterans": {
+  "ok": true,
+  "cat": "veterans",
+  "before": 0,
+  "total": 17,
+  "stats": {
+   "added": 17,
+   "exists": 1,
+   "dlFail": 2,
+   "tooSmall": 0,
+   "offTopic": 20,
+   "lowRes": 2,
+   "sample": "{\"ok\":false,\"subject\":\"American fl"
+  },
+  "ms": 87942
+ },
+ "enforcement": {
+  "ok": true,
+  "cat": "enforcement",
+  "before": 0,
+  "total": 7,
+  "stats": {
+   "added": 7,
+   "exists": 0,
+   "dlFail": 0,
+   "tooSmall": 0,
+   "offTopic": 175,
+   "lowRes": 3,
+   "sample": "{\"ok\":false,\"subject\":\"Uniformed loss prevention officer with badge, torso close-up\",\"tags\":[\"security-guard\",\"loss-prevention\",\"uniform\",\"badge\",\"private-security\",\"retail-security\",\"navy-uniform\",\"c"
+  },
+  "ms": 243967
  }
 }
