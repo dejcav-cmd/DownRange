@@ -314,14 +314,16 @@ ${brief}
 
 ${instructions}
 
-CHARACTER BUDGET: write ${floor}-${bodyBudget} characters (emoji count as 2). Fill it with substance: the concrete facts from the article, then why it matters. Finish on a complete sentence.
+${article.hot ? 'STRICT FACTS: this is a news story reported by another outlet. Use ONLY facts, numbers and names that appear in the ARTICLE TEXT above. Do not add details, figures, motives or consequences that are not there. Use neutral verbs that match the text (do not upgrade "requires" to "forces"). Never say "breaking" unless the text does.\n' : ''}CHARACTER BUDGET: write ${floor}-${bodyBudget} characters (emoji count as 2). Fill it with substance: the concrete facts from the article, then why it matters. Finish on a complete sentence.
 Write the post body now. Return ONLY the post text. No quotes, no preamble, no "Here's a post:".`,
     useCase: 'social',
     maxTokens: platform === 'facebook' || platform === 'instagram' ? 500 : 300,
   })
   // Never publish model meta-talk: a reply that talks about its own inputs or limits is not a post.
   const META = /\b(i don'?t have|i do not have|i can'?t|i cannot|i'?m unable|i am unable|my context|in my context|without the (specific|full)|you can verify|before posting|here'?s what i|here is what i|as an ai|the article'?s body|not provided|i would be guessing|i'?d be guessing|let me know)\b/i
-  const okCopy = (t) => typeof t === 'string' && t.trim().length >= 60 && !META.test(t) && !/^(here|sure|certainly|i )/i.test(t.trim())
+  const srcFacts = (String(article.title || '') + ' ' + String(article.summary || article.excerpt || '') + ' ' + String(article.bodyText || '').replace(/<[^>]+>/g, ' ')).toLowerCase()
+  const numsOk = (t) => !article.hot || (String(t).match(/\d[\d,.]*\d|\d/g) || []).every(n => srcFacts.includes(n.toLowerCase()))
+  const okCopy = (t) => typeof t === 'string' && t.trim().length >= 60 && !META.test(t) && !/^(here|sure|certainly|i )/i.test(t.trim()) && numsOk(t)
   let raw = customCopy
   if (!raw) {
     for (let i = 0; i < 2 && !raw; i++) {
@@ -733,6 +735,9 @@ async function dispatch(platform, content, imageUrl, category, hashtags, article
 }
 
 // ── Article + Blog fetcher ────────────────────────────────────────────────────
+const HOT_MIN_URGENCY = 3
+const HOT_PER_DAY = 3
+
 async function fetchCandidates(minUrgency = 5, limit = 20) {
   const today = new Date(); today.setHours(0,0,0,0)
   // Hard freshness cutoff — nothing older than this is ever eligible for
@@ -761,6 +766,16 @@ async function fetchCandidates(minUrgency = 5, limit = 20) {
     }`, { cutoff }
   ).catch(() => [])
 
+  // Hot news briefs: fresh, urgent, real image. Only DownRange's own brief text is used as the source of facts.
+  const hotCutoff = new Date(Date.now() - 24 * 3600 * 1000).toISOString()
+  const hotRaw = await sanity.fetch(
+    `*[_type == "newsArticle" && daily != true && approved == true && format == "brief" && category in ["breaking","law","news"] && defined(slug.current) && defined(publishedAt) && publishedAt > $hotCutoff && urgencyScore >= $minHot && (defined(heroImage.asset) || imageUrl match "*cdn.sanity.io*")] | order(urgencyScore desc, publishedAt desc)[0...12]{
+      _id, "type":"news", title, summary, excerpt, category, urgencyScore, publishedAt, source,
+      "slug": slug.current, "imageUrl": coalesce(heroImage.asset->url, imageUrl), tags, "bodyText": body
+    }`, { hotCutoff, minHot: HOT_MIN_URGENCY }
+  ).catch(() => [])
+  const hot = (hotRaw || []).map(a => ({ ...a, hot: true }))
+
   // Blog posts (published only)
   const blogs = await sanity.fetch(
     `*[_type == "blogPost" && status == "published" && defined(slug.current) && defined(publishedAt) && publishedAt > $cutoff && !defined(socialScheduleAt)] | order(publishedAt desc)[0...10]{
@@ -779,6 +794,8 @@ async function fetchCandidates(minUrgency = 5, limit = 20) {
     .sort((a, b) => new Date(b.publishedAt) - new Date(a.publishedAt))
 
   const filtered = merged.filter(a => (a.urgencyScore ?? 5) >= minUrgency)
+  // Analysis and Daily keep priority; hot news briefs follow (urgency, then recency).
+  if (hot.length) return [...(filtered.length ? filtered : merged.slice(0, 10)), ...hot]
   // Fallback if urgency filter removes everything: use the freshest available
   // regardless of urgency, but NEVER relax the freshness cutoff itself.
   return filtered.length ? filtered : merged.slice(0, 10)
@@ -791,13 +808,13 @@ export async function runSocialAgent({ platform, count = 2, dryRun = false, forc
 
   let articles
   if (forceArticleId) {
-    const a = await sanity.fetch(`*[(_type == "newsArticle" || _type == "blogPost") && _id == $id][0]{_id, _type, title,summary,excerpt,category,urgencyScore,"slug":slug.current,imageUrl,tags,socialCopy,"bodyText":body}`, { id: forceArticleId })
+    const a = await sanity.fetch(`*[(_type == "newsArticle" || _type == "blogPost") && _id == $id][0]{_id, _type, title,summary,excerpt,category,urgencyScore,"slug":slug.current,imageUrl,tags,socialCopy,daily,"bodyText":body}`, { id: forceArticleId })
     // Normalize _type to the 'blog'/'news' string used everywhere else in this
     // file (fetchCandidates aliases it the same way) — using the raw _type
     // value here ("blogPost") instead of 'blog' made generateCopy's
     // `contentType === 'blog'` check always fail for forced blog posts,
     // silently building a /news/<slug> URL instead of /blog/<slug> (404).
-    articles = a ? [{ ...a, type: a._type === 'blogPost' ? 'blog' : 'news' }] : []
+    articles = a ? [{ ...a, type: a._type === 'blogPost' ? 'blog' : 'news', hot: a._type === 'newsArticle' && !a.daily }] : []
   } else {
     const pool = await fetchCandidates(minUrgency)
     // Filter out articles already posted to THIS platform
@@ -813,7 +830,12 @@ export async function runSocialAgent({ platform, count = 2, dryRun = false, forc
       typeof a.slug === 'string' &&
       !a.slug.match(/^(news|blog)-[a-f0-9]{20,}$/)
     )
-    const fresh = validPool.filter(a => !postedPairs.has(a.slug))
+    let fresh = validPool.filter(a => !postedPairs.has(a.slug))
+    // Hot news is capped per platform per day
+    const dayStart = new Date(); dayStart.setUTCHours(8, 0, 0, 0); if (dayStart > new Date()) dayStart.setUTCDate(dayStart.getUTCDate() - 1)
+    const hotToday = await sanity.fetch(`count(*[_type == "socialPost" && platform == $p && hot == true && status == "posted" && postedAt > $s])`, { p: platform, s: dayStart.toISOString() }).catch(() => HOT_PER_DAY)
+    let hotLeft = Math.max(0, HOT_PER_DAY - (hotToday || 0))
+    fresh = fresh.filter(a => !a.hot || hotLeft-- > 0)
     articles = fresh.length ? fresh.slice(0, count) : []
   }
 
@@ -833,7 +855,7 @@ export async function runSocialAgent({ platform, count = 2, dryRun = false, forc
         status: dryRun ? 'draft' : 'scheduled',
         content, articleSlug: article.slug, articleTitle: article.title,
         urgencyScore: article.urgencyScore, category: article.category,
-        mediaUrl: imageUrl, scheduledAt: new Date().toISOString(), autoGenerated: true,
+        hot: !!article.hot, mediaUrl: imageUrl, scheduledAt: new Date().toISOString(), autoGenerated: true,
       })
 
       if (dryRun) {
