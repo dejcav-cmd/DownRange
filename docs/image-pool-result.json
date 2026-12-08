@@ -1,114 +1,25 @@
 {
  "tag0": {
   "ok": true,
-  "done": 60,
-  "failed": 0,
-  "remaining": 148,
-  "ms": 47304
- },
- "tag1": {
-  "ok": true,
-  "done": 60,
-  "failed": 0,
-  "remaining": 88,
-  "ms": 42792
- },
- "tag2": {
-  "ok": true,
-  "done": 60,
-  "failed": 0,
-  "remaining": 28,
-  "ms": 41964
- },
- "tag3": {
-  "ok": true,
-  "done": 28,
+  "done": 0,
   "failed": 0,
   "remaining": 0,
-  "ms": 22657
- },
- "handguns": {
-  "raw": ""
- },
- "rifles": {
-  "raw": ""
- },
- "shotguns": {
-  "raw": ""
- },
- "ammo": {
-  "raw": ""
- },
- "optics": {
-  "raw": ""
- },
- "range": {
-  "raw": ""
- },
- "hunting": {
-  "raw": ""
+  "ms": 213
  },
  "carry": {
-  "raw": ""
- },
- "safety": {
-  "raw": ""
- },
- "courts": {
-  "raw": ""
- },
- "government": {
-  "raw": ""
- },
- "constitution": {
-  "raw": ""
- },
- "training": {
-  "raw": ""
- },
- "industry": {
-  "raw": ""
- },
- "history": {
-  "raw": ""
- },
- "gear": {
-  "raw": ""
- },
- "legislature": {
-  "raw": ""
- },
- "federal": {
-  "raw": ""
- },
- "documents": {
-  "raw": ""
- },
- "rally": {
-  "raw": ""
- },
- "voting": {
-  "raw": ""
- },
- "retail": {
-  "raw": ""
- },
- "outdoors": {
-  "raw": ""
- },
- "security": {
-  "raw": ""
- },
- "family": {
-  "raw": ""
- },
- "competition": {
-  "raw": ""
- },
- "veterans": {
-  "raw": ""
- },
- "enforcement": {
-  "raw": ""
+  "ok": true,
+  "cat": "carry",
+  "before": 2,
+  "total": 3,
+  "stats": {
+   "added": 1,
+   "exists": 62,
+   "dlFail": 0,
+   "tooSmall": 0,
+   "offTopic": 196,
+   "lowRes": 2,
+   "sample": "{\"ok\":false,\"subject\":\"Brown leather cartridge belt with loops, buckle, and rustic accessories\",\"tags\":[\"cartridge-belt\",\"ammunition\",\"leather-gear\",\"hunting\",\"shotgun-shells\",\"rustic\",\"holiday-decor\""
+  },
+  "ms": 242918
  }
 }
