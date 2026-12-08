@@ -1,146 +1,114 @@
 {
- "courts": {
+ "tag0": {
   "ok": true,
-  "cat": "courts",
-  "before": 0,
-  "total": 17,
-  "stats": {
-   "added": 17,
-   "exists": 2,
-   "dlFail": 0,
-   "tooSmall": 0,
-   "offTopic": 65,
-   "lowRes": 19,
-   "sample": "{\"model\":\"claude-haiku-5-5\",\"id\":\"msg_011ChoFqtucweao43Xhss9r9\",\"type\":\"message\",\"role\":\"assistant\",\"content\":[{\"type\":\"thinking\",\"thinking\":\"\",\"signature\":\"CAQS9AgKEAgUGAI4AUIIdGhpbmtpbmcSDJVTBFhQxQP4vNr9ORoMKNBFGjVM0ZQ"
-  },
-  "ms": 77511
+  "done": 60,
+  "failed": 0,
+  "remaining": 148,
+  "ms": 47304
  },
- "government": {
+ "tag1": {
   "ok": true,
-  "cat": "government",
-  "before": 9,
-  "total": 23,
-  "stats": {
-   "added": 14,
-   "exists": 1,
-   "dlFail": 0,
-   "tooSmall": 0,
-   "offTopic": 1,
-   "lowRes": 5,
-   "sample": "{\"model\":\"claude-haiku-5-5\",\"id\":\"msg_011ChoFwZawBXoWD8F5RhqPd\",\"type\":\"message\",\"role\":\"assistant\",\"content\":[{\"type\":\"thinking\",\"thinking\":\"\",\"signature\":\"CAQS1gYKEAgUGAI4AUIIdGhpbmtpbmcSDD1VNKOcj4VEJ+Jf2hoMPjE2cIaRBLK"
-  },
-  "ms": 20993
+  "done": 60,
+  "failed": 0,
+  "remaining": 88,
+  "ms": 42792
  },
- "constitution": {
+ "tag2": {
   "ok": true,
-  "cat": "constitution",
-  "before": 0,
-  "total": 14,
-  "stats": {
-   "added": 14,
-   "exists": 7,
-   "dlFail": 0,
-   "tooSmall": 0,
-   "offTopic": 31,
-   "lowRes": 1,
-   "sample": "{\"model\":\"claude-haiku-5-5\",\"id\":\"msg_011ChoFyB7dchEnw54ooGRhv\",\"type\":\"message\",\"role\":\"assistant\",\"content\":[{\"type\":\"thinking\",\"thinking\":\"\",\"signature\":\"CAQStQgKEAgUGAI4AUIIdGhpbmtpbmcSDGq7cBUMSG8nofvpVhoMAMpwuuWi6W6"
-  },
-  "ms": 56656
+  "done": 60,
+  "failed": 0,
+  "remaining": 28,
+  "ms": 41964
+ },
+ "tag3": {
+  "ok": true,
+  "done": 28,
+  "failed": 0,
+  "remaining": 0,
+  "ms": 22657
+ },
+ "handguns": {
+  "raw": ""
+ },
+ "rifles": {
+  "raw": ""
+ },
+ "shotguns": {
+  "raw": ""
+ },
+ "ammo": {
+  "raw": ""
+ },
+ "optics": {
+  "raw": ""
+ },
+ "range": {
+  "raw": ""
+ },
+ "hunting": {
+  "raw": ""
  },
  "carry": {
-  "ok": true,
-  "cat": "carry",
-  "before": 1,
-  "total": 2,
-  "stats": {
-   "added": 1,
-   "exists": 92,
-   "dlFail": 0,
-   "tooSmall": 0,
-   "offTopic": 225,
-   "lowRes": 2,
-   "sample": "{\"model\":\"claude-haiku-5-5\",\"id\":\"msg_011ChoG3N35HxV7MdpEuwSGA\",\"type\":\"message\",\"role\":\"assistant\",\"content\":[{\"type\":\"thinking\",\"thinking\":\"\",\"signature\":\"CAQSswgKEAgUGAI4AUIIdGhpbmtpbmcSDOlx1kcUAJuw1xcAyRoMBYA9K/gR0YP"
-  },
-  "ms": 162296
+  "raw": ""
  },
  "safety": {
-  "ok": true,
-  "cat": "safety",
-  "before": 0,
-  "total": 1,
-  "stats": {
-   "added": 1,
-   "exists": 182,
-   "dlFail": 0,
-   "tooSmall": 0,
-   "offTopic": 124,
-   "lowRes": 11,
-   "sample": "{\"model\":\"claude-haiku-5-5\",\"id\":\"msg_011ChoGFN3QfWqYEckEUyikU\",\"type\":\"message\",\"role\":\"assistant\",\"content\":[{\"type\":\"thinking\",\"thinking\":\"\",\"signature\":\"CAQS2gUKEAgUGAI4AUIIdGhpbmtpbmcSDODnr05ocPshjnNJNRoMvivm3CLxBDM"
-  },
-  "ms": 189537
+  "raw": ""
  },
- "history": {
-  "ok": true,
-  "cat": "history",
-  "before": 2,
-  "total": 16,
-  "stats": {
-   "added": 14,
-   "exists": 4,
-   "dlFail": 0,
-   "tooSmall": 0,
-   "offTopic": 30,
-   "lowRes": 0,
-   "sample": "{\"model\":\"claude-haiku-5-5\",\"id\":\"msg_011ChoGVJt3NNYFaCwfQnEng\",\"type\":\"message\",\"role\":\"assistant\",\"content\":[{\"type\":\"thinking\",\"thinking\":\"\",\"signature\":\"CAQS1woKEAgUGAI4AUIIdGhpbmtpbmcSDOb5hWVsOhwGsDFTtBoMrZlLER5GjFL"
-  },
-  "ms": 67685
+ "courts": {
+  "raw": ""
  },
- "industry": {
-  "ok": true,
-  "cat": "industry",
-  "before": 6,
-  "total": 6,
-  "stats": {
-   "added": 0,
-   "exists": 124,
-   "dlFail": 0,
-   "tooSmall": 1,
-   "offTopic": 186,
-   "lowRes": 7,
-   "sample": "{\"model\":\"claude-haiku-5-5\",\"id\":\"msg_011ChoGaHTrSkTdi9SUpZHPE\",\"type\":\"message\",\"role\":\"assistant\",\"content\":[{\"type\":\"thinking\",\"thinking\":\"\",\"signature\":\"CAQS9AYKEAgUGAI4AUIIdGhpbmtpbmcSDItXGcXIWZ9D5MyFQBoMt5LBER5aW+b"
-  },
-  "ms": 150861
+ "government": {
+  "raw": ""
+ },
+ "constitution": {
+  "raw": ""
  },
  "training": {
-  "ok": true,
-  "cat": "training",
-  "before": 5,
-  "total": 10,
-  "stats": {
-   "added": 5,
-   "exists": 170,
-   "dlFail": 0,
-   "tooSmall": 0,
-   "offTopic": 145,
-   "lowRes": 0,
-   "sample": "{\"model\":\"claude-haiku-5-5\",\"id\":\"msg_011ChoGmRMBMowSd3pvuBszd\",\"type\":\"message\",\"role\":\"assistant\",\"content\":[{\"type\":\"thinking\",\"thinking\":\"\",\"signature\":\"CAQSsQ4KEAgUGAI4AUIIdGhpbmtpbmcSDBu/3WnqwgFtnd2IchoMvNpEdPQ0RSq"
-  },
-  "ms": 161492
+  "raw": ""
+ },
+ "industry": {
+  "raw": ""
+ },
+ "history": {
+  "raw": ""
  },
  "gear": {
-  "ok": true,
-  "cat": "gear",
-  "before": 6,
-  "total": 18,
-  "stats": {
-   "added": 12,
-   "exists": 165,
-   "dlFail": 0,
-   "tooSmall": 0,
-   "offTopic": 130,
-   "lowRes": 6,
-   "sample": "{\"model\":\"claude-haiku-5-5\",\"id\":\"msg_011ChoGyNDVnBXEorKj7aYb5\",\"type\":\"message\",\"role\":\"assistant\",\"content\":[{\"type\":\"thinking\",\"thinking\":\"\",\"signature\":\"CAQS1gwKEAgUGAI4AUIIdGhpbmtpbmcSDOi0rNziYyW0FEBt4BoMMJNFJGA6GeH"
-  },
-  "ms": 200096
+  "raw": ""
+ },
+ "legislature": {
+  "raw": ""
+ },
+ "federal": {
+  "raw": ""
+ },
+ "documents": {
+  "raw": ""
+ },
+ "rally": {
+  "raw": ""
+ },
+ "voting": {
+  "raw": ""
+ },
+ "retail": {
+  "raw": ""
+ },
+ "outdoors": {
+  "raw": ""
+ },
+ "security": {
+  "raw": ""
+ },
+ "family": {
+  "raw": ""
+ },
+ "competition": {
+  "raw": ""
+ },
+ "veterans": {
+  "raw": ""
+ },
+ "enforcement": {
+  "raw": ""
  }
 }
