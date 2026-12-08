@@ -1,24 +1,5 @@
 {
- "mode": "delete+dry",
- "deleted": {
-  "ok": true,
-  "deleted": [
-   {
-    "id": "Z4wABYAx3QIe0qS0e2Nf2O",
-    "platform": "facebook",
-    "ok": false,
-    "resp": {
-     "error": {
-      "message": "Unsupported delete request. Object with ID '1142984005570525_122151370629341798' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
-      "type": "GraphMethodException",
-      "code": 100,
-      "error_subcode": 33,
-      "fbtrace_id": "Aqjwi_5UF4WO2xxtV11sGeY"
-     }
-    }
-   }
-  ]
- },
+ "mode": "dry",
  "dry": {
   "bluesky": {
    "ok": true,
@@ -27,11 +8,11 @@
    "results": [
     {
      "platform": "bluesky",
-     "title": "ATF Proposes New License Rules for Changes in Business Ownership",
+     "title": "Californians Gun Store Recording Mandate Raises Surveillance Questions",
      "status": "draft",
-     "content": "ATF proposed a rule (RIN 1140-AB06) on Dec 1, 2026 on how a change in control of a licensed business entity affects license status and renewal eligibility. Comments close March 1, 2027.\n\n\ud83d\udd17 downrangeco.com/blog/dr-atf-proposes-new-li\u2026\n#ATF #Law #2A",
-     "imageUrl": "https://cdn.sanity.io/images/vbnsqnkg/production/784ec8d3949763be97bd2b7431c103a662989688-940x627.jpg",
-     "docId": "czoIDtyTD65b6SuPnMGgjV"
+     "content": "California now requires licensed gun dealers to record customer interactions and keep that footage, and commentary is asking whether similar surveillance mandates could reach other licensed businesses.\n\n\ud83d\udd17 downrangeco.com/news/california-forces-gun-\u2026\n#California #CaliforniaLaw #2A",
+     "imageUrl": "https://images.pexels.com/photos/5202438/pexels-photo-5202438.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+     "docId": "Z4wABYAx3QIe0qS0e3ZmBA"
     }
    ],
    "dryRun": true
@@ -43,11 +24,11 @@
    "results": [
     {
      "platform": "twitter",
-     "title": "ATF Proposes New License Rules for Changes in Business Ownership",
+     "title": "Californians Gun Store Recording Mandate Raises Surveillance Questions",
      "status": "draft",
-     "content": "\ud83d\udea8 ATF just proposed new license rules for changes in business ownership (RIN 1140-AB06). The text doesn't define \"change in control\" yet, and it ties license status to renewal eligibility.\n\n\ud83d\udd17 https://downrangeco.com/blog/dr-atf-proposes-new-license-rules-for-changes-in-business-ownership-2026?utm_source=twitter&utm_medium=social&utm_campaign=blog_analysis\n#ATF #Law #2A #SecondAmendment #DownRange",
-     "imageUrl": "https://cdn.sanity.io/images/vbnsqnkg/production/784ec8d3949763be97bd2b7431c103a662989688-940x627.jpg",
-     "docId": "czoIDtyTD65b6SuPnMGiyi"
+     "content": "\ud83d\udea8 California now forces licensed gun dealers to record customer interactions and keep that footage on file. Commentators are asking whether the same surveillance mandate could reach other\u2026\n\n\ud83d\udd17 https://downrangeco.com/news/california-forces-gun-dealers-to-record-you-24-7-3aa154?utm_source=twitter&utm_medium=social&utm_campaign=news_law\n#California #CaliforniaLaw #2A #SecondAmendment #DownRange",
+     "imageUrl": "https://images.pexels.com/photos/5202438/pexels-photo-5202438.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+     "docId": "Z4wABYAx3QIe0qS0e3ZmFM"
     }
    ],
    "dryRun": true
@@ -59,11 +40,11 @@
    "results": [
     {
      "platform": "facebook",
-     "title": "ATF Proposes New License Rules for Changes in Business Ownership",
+     "title": "Californians Gun Store Recording Mandate Raises Surveillance Questions",
      "status": "draft",
-     "content": "ATF just published a proposed rule (RIN 1140-AB06) on how a change in control of a licensed business entity affects that license's status and renewal eligibility. Public comments are open until March 1, 2027, so the clock is already running. Here's the honest catch: the excerpt we reviewed doesn't include the actual regulatory text, so we can't yet say what triggers the rule, whether it covers only major ownership shifts, or what licensees must show at renewal. Our analysis is that clear definitions would help licensees plan sales, buyouts, and restructurings, while vague ones create compliance traps. The rule's purpose is stated as clarification, but broad definitions could add burdens.\n\nFull article: https://downrangeco.com/blog/dr-atf-proposes-new-license-rules-for-changes-in-business-ownership-2026?utm_source=facebook&utm_medium=social&utm_campaign=blog_analysis\n#ATF #Law #2A #SecondAmendment #DownRange #Firearms",
-     "imageUrl": "https://cdn.sanity.io/images/vbnsqnkg/production/784ec8d3949763be97bd2b7431c103a662989688-940x627.jpg",
-     "docId": "Z4wABYAx3QIe0qS0e2ROD6"
+     "content": "California now requires licensed gun dealers to record customer interactions and retain those recordings, and the rule applies to firearm retail sales. TTAG's reporting raises a bigger question: could similar surveillance mandates reach other licensed businesses? For DownRange readers, this touches on privacy protections and the Second Amendment, since a permanent record of who buys firearms, how they behave, and what they discuss at the counter creates a database that could be accessed or misused down the line. Lawful gun buyers have a reasonable interest in knowing how long their footage is kept, who can access it, and under what circumstances it can be requested.\n\nFull article: https://downrangeco.com/news/california-forces-gun-dealers-to-record-you-24-7-3aa154?utm_source=facebook&utm_medium=social&utm_campaign=news_law\n#California #CaliforniaLaw #2A #SecondAmendment #DownRange #GunDealers",
+     "imageUrl": "https://images.pexels.com/photos/5202438/pexels-photo-5202438.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+     "docId": "Z4wABYAx3QIe0qS0e3ZmYe"
     }
    ],
    "dryRun": true
@@ -75,11 +56,11 @@
    "results": [
     {
      "platform": "instagram",
-     "title": "ATF Proposes New License Rules for Changes in Business Ownership",
+     "title": "Californians Gun Store Recording Mandate Raises Surveillance Questions",
      "status": "draft",
-     "content": "ATF just put a proposed rule on the table that could change what happens to a gun license when control of a business changes. \ud83d\udea8\n\nPublished December 1, 2026 under RIN 1140-AB06, it targets licensed business entities and ties a change in control to license status and renewal eligibility. Public comments are open through March 1, 2027, so the clock is already running. \ud83d\udcdd\n\nHere's what we actually know: the rule would clarify how a change in control affects that entity's license. That's the confirmed substance. We haven't seen the proposed regulatory text yet, so anyone claiming exactly how it hits your local shop is guessing. \u26a0\ufe0f\n\nThe open questions matter most. What counts as a change in control? Does it reach only major ownership shifts? Does a license get continued, terminated, or something in between? What must a licensee prove at renewal, and when?\n\n\ud83d\udcd6 Full story \u2014 link in bio",
-     "imageUrl": "https://cdn.sanity.io/images/vbnsqnkg/production/784ec8d3949763be97bd2b7431c103a662989688-940x627.jpg",
-     "docId": "czoIDtyTD65b6SuPnMGqg0"
+     "content": "California just made licensed gun dealers record their customers.\n\nUnder the new rule, every firearm sale at a licensed California dealer must be captured on video, and those recordings have to be stored. The requirement covers retail firearm sales, meaning the people buying are on camera from the counter to the checkout.\n\nWhy it matters for 2A folks: a mandatory surveillance archive of lawful transactions raises real privacy questions. Who can access that footage, how long it's kept, and under what conditions law enforcement can pull it are all questions gun owners should be asking.\n\nCommentary is already asking the bigger question: if dealers can be required to record and retain customer interactions, could other licensed businesses face the same mandate? That's a precedent worth watching, not just in California but in every state weighing similar rules.\n\n\ud83d\udcd6 Full story \u2014 link in bio",
+     "imageUrl": "https://images.pexels.com/photos/5202438/pexels-photo-5202438.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+     "docId": "czoIDtyTD65b6SuPnPIT5z"
     }
    ],
    "dryRun": true
