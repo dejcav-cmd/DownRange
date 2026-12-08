@@ -546,15 +546,18 @@ async function postInstagram(content, imageUrl, category, hashtags) {
   // Instagram. Skip the post instead: a skipped post is retried next run
   // once a usable image exists; a fake image posted is permanent.
   const dims = imageUrl.match(/-(\d+)x(\d+)\.\w+(?:\?.*)?$/)
+  let crop = ''
   if (dims) {
     const ratio = parseInt(dims[1], 10) / parseInt(dims[2], 10)
     if (ratio < 0.8 || ratio > 1.91) {
-      return { ok: false, error: `Image aspect ratio ${ratio.toFixed(2)} outside Instagram's 0.8–1.91 range.` }
+      // Sanity CDN can crop on the fly: centre-crop to the nearest allowed ratio instead of skipping the post
+      crop = ratio > 1.91 ? '&w=1080&h=565&fit=crop' : '&w=1080&h=1350&fit=crop'
+      if (!/cdn\.sanity\.io\/images\//.test(imageUrl)) return { ok: false, error: `Image aspect ratio ${ratio.toFixed(2)} outside Instagram's 0.8-1.91 range.` }
     }
   }
   // Sanity CDN: ask for a normalized 1080px JPEG (Instagram stalls on some originals)
   const safeImageUrl = /cdn\.sanity\.io\/images\//.test(imageUrl) && !imageUrl.includes('?')
-    ? `${imageUrl}?w=1080&fm=jpg&q=85` : imageUrl
+    ? (crop ? `${imageUrl}?fm=jpg&q=85${crop}` : `${imageUrl}?w=1080&fm=jpg&q=85`) : imageUrl
 
   const createRes = await fetch(`https://graph.facebook.com/v20.0/${igUserId}/media`, {
     method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
