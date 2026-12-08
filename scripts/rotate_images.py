@@ -47,8 +47,7 @@ for d in docs:
 seen=set(); recent=[]; ms=[]; changed=0
 for d in docs:  # newest first
     h=hsh(d)
-    keep = h is not None and cnt[h]==1 and h not in recent[-14:]
-    if h is not None and cnt[h]>1 and h not in seen and h not in recent[-14:] and h not in poolassets: keep=True   # keep one (newest) holder of a shared outlet-era image
+    keep = h is not None and h in poolassets and h not in recent[-14:]
     if h: seen.add(h)
     if keep: recent.append(h); continue
     # choose pool image
