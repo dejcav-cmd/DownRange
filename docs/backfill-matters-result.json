@@ -1,0 +1,37 @@
+[
+ {
+  "remainingBefore": 168,
+  "ok": 18,
+  "skipped": 7
+ },
+ {
+  "remainingBefore": 143,
+  "ok": 17,
+  "skipped": 8
+ },
+ {
+  "remainingBefore": 118,
+  "ok": 19,
+  "skipped": 6
+ },
+ {
+  "remainingBefore": 93,
+  "ok": 16,
+  "skipped": 9
+ },
+ {
+  "remainingBefore": 68,
+  "ok": 19,
+  "skipped": 6
+ },
+ {
+  "remainingBefore": 43,
+  "ok": 15,
+  "skipped": 10
+ },
+ {
+  "remainingBefore": 18,
+  "ok": 15,
+  "skipped": 3
+ }
+]
