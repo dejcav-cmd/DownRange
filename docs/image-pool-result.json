@@ -4,22 +4,70 @@
   "done": 0,
   "failed": 0,
   "remaining": 0,
-  "ms": 213
+  "ms": 311
  },
  "carry": {
   "ok": true,
   "cat": "carry",
-  "before": 2,
+  "before": 3,
   "total": 3,
   "stats": {
-   "added": 1,
-   "exists": 62,
+   "added": 0,
+   "exists": 140,
    "dlFail": 0,
    "tooSmall": 0,
-   "offTopic": 196,
-   "lowRes": 2,
+   "offTopic": 353,
+   "lowRes": 4,
    "sample": "{\"ok\":false,\"subject\":\"Brown leather cartridge belt with loops, buckle, and rustic accessories\",\"tags\":[\"cartridge-belt\",\"ammunition\",\"leather-gear\",\"hunting\",\"shotgun-shells\",\"rustic\",\"holiday-decor\""
   },
-  "ms": 242918
+  "ms": 244065
+ },
+ "safety": {
+  "ok": true,
+  "cat": "safety",
+  "before": 1,
+  "total": 1,
+  "stats": {
+   "added": 0,
+   "exists": 190,
+   "dlFail": 0,
+   "tooSmall": 0,
+   "offTopic": 151,
+   "lowRes": 13,
+   "sample": "{\"ok\":false,\"subject\":\"Rows of mounted steering wheels with key locks on white wall panels\",\"tags\":[\"steering wheel\",\"car keys\",\"ignition lock\",\"wall display\",\"automotive\",\"key cylinder\",\"shallow dept"
+  },
+  "ms": 240408
+ },
+ "industry": {
+  "ok": true,
+  "cat": "industry",
+  "before": 6,
+  "total": 6,
+  "stats": {
+   "added": 0,
+   "exists": 167,
+   "dlFail": 0,
+   "tooSmall": 0,
+   "offTopic": 171,
+   "lowRes": 13,
+   "sample": "{\"ok\":false,\"subject\":\"Western cowboy boots on retail store shelves with price tags\",\"tags\":[\"cowboy-boots\",\"footwear\",\"western-wear\",\"leather-boots\",\"retail-store\",\"shoe-display\",\"merchandise\",\"shelv"
+  },
+  "ms": 240763
+ },
+ "training": {
+  "ok": true,
+  "cat": "training",
+  "before": 10,
+  "total": 10,
+  "stats": {
+   "added": 0,
+   "exists": 143,
+   "dlFail": 0,
+   "tooSmall": 0,
+   "offTopic": 164,
+   "lowRes": 0,
+   "sample": "{\"ok\":false,\"subject\":\"Blurred shooter's arm aiming at paper target indoors\",\""
+  },
+  "ms": 241022
  }
 }
