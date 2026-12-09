@@ -229,7 +229,7 @@ export async function GET(req) {
     }
 
     const used = await recentlyUsed()
-    const cands = [...(await federalRegister()), ...(await legislationCandidates())].filter(c => !used.refs.has(c.id))
+    const cands = [...(await federalRegister()), ...(await legislationCandidates())].filter(c => c.url && !used.refs.has(c.id))
     if (!cands.length) throw new Error('no primary-source candidates today')
     let cand = null, why = '', packet = null
     let pool = cands
