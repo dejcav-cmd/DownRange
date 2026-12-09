@@ -203,10 +203,10 @@ Start directly with the first section h2 or a strong opening paragraph.`
   // too short, retry once with an explicit correction before giving up. This
   // is worth the extra call — a bad article going live under the DownRange name is a
   // worse outcome than one skipped run.
-  for (let attempt = 1; attempt <= 2; attempt++) {
+  for (let attempt = 1; attempt <= 3; attempt++) {
     const prompt = attempt === 1
       ? userPrompt
-      : userPrompt + `\n\nIMPORTANT: A previous draft used corporate-sounding filler language. Avoid every banned phrase listed in your instructions — write plainer, more direct sentences.`
+      : userPrompt + `\n\nIMPORTANT: Output raw HTML only (no code fences). Finish the article with the closing paragraph that starts with "DownRange Bottom Line:" and end on </p>.` + `\n\nIMPORTANT: A previous draft used corporate-sounding filler language. Avoid every banned phrase listed in your instructions — write plainer, more direct sentences.`
 
     let body
     try {
@@ -216,6 +216,7 @@ Start directly with the first section h2 or a strong opening paragraph.`
       continue
     }
 
+    body = (body || '').trim().replace(/^```(?:html)?\s*/i, '').replace(/\s*```\s*$/, '').trim()
     const plainWords = (body || '').replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length
     const banned = findBannedPhrase(body)
 
