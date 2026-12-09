@@ -1,0 +1,376 @@
+[
+ {
+  "job": "nfa-wait-times",
+  "hoursAgo": 44.7,
+  "last": "success",
+  "fail_last12": 4,
+  "runs7d": 7,
+  "errs": {
+   "Live ATF scrape failed \u2014 served hardcoded fallback baseline instead of fresh data": 4
+  }
+ },
+ {
+  "job": "freshness-watchdog",
+  "hoursAgo": 11.7,
+  "last": "success",
+  "fail_last12": 4,
+  "runs7d": 9,
+  "errs": {
+   "": 2,
+   "unable to parse entire expression": 2
+  }
+ },
+ {
+  "job": "daily-article",
+  "hoursAgo": 0.3,
+  "last": "success",
+  "fail_last12": 4,
+  "runs7d": 11,
+  "errs": {
+   "no primary-source candidates today": 1,
+   "source packet too thin: HB1133: Remove an enhanced permit as a condition of carrying a concealed pistol while ": 1,
+   "Unterminated string in JSON at position 333 (line 1 column 334)": 2
+  }
+ },
+ {
+  "job": "blog-writer",
+  "hoursAgo": 1.7,
+  "last": "failed",
+  "fail_last12": 3,
+  "runs7d": 6,
+  "errs": {
+   "Failed to produce a publishable article for topic \"suppressors and NFA after the One Big Beautiful Bill tax el": 2,
+   "Failed to produce a publishable article for topic \"ATF Proposes Rule on License Status After Business Control ": 1
+  }
+ },
+ {
+  "job": "quality-rewrite",
+  "hoursAgo": 32.4,
+  "last": "failed",
+  "fail_last12": 1,
+  "runs7d": 82,
+  "errs": {
+   "Scanned 75 \u00b7 full-rewrite 0/3 \u00b7 title-only 0/0 \u00b7 skipped 72 \u00b7 failed 3 \u00b7 remaining 0": 1
+  }
+ },
+ {
+  "job": "monthly-cleanup",
+  "hoursAgo": 185.4,
+  "last": "success",
+  "fail_last12": 0,
+  "runs7d": 1,
+  "errs": {}
+ },
+ {
+  "job": "ffl-sync",
+  "hoursAgo": 141.5,
+  "last": "success",
+  "fail_last12": 0,
+  "runs7d": 1,
+  "errs": {}
+ },
+ {
+  "job": "bible-update",
+  "hoursAgo": 67.7,
+  "last": "success",
+  "fail_last12": 0,
+  "runs7d": 1,
+  "errs": {}
+ },
+ {
+  "job": "state",
+  "hoursAgo": 66.7,
+  "last": "success",
+  "fail_last12": 0,
+  "runs7d": 1,
+  "errs": {}
+ },
+ {
+  "job": "carry-insurance",
+  "hoursAgo": 44.7,
+  "last": "success",
+  "fail_last12": 0,
+  "runs7d": 1,
+  "errs": {}
+ },
+ {
+  "job": "legal-radar-weekly",
+  "hoursAgo": 44.1,
+  "last": "success",
+  "fail_last12": 0,
+  "runs7d": 1,
+  "errs": {}
+ },
+ {
+  "job": "sitemap-health",
+  "hoursAgo": 42.7,
+  "last": "success",
+  "fail_last12": 0,
+  "runs7d": 1,
+  "errs": {}
+ },
+ {
+  "job": "outdoors",
+  "hoursAgo": 41.6,
+  "last": "success",
+  "fail_last12": 0,
+  "runs7d": 1,
+  "errs": {}
+ },
+ {
+  "job": "press-releases",
+  "hoursAgo": 37.9,
+  "last": "success",
+  "fail_last12": 0,
+  "runs7d": 7,
+  "errs": {}
+ },
+ {
+  "job": "fix-placeholder-images",
+  "hoursAgo": 34.7,
+  "last": "success",
+  "fail_last12": 0,
+  "runs7d": 41,
+  "errs": {}
+ },
+ {
+  "job": "fetch-images",
+  "hoursAgo": 32.4,
+  "last": "success",
+  "fail_last12": 0,
+  "runs7d": 82,
+  "errs": {}
+ },
+ {
+  "job": "reddit-deals",
+  "hoursAgo": 31.7,
+  "last": "success",
+  "fail_last12": 0,
+  "runs7d": 108,
+  "errs": {}
+ },
+ {
+  "job": "press-social",
+  "hoursAgo": 31.2,
+  "last": "success",
+  "fail_last12": 0,
+  "runs7d": 54,
+  "errs": {}
+ },
+ {
+  "job": "enrich-state-pages",
+  "hoursAgo": 23.2,
+  "last": "success",
+  "fail_last12": 0,
+  "runs7d": 8,
+  "errs": {}
+ },
+ {
+  "job": "fix-slugs",
+  "hoursAgo": 22.2,
+  "last": "success",
+  "fail_last12": 0,
+  "runs7d": 8,
+  "errs": {}
+ },
+ {
+  "job": "legal-radar",
+  "hoursAgo": 20.4,
+  "last": "success",
+  "fail_last12": 0,
+  "runs7d": 8,
+  "errs": {}
+ },
+ {
+  "job": "site_health",
+  "hoursAgo": 18.7,
+  "last": "success",
+  "fail_last12": 0,
+  "runs7d": 8,
+  "errs": {}
+ },
+ {
+  "job": "backup",
+  "hoursAgo": 16.7,
+  "last": "success",
+  "fail_last12": 0,
+  "runs7d": 8,
+  "errs": {}
+ },
+ {
+  "job": "social-reddit",
+  "hoursAgo": 14.7,
+  "last": "success",
+  "fail_last12": 0,
+  "runs7d": 8,
+  "errs": {}
+ },
+ {
+  "job": "social-bluesky",
+  "hoursAgo": 13.7,
+  "last": "success",
+  "fail_last12": 0,
+  "runs7d": 8,
+  "errs": {}
+ },
+ {
+  "job": "blog-twitter-promo",
+  "hoursAgo": 11.7,
+  "last": "success",
+  "fail_last12": 0,
+  "runs7d": 3,
+  "errs": {}
+ },
+ {
+  "job": "giveaways",
+  "hoursAgo": 6.7,
+  "last": "success",
+  "fail_last12": 0,
+  "runs7d": 24,
+  "errs": {}
+ },
+ {
+  "job": "social-twitter",
+  "hoursAgo": 4.7,
+  "last": "success",
+  "fail_last12": 0,
+  "runs7d": 32,
+  "errs": {}
+ },
+ {
+  "job": "social-threads",
+  "hoursAgo": 3.7,
+  "last": "success",
+  "fail_last12": 0,
+  "runs7d": 32,
+  "errs": {}
+ },
+ {
+  "job": "laws",
+  "hoursAgo": 2.7,
+  "last": "success",
+  "fail_last12": 0,
+  "runs7d": 17,
+  "errs": {}
+ },
+ {
+  "job": "nra-law-sync",
+  "hoursAgo": 2.7,
+  "last": "success",
+  "fail_last12": 0,
+  "runs7d": 4,
+  "errs": {}
+ },
+ {
+  "job": "video",
+  "hoursAgo": 2.7,
+  "last": "success",
+  "fail_last12": 0,
+  "runs7d": 49,
+  "errs": {}
+ },
+ {
+  "job": "goa",
+  "hoursAgo": 2.6,
+  "last": "success",
+  "fail_last12": 0,
+  "runs7d": 3,
+  "errs": {}
+ },
+ {
+  "job": "nra-law-sync-enhanced",
+  "hoursAgo": 2.5,
+  "last": "success",
+  "fail_last12": 0,
+  "runs7d": 4,
+  "errs": {}
+ },
+ {
+  "job": "reciprocity-sync",
+  "hoursAgo": 2.2,
+  "last": "success",
+  "fail_last12": 0,
+  "runs7d": 1,
+  "errs": {}
+ },
+ {
+  "job": "state-laws-sync",
+  "hoursAgo": 1.8,
+  "last": "success",
+  "fail_last12": 0,
+  "runs7d": 1,
+  "errs": {}
+ },
+ {
+  "job": "social-facebook",
+  "hoursAgo": 1.7,
+  "last": "success",
+  "fail_last12": 0,
+  "runs7d": 41,
+  "errs": {}
+ },
+ {
+  "job": "social-instagram",
+  "hoursAgo": 1.4,
+  "last": "success",
+  "fail_last12": 0,
+  "runs7d": 41,
+  "errs": {}
+ },
+ {
+  "job": "news",
+  "hoursAgo": 0.7,
+  "last": "success",
+  "fail_last12": 0,
+  "runs7d": 98,
+  "errs": {}
+ },
+ {
+  "job": "cron-health",
+  "hoursAgo": 0.7,
+  "last": "success",
+  "fail_last12": 0,
+  "runs7d": 105,
+  "errs": {}
+ },
+ {
+  "job": "sitemap",
+  "hoursAgo": 0.7,
+  "last": "success",
+  "fail_last12": 0,
+  "runs7d": 9,
+  "errs": {}
+ },
+ {
+  "job": "image-fix",
+  "hoursAgo": 0.5,
+  "last": "success",
+  "fail_last12": 0,
+  "runs7d": 117,
+  "errs": {}
+ },
+ {
+  "job": "gun-deals",
+  "hoursAgo": 0.2,
+  "last": "success",
+  "fail_last12": 0,
+  "runs7d": 101,
+  "errs": {}
+ },
+ {
+  "job": "social-scheduled",
+  "hoursAgo": 0.1,
+  "last": "success",
+  "fail_last12": 0,
+  "runs7d": 134,
+  "errs": {}
+ },
+ {
+  "job": "social-analytics",
+  "hoursAgo": 0.1,
+  "last": "success",
+  "fail_last12": 0,
+  "runs7d": 98,
+  "errs": {}
+ }
+]
