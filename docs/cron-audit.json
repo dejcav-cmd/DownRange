@@ -1,7 +1,7 @@
 [
  {
   "job": "nfa-wait-times",
-  "hoursAgo": 44.7,
+  "hoursAgo": 46.1,
   "last": "success",
   "fail_last12": 4,
   "runs7d": 7,
@@ -11,7 +11,7 @@
  },
  {
   "job": "freshness-watchdog",
-  "hoursAgo": 11.7,
+  "hoursAgo": 13.1,
   "last": "success",
   "fail_last12": 4,
   "runs7d": 9,
@@ -22,7 +22,7 @@
  },
  {
   "job": "daily-article",
-  "hoursAgo": 0.3,
+  "hoursAgo": 1.7,
   "last": "success",
   "fail_last12": 4,
   "runs7d": 11,
@@ -34,7 +34,7 @@
  },
  {
   "job": "blog-writer",
-  "hoursAgo": 1.7,
+  "hoursAgo": 3.0,
   "last": "failed",
   "fail_last12": 3,
   "runs7d": 6,
@@ -45,7 +45,7 @@
  },
  {
   "job": "quality-rewrite",
-  "hoursAgo": 32.4,
+  "hoursAgo": 33.8,
   "last": "failed",
   "fail_last12": 1,
   "runs7d": 82,
@@ -55,7 +55,7 @@
  },
  {
   "job": "monthly-cleanup",
-  "hoursAgo": 185.4,
+  "hoursAgo": 186.7,
   "last": "success",
   "fail_last12": 0,
   "runs7d": 1,
@@ -63,7 +63,7 @@
  },
  {
   "job": "ffl-sync",
-  "hoursAgo": 141.5,
+  "hoursAgo": 142.9,
   "last": "success",
   "fail_last12": 0,
   "runs7d": 1,
@@ -71,7 +71,7 @@
  },
  {
   "job": "bible-update",
-  "hoursAgo": 67.7,
+  "hoursAgo": 69.1,
   "last": "success",
   "fail_last12": 0,
   "runs7d": 1,
@@ -79,7 +79,7 @@
  },
  {
   "job": "state",
-  "hoursAgo": 66.7,
+  "hoursAgo": 68.0,
   "last": "success",
   "fail_last12": 0,
   "runs7d": 1,
@@ -87,7 +87,7 @@
  },
  {
   "job": "carry-insurance",
-  "hoursAgo": 44.7,
+  "hoursAgo": 46.1,
   "last": "success",
   "fail_last12": 0,
   "runs7d": 1,
@@ -95,7 +95,7 @@
  },
  {
   "job": "legal-radar-weekly",
-  "hoursAgo": 44.1,
+  "hoursAgo": 45.4,
   "last": "success",
   "fail_last12": 0,
   "runs7d": 1,
@@ -103,7 +103,7 @@
  },
  {
   "job": "sitemap-health",
-  "hoursAgo": 42.7,
+  "hoursAgo": 44.1,
   "last": "success",
   "fail_last12": 0,
   "runs7d": 1,
@@ -111,7 +111,7 @@
  },
  {
   "job": "outdoors",
-  "hoursAgo": 41.6,
+  "hoursAgo": 42.9,
   "last": "success",
   "fail_last12": 0,
   "runs7d": 1,
@@ -119,7 +119,7 @@
  },
  {
   "job": "press-releases",
-  "hoursAgo": 37.9,
+  "hoursAgo": 39.3,
   "last": "success",
   "fail_last12": 0,
   "runs7d": 7,
@@ -127,7 +127,7 @@
  },
  {
   "job": "fix-placeholder-images",
-  "hoursAgo": 34.7,
+  "hoursAgo": 36.1,
   "last": "success",
   "fail_last12": 0,
   "runs7d": 41,
@@ -135,7 +135,7 @@
  },
  {
   "job": "fetch-images",
-  "hoursAgo": 32.4,
+  "hoursAgo": 33.8,
   "last": "success",
   "fail_last12": 0,
   "runs7d": 82,
@@ -143,7 +143,7 @@
  },
  {
   "job": "reddit-deals",
-  "hoursAgo": 31.7,
+  "hoursAgo": 33.1,
   "last": "success",
   "fail_last12": 0,
   "runs7d": 108,
@@ -151,23 +151,15 @@
  },
  {
   "job": "press-social",
-  "hoursAgo": 31.2,
+  "hoursAgo": 32.6,
   "last": "success",
   "fail_last12": 0,
   "runs7d": 54,
   "errs": {}
  },
  {
-  "job": "enrich-state-pages",
-  "hoursAgo": 23.2,
-  "last": "success",
-  "fail_last12": 0,
-  "runs7d": 8,
-  "errs": {}
- },
- {
   "job": "fix-slugs",
-  "hoursAgo": 22.2,
+  "hoursAgo": 23.6,
   "last": "success",
   "fail_last12": 0,
   "runs7d": 8,
@@ -175,7 +167,7 @@
  },
  {
   "job": "legal-radar",
-  "hoursAgo": 20.4,
+  "hoursAgo": 21.8,
   "last": "success",
   "fail_last12": 0,
   "runs7d": 8,
@@ -183,7 +175,7 @@
  },
  {
   "job": "site_health",
-  "hoursAgo": 18.7,
+  "hoursAgo": 20.1,
   "last": "success",
   "fail_last12": 0,
   "runs7d": 8,
@@ -191,7 +183,7 @@
  },
  {
   "job": "backup",
-  "hoursAgo": 16.7,
+  "hoursAgo": 18.1,
   "last": "success",
   "fail_last12": 0,
   "runs7d": 8,
@@ -199,7 +191,7 @@
  },
  {
   "job": "social-reddit",
-  "hoursAgo": 14.7,
+  "hoursAgo": 16.1,
   "last": "success",
   "fail_last12": 0,
   "runs7d": 8,
@@ -207,7 +199,7 @@
  },
  {
   "job": "social-bluesky",
-  "hoursAgo": 13.7,
+  "hoursAgo": 15.1,
   "last": "success",
   "fail_last12": 0,
   "runs7d": 8,
@@ -215,7 +207,7 @@
  },
  {
   "job": "blog-twitter-promo",
-  "hoursAgo": 11.7,
+  "hoursAgo": 13.1,
   "last": "success",
   "fail_last12": 0,
   "runs7d": 3,
@@ -223,7 +215,7 @@
  },
  {
   "job": "giveaways",
-  "hoursAgo": 6.7,
+  "hoursAgo": 8.1,
   "last": "success",
   "fail_last12": 0,
   "runs7d": 24,
@@ -231,7 +223,7 @@
  },
  {
   "job": "social-twitter",
-  "hoursAgo": 4.7,
+  "hoursAgo": 6.0,
   "last": "success",
   "fail_last12": 0,
   "runs7d": 32,
@@ -239,47 +231,39 @@
  },
  {
   "job": "social-threads",
-  "hoursAgo": 3.7,
+  "hoursAgo": 5.0,
   "last": "success",
   "fail_last12": 0,
   "runs7d": 32,
   "errs": {}
  },
  {
-  "job": "laws",
-  "hoursAgo": 2.7,
-  "last": "success",
-  "fail_last12": 0,
-  "runs7d": 17,
-  "errs": {}
- },
- {
   "job": "nra-law-sync",
-  "hoursAgo": 2.7,
+  "hoursAgo": 4.1,
   "last": "success",
   "fail_last12": 0,
   "runs7d": 4,
   "errs": {}
  },
  {
-  "job": "video",
-  "hoursAgo": 2.7,
-  "last": "success",
-  "fail_last12": 0,
-  "runs7d": 49,
-  "errs": {}
- },
- {
   "job": "goa",
-  "hoursAgo": 2.6,
+  "hoursAgo": 4.0,
   "last": "success",
   "fail_last12": 0,
   "runs7d": 3,
   "errs": {}
  },
  {
+  "job": "laws",
+  "hoursAgo": 4.0,
+  "last": "success",
+  "fail_last12": 0,
+  "runs7d": 17,
+  "errs": {}
+ },
+ {
   "job": "nra-law-sync-enhanced",
-  "hoursAgo": 2.5,
+  "hoursAgo": 3.8,
   "last": "success",
   "fail_last12": 0,
   "runs7d": 4,
@@ -287,7 +271,7 @@
  },
  {
   "job": "reciprocity-sync",
-  "hoursAgo": 2.2,
+  "hoursAgo": 3.6,
   "last": "success",
   "fail_last12": 0,
   "runs7d": 1,
@@ -295,7 +279,7 @@
  },
  {
   "job": "state-laws-sync",
-  "hoursAgo": 1.8,
+  "hoursAgo": 3.2,
   "last": "success",
   "fail_last12": 0,
   "runs7d": 1,
@@ -303,7 +287,7 @@
  },
  {
   "job": "social-facebook",
-  "hoursAgo": 1.7,
+  "hoursAgo": 3.1,
   "last": "success",
   "fail_last12": 0,
   "runs7d": 41,
@@ -311,66 +295,90 @@
  },
  {
   "job": "social-instagram",
-  "hoursAgo": 1.4,
+  "hoursAgo": 2.8,
   "last": "success",
   "fail_last12": 0,
   "runs7d": 41,
   "errs": {}
  },
  {
-  "job": "news",
-  "hoursAgo": 0.7,
-  "last": "success",
-  "fail_last12": 0,
-  "runs7d": 98,
-  "errs": {}
- },
- {
-  "job": "cron-health",
-  "hoursAgo": 0.7,
-  "last": "success",
-  "fail_last12": 0,
-  "runs7d": 105,
-  "errs": {}
- },
- {
   "job": "sitemap",
-  "hoursAgo": 0.7,
+  "hoursAgo": 2.1,
   "last": "success",
   "fail_last12": 0,
   "runs7d": 9,
   "errs": {}
  },
  {
-  "job": "image-fix",
-  "hoursAgo": 0.5,
+  "job": "social-analytics",
+  "hoursAgo": 1.5,
   "last": "success",
   "fail_last12": 0,
-  "runs7d": 117,
+  "runs7d": 98,
+  "errs": {}
+ },
+ {
+  "job": "daily-article-retry1",
+  "hoursAgo": 1.0,
+  "last": "success",
+  "fail_last12": 0,
+  "runs7d": 1,
+  "errs": {}
+ },
+ {
+  "job": "image-fix",
+  "hoursAgo": 0.8,
+  "last": "success",
+  "fail_last12": 0,
+  "runs7d": 118,
+  "errs": {}
+ },
+ {
+  "job": "enrich-state-pages",
+  "hoursAgo": 0.6,
+  "last": "success",
+  "fail_last12": 0,
+  "runs7d": 9,
+  "errs": {}
+ },
+ {
+  "job": "news",
+  "hoursAgo": 0.1,
+  "last": "success",
+  "fail_last12": 0,
+  "runs7d": 99,
   "errs": {}
  },
  {
   "job": "gun-deals",
-  "hoursAgo": 0.2,
+  "hoursAgo": 0.1,
   "last": "success",
   "fail_last12": 0,
-  "runs7d": 101,
+  "runs7d": 104,
+  "errs": {}
+ },
+ {
+  "job": "video",
+  "hoursAgo": 0.1,
+  "last": "success",
+  "fail_last12": 0,
+  "runs7d": 50,
+  "errs": {}
+ },
+ {
+  "job": "cron-health",
+  "hoursAgo": 0.1,
+  "last": "success",
+  "fail_last12": 0,
+  "runs7d": 107,
   "errs": {}
  },
  {
   "job": "social-scheduled",
-  "hoursAgo": 0.1,
+  "hoursAgo": 0.0,
   "last": "success",
   "fail_last12": 0,
-  "runs7d": 134,
-  "errs": {}
- },
- {
-  "job": "social-analytics",
-  "hoursAgo": 0.1,
-  "last": "success",
-  "fail_last12": 0,
-  "runs7d": 98,
+  "runs7d": 151,
   "errs": {}
  }
 ]
