@@ -1,0 +1,22 @@
+name: Cron health peek
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          ADMIN_KEY: ${{ secrets.ADMIN_KEY }}
+        run: |
+          mkdir -p docs
+          curl -s --max-time 120 -H "x-admin-key: $ADMIN_KEY" "https://www.downrangeco.com/api/admin/cron-health" | head -c 12000 > docs/cron-health-peek.json || true
+          curl -s --max-time 120 -H "x-admin-key: $ADMIN_KEY" "https://www.downrangeco.com/api/cron/freshness-watchdog" | head -c 3000 > docs/watchdog-peek.json || true
+      - run: |
+          git config user.email "dj@downrangeco.com"
+          git config user.name "DownRange Co. Team"
+          git add docs/cron-health-peek.json docs/watchdog-peek.json
+          git commit -m "chore: health peek" || exit 0
+          git pull --rebase -q && git push
