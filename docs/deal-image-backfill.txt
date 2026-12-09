@@ -1,83 +1,107 @@
-600 scanned, 75 need a real image, 3 coupon posts skipped
+600 scanned, 98 need a real image, 3 coupon posts skipped
 
-  + Bear Creek BC-10 .308 Win 16" Barrel 20-Rounds - — 18562b 800x204 sha=f860bba83b26
-  + Magnum Research Desert Eagle Mark XIX 357 Magnum — 42567b 900x555 sha=713ccc755b0e
-  + CCI 0018 Magnum Pistol No. 550 Small Pistol Mult — 1204785b 1500x1209 sha=3174f22d6ed4
-  + Springfield Echelon 4.5F COA 9mm 4.5" 17/20-Rds  — 130128b 1238x900 sha=638a70fb25c0
-  + Yankee Hill Machine Company R9HD 9mm 1/2x28 Dire — 38326b 1017x900 sha=2334481df960
-  + 16" M4 Carbine 5.56 NATO 1:8 Nitride M-LOK AR-15 — 38028b 1280x822 sha=6add8cce674a
-  + Heritage Rough Rider Tactical Cowboy .22 LR 6.5" — 55044b 1381x596 sha=2fac0f70b1f8
-  + OSight SE Enclosed Green Dot 6 MOA Dot RMSc Foot — 78004b 1000x705 sha=c414e7c529df
-  + Fortis RED Mod 2 9mm Muzzle Brake 1/2x36 Black - — 67471b 400x275 sha=e29957aabe4a
-  + Streamlight TLR-6 SubCompact HL Weapon Light wit — 45177b 925x662 sha=85551967a3bc
-  + Fab Defense GLR-16 Collapsible AR-15 Stock - Car — 113473b 1100x968 sha=1d8f7297c915
-  + EOTech XPS3 HWS Holographic Sight Danger Close R — 163575b 883x570 sha=8a45421ddfa8
-  + GLOCK Blue Label G19 Gen 6 9mm 4.02" - Fixed Sig — 59835b 946x657 sha=da386cfbe101
-  + Ruger American Rimfire Rifle 22 LR 10-Rds 18" w/ — 34401b 1350x409 sha=277f9f251d74
-  + Springfield Armory Hellcat Pro Comp OSP Gear Pac — 82647b 1280x936 sha=0fae82c22830
-  + Military Armament Corp 1014 Agency Tradesman 12  — 29011b 1288x395 sha=0f0c0bb54cf6
-  + Silencerco Hybrid 46 DTM Suppressor Multi Calibe — 44026b 1272x516 sha=9edcbe9eee18
-  + SDS Imports AR-15 Magazine 5.56 / .223 Rem 30-Ro — 19315b 800x600 sha=bea5db837fc9
-  + Partisan Disruptor FRT - $233.75 w/ Product Disc — 10301b 366x243 sha=39daed54f5dd
-  + Ruger 10/22 22 Long Rifle Satin Black Semi Autom — 34837b 1000x1000 sha=e9d00531f558
-  + Vortex Triumph HD 3-9x 40mm Rifle Scope, Dead-Ho — 57994b 474x257 sha=8964bcbbc2ac
-  + Springfield Prodigy 1911 DS 9mm 5" 17/20 Rds Sem — 73015b 1000x666 sha=b581a26f60b3
-  + PSA Freedom AR-15 Upper 5.56 16" Carbine 1:7 M4  — 17251b 1000x255 sha=da5f04ecfbd6
-  + Simmons Venture Binocular - 10x42mm - $24.99 — 41699b 899x598 sha=002784d93608
-  + Bulgarian AK-47 7.62x39mm 30-Round Steel Lined P — 32950b 1277x1026 sha=9eae55aa54bd
-  ... 25/75  ok=25 fail=0
-  + FRANCHI Affinity 3 12 Ga 26" 4rd - Black - $792. — 23260b 1500x273 sha=84950e9256d5
-  + Wheeler Pro Series Ultimate AR-15 Armorer's Kit  — 65404b 1000x666 sha=93e46e1f4da1
-  + PARD Pantera 640 2.0 3.8x75mm Thermal Rifle Scop — 11914b 546x231 sha=c8bfa6c5df19
-  + Kimber CDS9 Classic 9mm 3.64" 15rd Pistol, 3 Mag — 175354b 648x497 sha=9bd0c94f1ac6
-  + Smith & Wesson M&P15 Volunteer XV Pro 6mm ARC 25 — 46377b 1350x501 sha=d32fa4679af4
-  + Ruger 10/22 Carbine 22 LR 16.4" 10rd - $309.99 — 26401b 1080x444 sha=e433a8c00c17
-  + Sig Sauer Alpha1 Scope Ring Hunting Complete Set — 209857b 695x502 sha=efdbd2714c80
-  + Tyrant Designs Magwell for Gen 3 / Gen 4 Glock 1 — 83120b 655x489 sha=b56e369e6c97
-  + Ruger RXM 9mm 4" 17rd w/ Aimpoint COA - Stealth  — 281309b 848x662 sha=c17cdeb3133e
-  + Federal 410 Ga 3" 9 Pellet 4 Buck Personal Defen — 32628b 600x306 sha=bcf1ef36c917
-  + Tisas 1911 Duty Stainless .45 ACP 5" Barrel 8-Ro — 464158b 1055x968 sha=73543da80820
-  + Yankee Hill Machine R9HD 9mm 5.25" Suppressor -  — 18496b 600x437 sha=316b838ced7b
-  + CMMG Zeroed 556 Suppressor - Black - $536.68 — 15557b 600x600 sha=e5254c331ab9
-  + CMMG Zeroed 22K Gen 2 22 LR Suppressor - Black - — 23772b 350x852 sha=af526541b8dd
-  + Tippmann Arms M4-22 Micro Elite Pistol .22 LR 7" — 166378b 774x450 sha=f56a17e32af9
+  + Arken EP-5 GENII 7-35x56 FFP with illuminated VP — 91786b 713x713 sha=39b29be819c8
+  + Tippmann M4-22 Micro Elite 22 LR 7" 25-Rds Rimfi — 58189b 1350x700 sha=9b000bf280c6
+  + Springfield M1A Socom 16 CQB .308 16.25" Barrel  — 38440b 1280x530 sha=c5c632410f27
+  x Ruger 10/22 MOE-X .22 LR 18.5" TB 10rd Semi Auto — image not downloadable
+  + OA Defense 2311 Compact Pro Elite, Black/Tan/Bla — 56851b 1000x712 sha=6d8e970216f4
+  + Eotech 3-9x32mm Vudu Compact Riflescope - SFP MR — 69755b 1106x865 sha=d9487be8a6ee
+  + Mossberg MC2sc Sub-Compact Optics Ready 9mm 3.4" — 149744b 1350x900 sha=b5abf7125abb
+  + AAC 5.56 NATO 77 Grain OTM Ammo 250rd With AAC G — 79905b 1200x783 sha=4c8089f35e59
+  + Browning X-Bolt 2 Speed 6.5 Creedmoor 22" 4-rd B — 22449b 1500x269 sha=4dc451cdce09
+  + PSA PA-15 7" 300AAC 7" BBL 30-Rd MOE EPT AR-15 M — 29734b 1000x500 sha=6b3de403b4ef
+  + IFG Howdah Walnut .45 LC / .410 GA 10.25" Barrel — 111931b 1500x1236 sha=fb3d64c4264f
+  x Pedersoli Traditional Hawken Hunter 28" 50 Calib — image not downloadable
+  + Savage RXR22 .22 LR 16.5" Barrel 10 Rd Gun Metal — 25585b 1280x510 sha=733eba7d4d32
+  + Vortex Sonora 3-9x50 SFP Rifle Scope - Dead Hold — 146738b 1000x666 sha=babc6a617c54
+  + Texas Triggers Diablo AK-47 Forced Reset Trigger — 129224b 1000x666 sha=c87edec1db2c
+  + ATI Alpha Maxx Semi-Auto AR-15 Pistol,5.56 Nato/ — 30032b 776x461 sha=6b318061dcb7
+  + Rost Martin RM1C Optic Ready OD-Green 9mm 4" 17- — 162430b 1280x1060 sha=c7d437e71f08
+  + Riley Defense RAK-47-P AK-47 16.25" 7.62x39mm 30 — 36833b 1280x556 sha=587e7839cd42
+  + Derya Arms TM22 FLASH, Semi Automatic .22LR Rifl — 12890b 663x278 sha=33163974b353
+  + Ruger American Rifle Generation II Predator 350  — 13853b 800x197 sha=0d942de668ed
+  + Beretta A300 Ultima Patrol 12 Gauge 3" 19.1" 7+1 — 12784b 800x600 sha=3ef439984450
+  + Swiss K11 Straight-Pull Bolt Action Rifle 7.5x55 — 47391b 1500x1000 sha=9e6fa6ddc90f
+  + Aero Precision AR-15 Enhanced Lower Parts Kit -  — 50547b 1000x666 sha=f63b6495fab0
+  + Ballistic Advantage 14.5" 5.56 M4 Profile Carbin — 18448b 1000x666 sha=b603302eae16
+  + Yukon Outfitters Tactical Alpha Backpack, MOLLE, — 338146b 616x593 sha=3d7d1ef73318
+  ... 25/98  ok=23 fail=2
+  + Savage Arms Axis 2 XP .223/5.56 20" 4rd Rifle w/ — 71328b 816x298 sha=a70977875b13
+  + Dead Air Nomad Ti XC Suppressor, 7.62mm, Direct  — 33838b 357x355 sha=a15b5cdecf00
+  + Gforce Arms GFY-1 12 Gauge 18.5" 5RD Shotgun, Bu — 129408b 745x350 sha=5b1600fcaadb
+  + Lewis Machine CO MARS-LS 16" .223 Remington 30 R — 88216b 774x275 sha=d1ff34f4b1bb
+  + Linemount Retro M16A1 Type D AR-15 Stock - AR15- — 321009b 1048x672 sha=daf834b56f8b
+  + KGM Technologies CORE-556 Direct Thread Suppress — 120773b 1000x666 sha=a154099d0686
+  + Arsenal Aks SAM5 223/5.56 16.3" Bbl 30RD Rifle,  — 44802b 586x168 sha=2832e691de46
+  + Heckler & Koch P30L V3 9mm 4.45" 17/20 Rds Pisto — 43103b 800x590 sha=41c41a79e28d
+  + Beretta 80X Cheetah 380 ACP 4.4" 10RD Tactical M — 53632b 800x590 sha=87084c4ad034
+  + 9mm Lowers - AR9 - 80% 9mm Lower - $71.95 — 355852b 780x779 sha=96be9a6203fa
+  + Shooting targets USA Torso T-Post Pack – USPSA/I — 28518b 1000x1000 sha=4da65894ff3b
+  + Tag Precision Kimber 2K11 PRO COMP Sight - $44.9 — 78386b 540x334 sha=b636daa7fd1b
+  + CCI Standard Velocity 22 Long Rifle 40 Grain 50  — 26846b 497x500 sha=0f2ad3a420f3
+  + Kershaw 1306BW Filter Knife with SpeedSafe, Blac — 50354b 1000x606 sha=2f708d115dc7
+  + American Furniture Classics concealment tissue b — 18556b 500x500 sha=8be9f8ba1cae
+  + ODIN Works Trail 22 .22 Cal Direct Thread Suppre — 9866b 557x277 sha=e6ecb849503b
+  + Trigger Bundle - Blackout Defense Zero 3lb Singl — 197483b 866x520 sha=a38b05d47ed6
+  + Aguila - Interlock - 30-30 Winchester - 150 Grai — 154126b 744x508 sha=6f22bd649621
+  + C&H ERD Enclosed Rifle Dot - $140 — 25877b 600x600 sha=54c39ae1ab6f
+  + C&H Precision Max Red Dot Optic - Red Multi-Reti — 126188b 686x458 sha=d370bc22e16f
+  + C&H Precision COMP Max Red Dot Optic - FDE - $16 — 183192b 667x515 sha=54f77a239119
+  + C&H Precision HNT-R Max Red Dot Optic - $200 — 188727b 1500x1500 sha=26326e614b50
+  + Atflbox Silhouette Paper Target for The Range, 1 — 30611b 500x500 sha=9e9857249311
+  + FAB Defense Tactical Folding Grip, Black - $12.4 — 74657b 433x477 sha=17675e193beb
+  + Guntec USA MINICONE-FH-S-C-9 223/5.56 Rifle Mini — 16470b 900x900 sha=9098406d969b
+  ... 50/98  ok=48 fail=2
+  + FAB Defense Tactic Skin Slide Cover For Glock 17 — 140226b 743x358 sha=473546559be6
+  + United States Marine Corp USMC Desert OPS Sawbac — 93413b 1000x1000 sha=6ec926f5811c
+  + Atrius Development Ambidextrous Forced Reset Sel — 112952b 727x484 sha=157396028dc2
+  + ASC AR-15 .223 / 5.56 10-Round Stainless Steel M — 26918b 700x700 sha=dea4d503dd34
+  + Mec-Gar EAA Tanfoglio Witness .45 ACP 10-Round M — 14156b 713x626 sha=c76c43999961
+  + Glock Gen 5 Glock 17 9mm 10-Round Factory Magazi — 14218b 700x700 sha=6a4afe9216bc
+  + Smith & Wesson S&W M&P 15-22 .22 LR 25-Round Pol — 41419b 700x700 sha=6eb5d5ebe18c
+  + PSA AR15 Freedom Classic Lower, Flat Dark Earth  — 478537b 1500x750 sha=90d09d8979ac
+  + Magpul MOE SL Carbine Lower Build Kit - $129.95 — 36174b 945x630 sha=104ae522ea1b
+  + Axil XCOR Pro Sig Sauer In Ear Blutetooth Hearin — 21794b 600x600 sha=fa4c05949fd0
+  + CCI Sub-Sonic HP 22 LR 40 Grain 100 Round Box -  — 20371b 500x500 sha=5687d9e1db30
+  x Savage Arms Mark II FV-SR 22LR 16.5" 5rd Bolt Ri — image not downloadable
+  + Bushnell Banner Dusk & Dawn Multi-X Reticle Rifl — 435004b 952x950 sha=8f6a4930de53
+  + The Triggered Company Disruptor AR-15 3 Position — 26815b 725x489 sha=7d3602ca1a99
+  + Caldwell XLA Bipod Factory Overrun Aluminum M-LO — 149087b 686x580 sha=30c0f51f79bf
+  + Hi-Point 4595TS Carbine 45 ACP 17.5" Barrel, Pol — 11538b 600x167 sha=4f83b6a2eba2
+  + Polymer80 PFC9 9mm Complete Handgun - FDE - 15 R — 55570b 1200x600 sha=b1523e7afb93
+  + Allen Company Rifle Cartridge Ammo Pouch with Ho — 17548b 500x500 sha=59f635f1d5f4
+  + Sightmark Wraith 4K Mini 4-32x32mm Digital Night — 132083b 688x554 sha=3b5fe0cc5b2d
+  + Bereli Mil-Spec Steel Ammo Can, M19A1 .30 Cal -  — 111283b 642x479 sha=081c67dc6e12
+  + koculemi Outdoor Sports Chest Bag Concealed Ches — 22382b 500x500 sha=9b3059fb79d4
+  + SilencerCo Compact Radial Brake, 30 Caliber, Fit — 56009b 478x1000 sha=710d74b82346
+  + Vortex Precision Extended 34mm 20 MOA Cantilever — 132429b 888x524 sha=0bcd8d78d4e0
+  + Mission First Tactical Achro EDC 22L Backpack -  — 356487b 697x717 sha=56244bb85789
+  + CCI Ammunition Sub-Sonic Brass .22 LR 40 Grain 1 — 32010b 335x652 sha=a9c7e8c6c2ab
+  ... 75/98  ok=72 fail=3
+  + Marlin 1894 SBL Stainless / Gray .357 Mag / .38  — 17512b 800x179 sha=da730c6bcce0
+  + EOTech Vudu 4-12x36mm FFP MR5 Reticle w/ Mini-AC — 36841b 1000x445 sha=762fb3670f93
+  + Glock Fast Action Trigger V2 Ribbed Trigger Kit  — 10231b 720x480 sha=d0db4268a808
+  + Timber Creek Outdoors AR15 Lower Parts Kit RED A — 17820b 341x493 sha=0050f26c7a5f
+  + Winchester XPR Extreme SR 308 Win Bolt-Action Ri — 13123b 800x133 sha=c66632f600bc
+  + Buck Knives 104 Compadre Camp Knife - $124.99 — 53024b 839x670 sha=f13d491e3a04
+  + Boker Knives Kirke Pocket Knife 3.39" Wharncliff — 22659b 680x469 sha=eb8e97207d91
+  + Blackhawk Tac Gear Bargain Bin up to 90% off! — 75807b 600x600 sha=8eac98340c93
+  + Weatherby Vanguard Sporter 7mm Remington Magnum, — 69268b 876x319 sha=baff91171cab
+  + KAK Industry “Lite” Lower Parts Kit – Green Bag  — 58844b 1500x843 sha=11ea0fb07623
+  + 35% off CVLIFE Reflex Sight, 40mm Large Lens Red — 22006b 500x469 sha=236bdf95465b
+  + 40% off CVLIFE Pocket Folding Knife 2.12” 14C28N — 25617b 500x500 sha=9b98fc259ad8
+  + 36% off CVLIFE BearMight Enclosed Red/Green Dot  — 20442b 500x500 sha=a6773c202dda
+  + 22% off CVLIFE WildHawk X Pistol Red Dot for DPP — 21285b 500x500 sha=7947b802c64c
+  + 30% off CVLIFE Laser Sight for Rifle, Rechargeab — 26312b 500x500 sha=39a40dc4c730
+  + 40% off CVLIFE Two Point Sling Quick Adjustment  — 25735b 500x500 sha=9e93d6b7d403
+  + Tactical Solutions ASCENT22 Rimfire Suppressor 2 — 15274b 886x210 sha=7ce10dfc5648
+  + Federal LE HST .45 ACP 230gr JHP P45HST2 Law Enf — 13716b 352x285 sha=9aa2cb3706ea
+  + Kriss Vector CRB 9mm 16" 10rd FDE, CA Compliant  — 79892b 856x356 sha=a8ba8e1f5999
+  + ZEV Z17 Duty Stripped Slide with RMR Cut for Glo — 70767b 685x344 sha=ff5b70a207e3
+  + Springfield Armory XD Mod4 9mm 4" Barrel (4)16 R — 18334b 400x364 sha=cf0db09fd472
   x PWS BDE 762 Rifle Suppressor, 300 Winchester Mag — image not downloadable
-  + Arsenal SASM7K 7.62x39mm Semi-Auto AK-20 SBR Adj — 55427b 1500x1000 sha=f4a75102a3e5
-  + Crucial Concealment Right Hand Covert OWB Holste — 53655b 900x900 sha=9ad2578db32a
-  + Vortex Diamondback 3.5-10x50 Rifle Scope V-Plex  — 34225b 1048x628 sha=41a126cf920b
-  + Staccato 2011 HD C3.6 9mm, CS Frame, DLC Bull, T — 33182b 842x597 sha=2c772907ddec
-  + Heritage Rough Rider .22 LR 6.5" 6RD Single-Acti — 79584b 710x380 sha=6025e765d90c
-  + 650lb Paracord/Parachute Cord 9 Strand Paracord  — 285113b 1378x1493 sha=0c535376b1b1
-  + 2026 Large Rifle Safe, 30-40 Gun Safe for Rifle  — 28183b 500x382 sha=eb2a6046087f
-  + Stoeger M3020 20 Gauge 28" 4RD Semi-Auto Shotgun — 83211b 867x288 sha=55d785b70c30
-  + Sig Sauer Hexium 5.56 1/2x28 TPI Direct Thread S — 145604b 547x278 sha=c6d88b93fdf7
-  ... 50/75  ok=49 fail=1
-  + IN STOCK Ships all lower 48 states MA, NJ, IL, C — 15238b 380x175 sha=46e8c4f0aaa2
-  + Geissele Super Duty MOD1 5.56 NATO 12.5" DDC Pis — 29310b 1018x618 sha=90ad55914c68
-  + Vortex AMG UH-1 Gen II Holographic 1x Red Dot -  — 68297b 1000x1000 sha=55b22d43608c
-  + Federal P40HST1 40S&W 180Gr HST Hollow Point - 2 — 115723b 1276x862 sha=12f1cc35257a
-  + Pioneer Arms Micro Hellpup Pro 7.62x39mm 7" 30RD — 242678b 1350x850 sha=3b071bedcece
-  + FN 509 Compact Tactical 9mm 4.32" 12/24 Rds Semi — 60091b 1000x666 sha=57795b5c424a
-  + Mossberg 590 Shockwave 20 Gauge Pump-Action with — 13545b 800x138 sha=6d0235335ac8
-  + Glock Compatible 9mm 33rd Magazine. Steel Lined  — 15807b 800x600 sha=78101e52d7ce
-  + Strike Industries AR-15 Picatinny Stock Adapter  — 27885b 680x510 sha=8199f795c911
-  + Wheeler AR Armorers Ultra Kit - $199.99 + Free S — 220403b 638x459 sha=45fef2965504
-  + Springfield Echelon Comp Gear Pac 9mm 4.5" 20RD  — 154006b 505x386 sha=2f6f64bd61c4
-  + Springfield Echelon 4.0C Gear Pac 9mm 4" 15RD Pi — 302217b 653x496 sha=3af8677dccc1
-  + Marlin Trapper 1894 10mm 16.1" 10RD Lever-Action — 87709b 1000x328 sha=371b104c680f
-  + Geissele Super Semi-Automatic Enhanced AR15/AR10 — 63364b 1000x1000 sha=b7a32c8cabaf
-  + Daniel Defense DD5 V4 7.62 x 51mm NATO 18" 20rd  — 41425b 618x254 sha=b88025b40079
-  + Omega Stock - Black - TBA05 - $25.99 — 25605b 1000x666 sha=27c28c062ff0
-  + Warrior Systems Legionary Multi-Caliber Rimfire  — 16584b 813x539 sha=a2f46843b240
-  + Springfield Armory Kuna 9mm 30rd Magazine Transl — 50485b 441x372 sha=9625c7cf7f28
-  + VORTEX OPTICS - Venom 1-6x24mm SFP Illum AR-BDC3 — 65284b 1000x1000 sha=5454819896b5
-  + IWI Masada Slim Elite 9mm 3.4" 13/17-Rds Micro C — 88553b 1126x900 sha=84f75b4ac174
-  + PSA 8.5" Pistol-length 5.56 NATO 1/7 Nitride 7"  — 17170b 1000x265 sha=bf0affe943a6
-  + CZ 75 BD 50th Anniversary 4.6" 9mm 16rd Pistol,  — 254639b 926x590 sha=3274425e1327
-  + Trijicon RMR HD Matte Black 1 x 0.89" x 0.67" 3. — 87881b 408x282 sha=cd505a27dd61
-  + Sellier & Bellot - 9mm - Subsonic - 150 Grain -  — 155255b 826x492 sha=dd1545f3c5b3
   x Ruger PC Carbine 9mm Luger – 17-Shot THREADED BB — image not downloadable
 
-fixed 73, failed 2  (97% success)
-distinct images: 73 across 73 deals
+fixed 93, failed 5  (94% success)
+distinct images: 93 across 93 deals
 PASS — no image shared between products
