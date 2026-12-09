@@ -1,0 +1,26 @@
+[
+ {
+  "_createdAt": "2026-12-09T01:05:21Z",
+  "details": null,
+  "error": "Failed to produce a publishable article for topic \"suppressors and NFA after the One Big Beautiful Bill tax elimination\" (quality gate or image search failed)",
+  "job": null,
+  "jobId": "blog-writer",
+  "status": "failed"
+ },
+ {
+  "_createdAt": "2026-12-09T00:57:38Z",
+  "details": null,
+  "error": "no primary-source candidates today",
+  "job": null,
+  "jobId": "daily-article",
+  "status": "failed"
+ },
+ {
+  "_createdAt": "2026-12-08T14:33:32Z",
+  "details": null,
+  "error": "Failed to produce a publishable article for topic \"suppressors and NFA after the One Big Beautiful Bill tax elimination\" (quality gate or image search failed)",
+  "job": null,
+  "jobId": "blog-writer",
+  "status": "failed"
+ }
+]
