@@ -16,7 +16,6 @@ const CopyrightReport      = L(() => import('../../components/admin/CopyrightRep
 const AIProviderSettings    = L(() => import('../../components/admin/AIProviderSettings'))
 const PressSourcesPanel     = L(() => import('../../components/admin/PressSourcesPanel'))
 const BrokenArticlesFixer   = L(() => import('../../components/admin/BrokenArticlesFixer'))
-const VideoManager          = L(() => import('../../components/admin/VideoManager'))
 const NewsletterManager     = L(() => import('../../components/admin/NewsletterManager'))
 const NewsArticleManager    = L(() => import('../../components/admin/NewsArticleManager'))
 const PressReleaseManager   = L(() => import('../../components/admin/PressReleaseManager'))
@@ -110,7 +109,6 @@ const NAV = [
   {
     id: 'media', label: 'Media', icon: '▶',
     panels: [
-      { id:'videos',       label:'Videos',           icon:'▶'  },
       { id:'imglib',       label:'Image Library',    icon:'📸' },
       { id:'imgsearch',    label:'Image Finder',     icon:'🔍' },
     ]
@@ -588,7 +586,7 @@ function SystemAlertsPanel({ adminKey }) {
 // ── Inline: SEO panel ─────────────────────────────────────────────────────────
 function SEOPanel() {
   // Live check: fetches each page from this site and reads what Google would read. No hard-coded statuses.
-  const PAGES = ['/', '/news', '/blog', '/laws', '/laws/cases', '/deals', '/ranges', '/ballistics', '/video', '/news/manufacturer-press-releases']
+  const PAGES = ['/', '/news', '/blog', '/laws', '/laws/cases', '/deals', '/ranges', '/ballistics', '/news/manufacturer-press-releases']
   const [rows, setRows] = useState([])
   const [busy, setBusy] = useState(false)
 
@@ -2730,7 +2728,7 @@ export default function AdminPage() {
             {panel==='outreach'     && <OutreachCRM adminKey={adminKey} />}
 
             {/* ── MEDIA ── */}
-            {panel==='videos'   && <VideoManager adminKey={adminKey} />}
+            
             {panel==='imglib'   && <ImageRepository adminKey={adminKey} />}
             {panel==='imgsearch'&& <ImageFinder adminKey={adminKey} />}
 

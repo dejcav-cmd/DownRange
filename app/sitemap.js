@@ -42,7 +42,6 @@ const STATIC_PAGES = [
   { url: `${BASE}/laws/reciprocity`,    priority: 0.85, changeFrequency: 'weekly' },
   { url: `${BASE}/laws/my-state`,       priority: 0.85, changeFrequency: 'weekly' },
   { url: `${BASE}/deals`,               priority: 0.9,  changeFrequency: 'hourly' },
-  { url: `${BASE}/video`,               priority: 0.8,  changeFrequency: 'daily' },
   { url: `${BASE}/blog`,                priority: 0.8,  changeFrequency: 'daily' },
   { url: `${BASE}/giveaways`,           priority: 0.75, changeFrequency: 'daily' },
   { url: `${BASE}/tools`,                priority: 0.8,  changeFrequency: 'weekly' },

@@ -115,7 +115,6 @@ export async function GET() {
     { feed: 'news',        schedule: '0 */2 * * *',    label: 'Every 2 hrs',       critical: true,  desc: 'RSS → AI rewrite → Sanity articles' },
     { feed: 'laws',        schedule: '0 */12 * * *',   label: 'Every 12 hrs',      critical: false, desc: 'Congress.gov + LegiScan → legislation feed' },
     { feed: 'releases',    schedule: '45 6 * * 1,4',   label: 'Mon+Thu 6:45am',    critical: false, desc: 'Manufacturer RSS → new product releases' },
-    { feed: 'video',       schedule: '0 */4 * * *',    label: 'Every 4 hrs',       critical: false, desc: 'YouTube API → video feed' },
     { feed: 'state',       schedule: '0 8 * * 0',      label: 'Sunday 8am',        critical: false, desc: 'LegiScan → per-state bill updates weekly' },
     { feed: 'newsletter',  schedule: '0 7 * * 4',      label: 'Thu 7am (weekly)',  critical: false, desc: 'Resend → weekly digest email' },
     { feed: 'gun-deals',   schedule: '*/30 * * * *',   label: 'Every 30 min',      critical: false, desc: 'gun.deals RSS + OG image scrape' },

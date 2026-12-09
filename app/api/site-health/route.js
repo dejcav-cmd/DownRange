@@ -30,7 +30,7 @@ const VALID_ROUTES = new Set([
   '/hunting','/laws','/learn','/market','/news','/nfa-tracker',
   '/precision','/press','/privacy','/ranges',
   '/releases','/safe-storage','/search',
-  '/state-news','/terms','/training','/video','/widget',
+  '/state-news','/terms','/training','/widget',
 ])
 
 // Firearm-related image check — keywords that should appear in alt text or URL

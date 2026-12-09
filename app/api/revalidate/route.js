@@ -17,7 +17,6 @@ export async function POST(req) {
     if (type === 'firearmRelease') paths.push('/releases', '/')
     if (type === 'stateProfile')   paths.push('/laws/states', slug ? `/laws/${String(slug).toUpperCase()}` : null)
     if (type === 'ammoPrice')      paths.push('/market', '/')
-    if (type === 'video')          paths.push('/video')
     const { revalidatePath } = await import('next/cache')
     for (const p of paths.filter(Boolean)) revalidatePath(p)
     return Response.json({ revalidated: paths.filter(Boolean) })

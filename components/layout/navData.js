@@ -60,6 +60,5 @@ export const NAV = [
       })),
     ]
   },
-  { label: '📺 Videos',    href: '/video'     },
   { label: '🏆 Giveaways', href: '/giveaways' },
 ]

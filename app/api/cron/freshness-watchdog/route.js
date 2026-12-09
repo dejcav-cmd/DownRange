@@ -17,7 +17,6 @@ const sanity = createClient({
 const CHECKS = [
   { type: 'newsArticle',   label: 'News feed',                 maxDays: 2,  field: '_createdAt' },
   { type: 'gunDeal',       label: 'Deals',                     maxDays: 2,  field: '_createdAt' },
-  { type: 'video',         label: 'Videos',                    maxDays: 3,  field: '_createdAt' },
   { type: 'giveaway',      label: 'Giveaways',                 maxDays: 3,  field: '_createdAt' },
   { type: 'legislation',   label: 'Laws feed',                 maxDays: 4,  field: '_createdAt' },
   { type: 'legalCase',     label: '2A Radar (legal cases)',    maxDays: 10, field: '_updatedAt' },

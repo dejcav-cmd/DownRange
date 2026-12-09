@@ -88,18 +88,6 @@ const FEEDS = [
     update: 'Every 4 hrs',
     tags:   ['deals','ammo','gear','price'],
   },
-  {
-    id:     'video',
-    title:  'Firearms Videos',
-    emoji:  '▶',
-    url:    '/feeds/video',
-    color:  '#f97316',
-    desc:   'Curated firearms video content — reviews, training, news, and tactical content from verified channels.',
-    badge:  'NEW',
-    count:  '40 items',
-    update: 'Every 4 hrs',
-    tags:   ['video','review','training'],
-  },
 ]
 
 const READERS = [

@@ -9,7 +9,6 @@ const { discordNotify } = require('./utils')
 const { runNewsFeed }     = require('./feeds/news')
 const { runLawsFeed }     = require('./feeds/laws')
 const { runMarketFeed }   = require('./feeds/market')
-const { runVideoFeed }    = require('./feeds/video')
 const { runStateFeed }    = require('./feeds/state')
 
 let cycleCount = 0
@@ -44,8 +43,6 @@ cron.schedule('0 */2 * * *',  () => safeRun('Laws Feed',     runLawsFeed))
 // Market:   every 30 min
 cron.schedule('*/30 * * * *', () => safeRun('Market Feed',   runMarketFeed))
 
-// Video:    every 4 hours
-cron.schedule('0 */4 * * *',  () => safeRun('Video Feed',    runVideoFeed))
 
 // States:   daily at 8am
 cron.schedule('0 8 * * *',    () => safeRun('State Feed',    runStateFeed))
@@ -56,7 +53,7 @@ cron.schedule('0 * * * *', async () => {
   await discordNotify('status', [
     `**DownRange Agent — Hourly Status**`,
     `Cycle: ${cycleCount} | Uptime: ${uptime()}`,
-    `Feeds: News (15m) | Laws (2h) | Releases (1h) | Market (30m) | Video (4h) | States (daily 8am)`,
+    `Feeds: News (15m) | Laws (2h) | Releases (1h) | Market (30m) | States (daily 8am)`,
     `Status: 🟢 All systems operational`,
   ].join('\n'))
 })
@@ -66,7 +63,6 @@ console.log('   News:     every 15 min')
 console.log('   Laws:     every 2 hours')
 console.log('   Releases: every hour')
 console.log('   Market:   every 30 min')
-console.log('   Video:    every 4 hours')
 console.log('   States:   daily at 8am')
 console.log('   Discord:  status every 60 min\n')
 
@@ -77,7 +73,6 @@ console.log('   Discord:  status every 60 min\n')
   await safeRun('News Feed',     runNewsFeed)
   await safeRun('Laws Feed',     runLawsFeed)
   await safeRun('Market Feed',   runMarketFeed)
-  await safeRun('Video Feed',    runVideoFeed)
   await safeRun('State Feed',    runStateFeed)
   await discordNotify('status', '✅ **Initial feed pass complete.** Cron schedules now active.')
   console.log('\n✅ Initial pass complete. Cron active.')

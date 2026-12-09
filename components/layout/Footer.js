@@ -3,7 +3,7 @@ import Link from 'next/link'
 import SocialIcons from '../ui/SocialIcons'
 
 const FOOTER_COLS = [
-  { title: 'News & Intel', links: [['Latest News','/news'],['Press Releases','/news/manufacturer-press-releases'],['Live Deals','/deals'],['Video','/video'],['Blog','/blog'],['Giveaways','/giveaways']] },
+  { title: 'News & Intel', links: [['Latest News','/news'],['Press Releases','/news/manufacturer-press-releases'],['Live Deals','/deals'],['Blog','/blog'],['Giveaways','/giveaways']] },
   { title: 'Tools', links: [['NFA Tracker','/nfa-tracker'],['CCW Insurance','/carry-insurance'],['FFL Finder','/ffl-finder'],['Range Finder','/ranges']] },
   { title: 'Laws & States', links: [['2A Cases Radar','/laws/cases'],['Federal Bills','/laws/federal'],['State Laws','/laws/states'],['ATF Rules','/laws/federal?tab=atf'],['SCOTUS Cases','/laws/federal?tab=scotus'],['State Map','/laws/states'],['AI Law Assistant','/laws/federal?tab=assistant']]},
   { title: 'Learn & Guns', links: [['2A History','/2a-history'],['Learning Center','/learn']] },

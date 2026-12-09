@@ -12,7 +12,6 @@
     "agent:news": "node -r dotenv/config agent/feeds/news.js",
     "agent:laws": "node -r dotenv/config agent/feeds/laws.js",
     "agent:market": "node -r dotenv/config agent/feeds/market.js",
-    "agent:video": "node -r dotenv/config agent/feeds/video.js",
     "agent:state": "node -r dotenv/config agent/feeds/state.js",
     "seed:states": "node -r dotenv/config scripts/seed-states.js",
     "seed:ammo": "node -r dotenv/config scripts/seed-ammo.js",

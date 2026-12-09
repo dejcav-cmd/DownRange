@@ -14,7 +14,6 @@ export const metadata = {
         { url: 'https://www.downrangeco.com/feeds/giveaways',      title: 'DownRange — Gun Giveaways' },
         { url: 'https://www.downrangeco.com/feeds/hunting',        title: 'DownRange — Hunting & Outdoors' },
         { url: 'https://www.downrangeco.com/feeds/deals',          title: 'DownRange — Gun Deals' },
-        { url: 'https://www.downrangeco.com/feeds/video',          title: 'DownRange — Firearms Videos' },
       ]
     }
   }

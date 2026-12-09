@@ -53,6 +53,9 @@ const nextConfig = {
       { source: '/brazil', destination: '/', permanent: true },
       { source: '/brazil/:path*', destination: '/', permanent: true },
       { source: '/feeds/canada', destination: '/rss', permanent: true },
+      // Video section removed (Dec 2026): 44 views in 3 months
+      { source: '/video', destination: '/news', permanent: true },
+      { source: '/feeds/video', destination: '/rss', permanent: true },
       // Gun Encyclopedia removed (Dec 2026)
       { source: '/guns', destination: '/learn', permanent: true },
       { source: '/guns/:path*', destination: '/learn', permanent: true },
