@@ -38,7 +38,8 @@ export async function GET(req) {
   try {
     const now = Date.now()
     for (const c of CHECKS) {
-      const latest = await sanity.fetch(`*[_type==$t]|order(${c.field} desc)[0].${c.field}`, { t: c.type })
+      const latestRow = await sanity.fetch(`*[_type==$t] | order(${c.field} desc) [0] { "v": ${c.field} }`, { t: c.type })
+      const latest = latestRow && latestRow.v
       const days = latest ? Math.floor((now - new Date(latest).getTime()) / 86400000) : null
       if (days == null || days > c.maxDays) stale.push(`${c.label}: newest item is ${days == null ? 'missing' : days + ' days old'} (limit ${c.maxDays})`)
     }

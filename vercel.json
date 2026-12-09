@@ -61,6 +61,14 @@
       "schedule": "30 14 * * *"
     },
     {
+      "path": "/api/cron/daily-article?mode=research&attempt=1",
+      "schedule": "30 17 * * *"
+    },
+    {
+      "path": "/api/cron/daily-article?mode=research&attempt=2",
+      "schedule": "30 21 * * *"
+    },
+    {
       "path": "/api/cron/blog-writer",
       "schedule": "32 14 * * 2,4"
     },

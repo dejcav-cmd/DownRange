@@ -13,7 +13,7 @@ jobs:
           ADMIN_KEY: ${{ secrets.ADMIN_KEY }}
         run: |
           mkdir -p docs
-          curl -s --max-time 295 -H "x-admin-key: $ADMIN_KEY" "https://www.downrangeco.com/api/cron/daily-article?force=1" > docs/daily-run-result.json || true
+          curl -s --max-time 295 -H "x-admin-key: $ADMIN_KEY" "https://www.downrangeco.com/api/cron/daily-article?mode=research&force=1" > docs/daily-run-result.json || true
       - run: |
           git config user.email "dj@downrangeco.com"
           git config user.name "DownRange Co. Team"

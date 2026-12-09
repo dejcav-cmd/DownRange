@@ -97,6 +97,43 @@ async function dojCandidates() {
   return out
 }
 
+// Fallback tier: the day's strongest news story, researched on the open web into a sourced fact sheet.
+async function newsStoryCandidates() {
+  const since = new Date(Date.now() - 40 * 3600 * 1000).toISOString()
+  const rows = await sanity.fetch(
+    `*[_type=="newsArticle" && daily!=true && approved==true && defined(publishedAt) && publishedAt > $since && category in ["breaking","law","news"]] | order(urgencyScore desc, publishedAt desc)[0...10]{_id,title,summary,source,"url":coalesce(externalUrl,sourceUrl,""),publishedAt}`,
+    { since }).catch(() => [])
+  return rows.map(r => ({ kind: 'newsstory', id: 'story-' + r._id, title: r.title, url: r.url || 'https://downrangeco.com/news', date: (r.publishedAt || '').slice(0, 10), abstract: r.summary || '' }))
+}
+
+async function researchStory(c) {
+  const key = process.env.ANTHROPIC_API_KEY
+  if (!key) return null
+  const prompt = `Research this firearms / Second Amendment news story for DownRange: "${c.title}" (${c.date}). Hint from our brief: ${c.abstract}
+Use web search. Prefer PRIMARY sources: court filings and opinions, agency or government releases, bill text, official statements. Also use at least two independent outlets to cross-check. Skip anything older than the story itself unless it is needed background.
+Return a FACT SHEET in plain text:
+PRIMARY: <the single best primary-source URL>
+Then 15 to 25 bullet facts (who, what, when, where, numbers, legal basis, procedural status, what each side says). Each bullet ends with its source URL in parentheses. Include only facts you found in a source. Paraphrase everything, no quote longer than 10 words. Do not speculate, do not add opinion. If you cannot find solid sources, reply exactly: INSUFFICIENT`
+  try {
+    const res = await fetch('https://api.anthropic.com/v1/messages', {
+      method: 'POST', headers: { 'content-type': 'application/json', 'x-api-key': key, 'anthropic-version': '2023-06-01' },
+      body: JSON.stringify({ model: 'claude-sonnet-5-5', max_tokens: 4000, tools: [{ type: 'web_search_20250305', name: 'web_search', max_uses: 6 }], messages: [{ role: 'user', content: prompt }] }),
+      signal: AbortSignal.timeout(100000),
+    })
+    const d = await res.json()
+    const blocks = d.content || []
+    const text = blocks.filter(b => b.type === 'text').map(b => b.text).join('\n').trim()
+    if (!text || /^INSUFFICIENT/i.test(text) || text.length < 1800) return null
+    const seen = new Set(); const urls = []
+    for (const b of blocks) if (b.type === 'web_search_tool_result' && Array.isArray(b.content)) for (const r of b.content) if (r.url && !seen.has(r.url)) { seen.add(r.url); urls.push({ url: r.url, title: r.title || r.url }) }
+    const m = text.match(/PRIMARY:\s*(https?:\/\/\S+)/i)
+    const gov = urls.find(u => /\.(gov|mil)(\/|$)|uscourts|courtlistener|supremecourt/i.test(u.url))
+    const url = (m && m[1].replace(/[)\].,]+$/, '')) || (gov && gov.url) || (urls[0] && urls[0].url)
+    if (!url) return null
+    return { ...c, kind: 'research', url, urls: urls.slice(0, 8), abstract: text.slice(0, 9000), text: '' }
+  } catch { return null }
+}
+
 async function legislationCandidates() {
   const since = new Date(Date.now() - 7 * 86400000).toISOString()
   const rows = await sanity.fetch(
@@ -134,6 +171,7 @@ Reply with ONLY: <index>number</index><why>one short sentence</why>. If nothing 
 }
 
 async function buildPacket(c) {
+  if (c.kind === 'newsstory') { const r = await researchStory(c); return r || { ...c, text: '', abstract: '' } }
   let text = ''
   if (c.rawUrl) {
     try {
@@ -237,19 +275,24 @@ export async function GET(req) {
   const t0 = Date.now()
   const url = new URL(req.url)
   const force = url.searchParams.get('force') === '1'
+  const mode = url.searchParams.get('mode') === 'research' ? 'research' : 'primary'
+  const JOB = mode === 'research' ? 'daily-article-retry' + (url.searchParams.get('attempt') || '1') : 'daily-article'
   const today = pacificDate()
   const id = `daily-${today}`
   try {
     const existing = await sanity.fetch('*[_id==$id][0]{publishedAt}', { id }).catch(() => null)
     if (existing?.publishedAt && !force) {
-      await reportCronRun('daily-article', { status: 'success', ms: Date.now() - t0 })
+      await reportCronRun(JOB, { status: 'success', ms: Date.now() - t0 })
       return NextResponse.json({ ok: true, skipped: 'already published today' })
     }
 
     const used = await recentlyUsed()
     // A forced re-run after a hold must try a different source, not the one that was just held
     if (force) { const held = await sanity.fetch('*[_id==$id][0].sourceRefs', { id }).catch(() => null); (held || []).forEach(r => used.refs.add(r)) }
-    const cands = [...(await federalRegister()), ...(await dojCandidates()), ...(await legislationCandidates())].filter(c => c.url && !used.refs.has(c.id))
+    if (mode === 'research' || !force) { const held = await sanity.fetch('*[_id==$id][0].sourceRefs', { id }).catch(() => null); (held || []).forEach(r => used.refs.add(r)) }
+    const cands = (mode === 'research'
+      ? await newsStoryCandidates()
+      : [...(await federalRegister()), ...(await dojCandidates()), ...(await legislationCandidates())]).filter(c => c.url && !used.refs.has(c.id))
     if (!cands.length) throw new Error('no primary-source candidates today')
     let cand = null, why = '', packet = null
     let pool = cands
@@ -257,11 +300,11 @@ export async function GET(req) {
       const pick = await choose(pool, used)
       if (!pick.cand) { why = pick.why; break }
       const pk = await buildPacket(pick.cand)
-      if (pk.text.length >= 4000 || (pk.kind === 'bill' && (pk.abstract || '').length >= 400) || (pk.kind === 'doj' && ((pk.abstract || '').length + (pk.text || '').length) >= 1500)) { cand = pick.cand; why = pick.why; packet = pk; break }
+      if (pk.text.length >= 4000 || (pk.kind === 'bill' && (pk.abstract || '').length >= 400) || (pk.kind === 'doj' && ((pk.abstract || '').length + (pk.text || '').length) >= 1500) || (pk.kind === 'research' && (pk.abstract || '').length >= 1800)) { cand = pick.cand; why = pick.why; packet = pk; break }
       pool = pool.filter(c => c.id !== pick.cand.id)
     }
     if (!cand) {
-      await reportCronRun('daily-article', { status: 'success', ms: Date.now() - t0 })
+      await reportCronRun(JOB, { status: 'success', ms: Date.now() - t0 })
       return NextResponse.json({ ok: true, skipped: 'nothing substantive today', why })
     }
 
@@ -295,7 +338,11 @@ export async function GET(req) {
     }
 
     const art = (final && final.article) || current
-    const sourcesHtml = `<h2>Primary sources</h2><ul><li><a href="${packet.url}" rel="noopener" target="_blank">${(packet.title || '').replace(/</g, '&lt;')}</a>${packet.agencies ? ' (' + packet.agencies + ')' : ''}</li></ul><p><em>DownRange Daily is written by our team from the primary documents above. Reviewed for accuracy before publication.</em></p>`
+    const esc2 = (t) => String(t || '').replace(/&/g, '&amp;').replace(/</g, '&lt;')
+    const srcList = packet.urls && packet.urls.length
+      ? packet.urls.map(u => `<li><a href="${esc2(u.url)}" rel="noopener" target="_blank">${esc2(u.title)}</a></li>`).join('')
+      : `<li><a href="${packet.url}" rel="noopener" target="_blank">${esc2(packet.title)}</a>${packet.agencies ? ' (' + packet.agencies + ')' : ''}</li>`
+    const sourcesHtml = `<h2>Sources</h2><ul>${srcList}</ul><p><em>DownRange Daily is written by our team from the primary documents above. Reviewed for accuracy before publication.</em></p>`
     const publish = !!(final?.ok && !gateFail && !blocked && imageUrl && packet.url)
     const doc = {
       _id: id, _type: 'newsArticle',
@@ -312,13 +359,13 @@ export async function GET(req) {
     let social = null
     if (publish) social = await blastSocial(sanity, id, doc.slug.current).catch(e => ({ error: e.message }))
     if (!publish) {
-      await sendCronAlert(`DownRange Daily held for review: "${art.title}". Reason: ${doc.holdReason}. Open it in Sanity (id ${id}).`, { jobId: 'daily-article', bypassCooldown: true }).catch(() => {})
+      await sendCronAlert(`DownRange Daily held for review: "${art.title}". Reason: ${doc.holdReason}. Open it in Sanity (id ${id}).`, { jobId: JOB, bypassCooldown: true }).catch(() => {})
     }
-    await reportCronRun('daily-article', { status: 'success', ms: Date.now() - t0 })
+    await reportCronRun(JOB, { status: 'success', ms: Date.now() - t0 })
     return NextResponse.json({ ok: true, published: publish, social, id, title: art.title, review: log, hold: doc.holdReason || null })
   } catch (err) {
-    await reportCronRun('daily-article', { status: 'failed', ms: Date.now() - t0, error: err.message })
-    await sendCronAlert(`DownRange Daily failed: ${err.message}`, { jobId: 'daily-article' }).catch(() => {})
+    await reportCronRun(JOB, { status: 'failed', ms: Date.now() - t0, error: err.message })
+    await sendCronAlert(`DownRange Daily failed: ${err.message}`, { jobId: JOB }).catch(() => {})
     return NextResponse.json({ error: err.message }, { status: 500 })
   }
 }
