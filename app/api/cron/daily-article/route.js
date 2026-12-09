@@ -247,6 +247,8 @@ export async function GET(req) {
     }
 
     const used = await recentlyUsed()
+    // A forced re-run after a hold must try a different source, not the one that was just held
+    if (force) { const held = await sanity.fetch('*[_id==$id][0].sourceRefs', { id }).catch(() => null); (held || []).forEach(r => used.refs.add(r)) }
     const cands = [...(await federalRegister()), ...(await dojCandidates()), ...(await legislationCandidates())].filter(c => c.url && !used.refs.has(c.id))
     if (!cands.length) throw new Error('no primary-source candidates today')
     let cand = null, why = '', packet = null
