@@ -276,13 +276,14 @@ export async function GET(req) {
   const url = new URL(req.url)
   const force = url.searchParams.get('force') === '1'
   const mode = url.searchParams.get('mode') === 'research' ? 'research' : 'primary'
+  const report = (...a) => (force ? Promise.resolve() : reportCronRun(...a)) // manual forced runs never touch the scheduled jobs' health record
   const JOB = mode === 'research' ? 'daily-article-retry' + (url.searchParams.get('attempt') || '1') : 'daily-article'
   const today = pacificDate()
   const id = `daily-${today}`
   try {
     const existing = await sanity.fetch('*[_id==$id][0]{publishedAt}', { id }).catch(() => null)
     if (existing?.publishedAt && !force) {
-      await reportCronRun(JOB, { status: 'success', ms: Date.now() - t0 })
+      await report(JOB, { status: 'success', ms: Date.now() - t0 })
       return NextResponse.json({ ok: true, skipped: 'already published today' })
     }
 
@@ -304,7 +305,7 @@ export async function GET(req) {
       pool = pool.filter(c => c.id !== pick.cand.id)
     }
     if (!cand) {
-      await reportCronRun(JOB, { status: 'success', ms: Date.now() - t0 })
+      await report(JOB, { status: 'success', ms: Date.now() - t0 })
       return NextResponse.json({ ok: true, skipped: 'nothing substantive today', why })
     }
 
@@ -361,10 +362,10 @@ export async function GET(req) {
     if (!publish) {
       await sendCronAlert(`DownRange Daily held for review: "${art.title}". Reason: ${doc.holdReason}. Open it in Sanity (id ${id}).`, { jobId: JOB, bypassCooldown: true }).catch(() => {})
     }
-    await reportCronRun(JOB, { status: 'success', ms: Date.now() - t0 })
+    await report(JOB, { status: 'success', ms: Date.now() - t0 })
     return NextResponse.json({ ok: true, published: publish, social, id, title: art.title, review: log, hold: doc.holdReason || null })
   } catch (err) {
-    await reportCronRun(JOB, { status: 'failed', ms: Date.now() - t0, error: err.message })
+    await report(JOB, { status: 'failed', ms: Date.now() - t0, error: err.message })
     await sendCronAlert(`DownRange Daily failed: ${err.message}`, { jobId: JOB }).catch(() => {})
     return NextResponse.json({ error: err.message }, { status: 500 })
   }
