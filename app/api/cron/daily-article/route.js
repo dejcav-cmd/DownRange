@@ -79,6 +79,24 @@ async function federalRegister() {
   return out.filter(x => !seen.has(x.id) && seen.add(x.id))
 }
 
+// DOJ press releases (public domain) about firearms: used when the Federal Register and bill tracker give nothing solid
+async function dojCandidates() {
+  const out = []
+  try {
+    const r = await fetch('https://www.justice.gov/api/v1/press_releases.json?pagesize=40&sort=date&direction=DESC', { signal: AbortSignal.timeout(20000), headers: { 'User-Agent': 'DownRangeBot/1.0 (+https://downrangeco.com)' } })
+    if (!r.ok) return out
+    const j = await r.json()
+    const since = Date.now() - 4 * 86400000
+    for (const d of j.results || []) {
+      const ts = Number(d.date) > 1e9 ? Number(d.date) * 1000 : Date.parse(d.date)
+      const body = String(d.body || '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim()
+      if (!(ts > since) || !/(firearm|second amendment|\batf\b|machine ?gun|ammunition|carry permit|gun)/i.test(d.title + ' ' + body.slice(0, 600))) continue
+      out.push({ kind: 'doj', id: 'doj-' + (d.uuid || d.url), title: d.title, url: d.url, date: new Date(ts).toISOString().slice(0, 10), abstract: body.slice(0, 2500), rawUrl: '', agencies: 'U.S. Department of Justice' })
+    }
+  } catch {}
+  return out
+}
+
 async function legislationCandidates() {
   const since = new Date(Date.now() - 7 * 86400000).toISOString()
   const rows = await sanity.fetch(
@@ -229,7 +247,7 @@ export async function GET(req) {
     }
 
     const used = await recentlyUsed()
-    const cands = [...(await federalRegister()), ...(await legislationCandidates())].filter(c => c.url && !used.refs.has(c.id))
+    const cands = [...(await federalRegister()), ...(await dojCandidates()), ...(await legislationCandidates())].filter(c => c.url && !used.refs.has(c.id))
     if (!cands.length) throw new Error('no primary-source candidates today')
     let cand = null, why = '', packet = null
     let pool = cands
@@ -237,7 +255,7 @@ export async function GET(req) {
       const pick = await choose(pool, used)
       if (!pick.cand) { why = pick.why; break }
       const pk = await buildPacket(pick.cand)
-      if (pk.text.length >= 4000 || (pk.kind === 'bill' && (pk.abstract || '').length >= 400)) { cand = pick.cand; why = pick.why; packet = pk; break }
+      if (pk.text.length >= 4000 || (pk.kind === 'bill' && (pk.abstract || '').length >= 400) || (pk.kind === 'doj' && ((pk.abstract || '').length + (pk.text || '').length) >= 1500)) { cand = pick.cand; why = pick.why; packet = pk; break }
       pool = pool.filter(c => c.id !== pick.cand.id)
     }
     if (!cand) {
