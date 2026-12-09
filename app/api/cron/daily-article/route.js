@@ -251,7 +251,7 @@ Use approve only if the corrected version is accurate and publishable. Use rejec
   const t = await callAIText({ prompt, useCase: 'default', chain: REVIEWER_CHAIN, maxTokens: 8000 })
   const issues = tag(t, 'issues').split('\n').map(l => l.trim()).filter(Boolean).map(l => { const [sev, problem, fix] = l.split('::').map(x => (x || '').trim()); return { severity: /^major/i.test(sev) ? 'major' : 'minor', problem, fix } })
   const corrected = parseArticle(t)
-  if (!corrected.body) throw new Error('reviewer returned no corrected body')
+  if (!corrected.body) { if (/reject/i.test(tag(t, 'verdict'))) return { verdict: 'reject', issues: [{ severity: 'major', problem: 'reviewer rejected: ' + (tag(t, 'issues') || t).slice(0, 200) }], corrected: {} }; throw new Error('reviewer returned no corrected body: ' + String(t).slice(0, 300).replace(/\s+/g, ' ')) }
   return { verdict: /reject/i.test(tag(t, 'verdict')) ? 'reject' : 'approve', issues, corrected }
 }
 
