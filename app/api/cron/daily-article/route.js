@@ -268,14 +268,14 @@ export async function GET(req) {
     // reviewer, up to 2 rounds; final round must approve with no major issues
     const log = []
     let current = draft, final = null
-    for (let round = 1; round <= 2; round++) {
+    for (let round = 1; round <= 3; round++) {
       const r = await review(packet, current, round)
       const majors = (r.issues || []).filter(i => i.severity === 'major').length
       log.push({ round, verdict: r.verdict, issues: (r.issues || []).length, majors })
       if (r.verdict === 'reject') { final = { reject: true, notes: r.issues }; break }
       current = { ...current, ...r.corrected }
       // round 2 is the verification pass: it must find no major issues in the already-corrected text
-      if (round === 2 && majors === 0) final = { ok: true, article: current }
+      if (round >= 2 && majors === 0) { final = { ok: true, article: current }; break }
       if (round === 1 && (r.issues || []).length === 0) { final = { ok: true, article: current }; log.push({ note: 'clean on first pass' }); break }
     }
     const reviewNotes = JSON.stringify(log) + '\nWhy chosen: ' + why
