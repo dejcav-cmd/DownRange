@@ -294,7 +294,7 @@ export async function GET(req) {
     const cands = (mode === 'research'
       ? await newsStoryCandidates()
       : [...(await federalRegister()), ...(await dojCandidates()), ...(await legislationCandidates())]).filter(c => c.url && !used.refs.has(c.id))
-    if (!cands.length) throw new Error('no primary-source candidates today')
+    if (!cands.length) { await report(JOB, { status: 'warning', ms: Date.now() - t0, details: 'no primary-source candidates today; research retry will run' }); return NextResponse.json({ ok: true, skipped: 'no primary-source candidates today' }) }
     let cand = null, why = '', packet = null
     let pool = cands
     for (let attempt = 0; attempt < 4 && pool.length; attempt++) {

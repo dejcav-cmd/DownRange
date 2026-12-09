@@ -470,7 +470,7 @@ export async function GET(req) {
 
     if (!article) {
       await reportCronRun('blog-writer', {
-        status: 'failed',
+        status: 'warning', // a quality-gate skip is not a crash: no email, visible in Mission Control
         ms: Date.now() - t0,
         error: `Failed to produce a publishable article for topic "${topicData.topic}" (quality gate or image search failed)`,
       })
