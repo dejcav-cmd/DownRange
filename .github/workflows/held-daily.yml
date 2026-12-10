@@ -1,0 +1,19 @@
+name: Held daily peek
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests -q && python3 scripts/held_daily.py
+        env:
+          SANITY_API_TOKEN: ${{ secrets.SANITY_TOKEN }}
+      - run: |
+          git config user.email "dj@downrangeco.com"
+          git config user.name "DownRange Co. Team"
+          git add docs/held-daily.json
+          git commit -m "chore: held daily peek" || exit 0
+          git pull --rebase -q && git push
