@@ -216,6 +216,22 @@ Return ONLY these tags, nothing else:
 }
 
 // ── 4. REVIEWER ──────────────────────────────────────────────────────────────
+// Exact runs of 9+ words that a draft shares with its source packet. Handed to the reviewer so copied
+// wording is rewritten deterministically instead of being rediscovered (and re-flagged) every round.
+function copiedRuns(draftHtml, packetStr, n = 9, max = 8) {
+  const w = (t) => String(t || '').replace(/<[^>]+>/g, ' ').replace(/[^A-Za-z0-9$%.'-]+/g, ' ').trim().split(/\s+/).filter(Boolean)
+  const d = w(draftHtml), sw = w(packetStr).map(x => x.toLowerCase())
+  const grams = new Set(); for (let i = 0; i + n <= sw.length; i++) grams.add(sw.slice(i, i + n).join(' '))
+  const out = []; let i = 0
+  while (i + n <= d.length && out.length < max) {
+    if (grams.has(d.slice(i, i + n).map(x => x.toLowerCase()).join(' '))) {
+      let j = i + n; while (j < d.length && grams.has(d.slice(j - n + 1, j + 1).map(x => x.toLowerCase()).join(' '))) j++
+      out.push(d.slice(i, j).join(' ')); i = j
+    } else i++
+  }
+  return out
+}
+
 async function review(p, d, round) {
   const prompt = `You are the senior fact-checking editor at DownRange. A staff writer drafted the article below from a source packet. Your job: make sure it contains NO mistakes, then correct it. Review round ${round}.
 
@@ -230,7 +246,7 @@ CHECK, in order:
 
 SOURCE PACKET
 ${packetText(p)}
-
+${(() => { const c = copiedRuns(d.body, packetText(p)); return c.length ? '\nCOPIED RUNS FOUND BY AUTOMATIC CHECK (each is 9+ words identical to the packet; rewrite every one in your own words, then it is not an issue):\n- ' + c.join('\n- ') + '\n' : '' })()}
 DRAFT
 Title: ${d.title}
 Dek: ${d.dek}
