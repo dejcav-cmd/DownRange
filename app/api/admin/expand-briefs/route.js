@@ -74,7 +74,7 @@ ${src}`
   try {
     const raw = await callAIText({ prompt, useCase: 'news', chain: 'anthropic:claude-sonnet-5-5', maxTokens: 900 })
     o = JSON.parse((raw.match(/\{[\s\S]*\}/) || [''])[0])
-  } catch { return { id: d._id, title: d.title, ok: false, why: 'write failed', url: p.url } }
+  } catch (e) { return { id: d._id, title: d.title, ok: false, why: 'write failed: ' + String((e && e.message) || e).slice(0, 70), url: p.url } }
   const section = String(o.section || '').trim()
   if (!o.match || !section) return { id: d._id, title: d.title, ok: false, why: 'source not same event', url: p.url }
   const n = section.split(/\s+/).length
