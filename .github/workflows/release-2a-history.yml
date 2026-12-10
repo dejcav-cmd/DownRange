@@ -11,6 +11,8 @@ on:
     - cron: '15 18,19,20,22 5,8,11,14,17,20,23,26,29 12 *'
     - cron: '15 18,19,20,22 1,4,7,10,13,16,19 1 *'
     - cron: '45 17 1,4,7,10,13,16,19 1 *'
+    # catch-up: every 4 hours through the series; posts the latest due chapter that is not in the log yet
+    - cron: '17 */4 * 12,1 *'
   workflow_dispatch:
     inputs:
       chapter:

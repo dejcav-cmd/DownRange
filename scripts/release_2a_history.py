@@ -30,18 +30,25 @@ COPY = {
 
 now = datetime.datetime.utcnow()
 today = now.strftime("%Y-%m-%d")
+log = json.load(open(LOG)) if os.path.exists(LOG) else []
+logged = {e.get("n") for e in log if e.get("posted")}
+def _due(c):
+    t = datetime.datetime.strptime(c["releaseAt"], "%Y-%m-%dT%H:%M:%SZ")
+    # due from 45 min before the slot (the job waits for it) until 4 days after, so a dropped or late
+    # scheduled run still posts the chapter instead of skipping it when the UTC date has rolled over
+    return t - datetime.timedelta(minutes=45) <= now and now - t <= datetime.timedelta(days=4)
 if FORCE:
     ch = next(c for c in SCHED if str(c["n"]) == FORCE)
 else:
-    ch = next((c for c in SCHED if c["releaseAt"][:10] == today), None)
+    pending = [c for c in SCHED if _due(c) and c["n"] not in logged]
+    ch = pending[-1] if pending else None
 if not ch:
-    print("No chapter scheduled for", today); raise SystemExit(0)
+    print("No unposted chapter due at", now.isoformat()); raise SystemExit(0)
 
-log = json.load(open(LOG)) if os.path.exists(LOG) else []
 if any(e.get("n") == ch["n"] and e.get("posted") for e in log):
     print("Chapter already released and posted:", ch["n"]); raise SystemExit(0)
 
-if EVENT == "schedule":
+if EVENT == "schedule" and ch["releaseAt"][:10] == today:
     target = now.replace(hour=17, minute=30, second=0, microsecond=0)
     wait = (target - now).total_seconds()
     if 0 < wait <= 45 * 60:
@@ -126,7 +133,7 @@ if failed and len(failed) < len(posts):
 ok_any = any(v["ok"] for v in res.values())
 print(json.dumps(res, indent=2))
 if ok_any:
-    log.append({"n": ch["n"], "date": today, "at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "blog": blog_ok, "posted": True, "results": res})
+    log.append({"n": ch["n"], "date": ch["releaseAt"][:10], "at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "blog": blog_ok, "posted": True, "results": res})
     os.makedirs(os.path.dirname(LOG), exist_ok=True); json.dump(log, open(LOG, "w"), indent=2)
 else:
     print("Nothing posted; not logging so the backup run can retry"); sys.exit(1)
