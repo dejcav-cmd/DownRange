@@ -3,6 +3,7 @@ import crypto from 'crypto'
 import { fetchSourceFacts } from '@/lib/sourceFacts.js'
 import { policyFor } from '@/lib/sourcePolicy.js'
 import { tooSimilar } from '@/lib/similarity.js'
+import { buildRecordSection, insertBlock, wordCountOf, INDEX_WORDS } from '@/lib/primarySource.js'
 import { guardWriter, findBlockedWriter, markBlockedSource, isBlockedSource } from '@/lib/writerBlacklist.js'
 import { MIN_PUBLISH_WORDS, TARGET_WORDS, wordsOf } from '@/lib/articleQuality.js'
 
@@ -226,6 +227,15 @@ Start with { end with }. No markdown fences.`
 // For outlets we do not have rights to rewrite: our own headline, one summary sentence and 2-4 plain facts,
 // then the page links to the original. Built only from the title and the short RSS excerpt the outlet itself
 // publishes for syndication. No page text is fetched. A draft that overlaps the source wording is rejected.
+// Keeps the per-run cost and time bounded on a warm serverless instance: at most 3 record searches per 10 minutes.
+const _recordRuns = []
+function recordBudgetOk() {
+  const now = Date.now()
+  while (_recordRuns.length && now - _recordRuns[0] > 600000) _recordRuns.shift()
+  if (_recordRuns.length >= 3) return false
+  _recordRuns.push(now); return true
+}
+
 async function briefFromSource(item, opts = {}) {
   const lang = opts.lang || 'en'
   const src = `${item.title || ''}\n${(item.description || item.content || item.contentSnippet || '').slice(0, 500)}`
@@ -267,7 +277,18 @@ Return ONLY JSON:
       const whyH = lang === 'pt-BR' ? 'Por que importa' : 'Why it matters'
       const why = matters ? `<h3>${whyH}</h3><p>${esc(matters)}</p>` : ''
       const body = `<p>${esc(p.summary)}</p><h3>${heading}</h3><ul>${facts.map((f) => `<li>${esc(f)}</li>`).join('')}</ul>${why}<p><em>${esc(note)}</em></p>`
-      return { title: p.title, summary: p.summary, body, category: p.category, urgencyScore: p.urgencyScore, tags: p.tags, relatedStates: p.relatedStates, isBreaking: !!p.isBreaking, format: 'brief' }
+      // Rule: law and breaking briefs get a "What the record shows" section written only from an open
+      // government or court primary source, so they reach the indexing length without padding or copying.
+      // If no matching primary source is found the brief publishes as is (thin briefs stay noindex).
+      let finalBody = body
+      if (!opts.noExpand && lang === 'en' && ['law', 'breaking'].includes(p.category) && recordBudgetOk()) {
+        try {
+          const r = await buildRecordSection({ title: p.title, date: item.pubDate || item.publishedAt || new Date().toISOString(), briefText: body })
+          if (r.ok) { const next = insertBlock(body, r.block); if (wordCountOf(next) >= INDEX_WORDS) finalBody = next }
+          else console.log('[BRIEF] no record section:', r.why, '|', (p.title || '').slice(0, 50))
+        } catch (e) { console.warn('[BRIEF] record section failed:', e.message) }
+      }
+      return { title: p.title, summary: p.summary, body: finalBody, category: p.category, urgencyScore: p.urgencyScore, tags: p.tags, relatedStates: p.relatedStates, isBreaking: !!p.isBreaking, format: 'brief' }
     } catch (e) { console.warn('[BRIEF] draft failed:', e.message) }
   }
   return null
