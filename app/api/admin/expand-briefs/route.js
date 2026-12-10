@@ -21,7 +21,7 @@ const sanity = createClient({
 const esc = (t) => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
 const strip = (h) => String(h || '').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim()
 const wc = (h) => strip(h).split(/\s+/).filter(Boolean).length
-const WHERE = `_type=="newsArticle" && approved==true && format=="brief" && daily!=true && category in ["law","breaking"] && length(body) < 3500 && !(body match "*What the record shows*") && !defined(expandTried)`
+const WHERE = `_type=="newsArticle" && approved==true && format=="brief" && daily!=true && category in ["law","breaking"] && length(body) < 3500 && !(body match "*What the record shows*") && !defined(expandTried) && coalesce(expandTries, 0) < 2`
 
 async function findPrimary(d) {
   const key = process.env.ANTHROPIC_API_KEY
@@ -85,7 +85,7 @@ ${src}`
   const n = section.split(/\s+/).length
   if (n < 80 || n > 170) return { id: d._id, title: d.title, ok: false, why: 'length ' + n, url: p.url }
   if (/^(i |as an ai|here)/i.test(section)) return { id: d._id, title: d.title, ok: false, why: 'refusal', url: p.url }
-  if (tooSimilar(section, src, { maxRatio: 0.15, maxRun: 7 }).reject) return { id: d._id, title: d.title, ok: false, why: 'too close to source', url: p.url }
+  if (tooSimilar(section, src, { maxRatio: 0.25, maxRun: 10 }).reject) return { id: d._id, title: d.title, ok: false, why: 'too close to source', url: p.url }
   const known = new Set([...numsOf(src), ...numsOf(brief)])
   const bad = numsOf(section).filter(x => x.replace(/\D/g, '').length >= 2 && !known.has(x))
   if (bad.length) return { id: d._id, title: d.title, ok: false, why: 'unsupported number ' + bad[0], url: p.url }
@@ -114,7 +114,12 @@ export async function POST(req) {
       const d = queue.shift()
       const r = await expandOne(d, dryRun)
       results.push(r)
-      if (!r.ok && !dryRun) await sanity.patch(d._id).set({ expandTried: true, expandNote: String(r.why || '').slice(0, 80) }).commit().catch(() => {})
+      if (!r.ok && !dryRun) {
+        // Transient failures (search/write/unreadable) get a second attempt on a later call; the rest are final.
+        const transient = /^(search|write failed|primary unreadable|no json)/.test(String(r.why || ''))
+        const patch = sanity.patch(d._id).set({ expandNote: String(r.why || '').slice(0, 80) }).setIfMissing({ expandTries: 0 }).inc({ expandTries: 1 })
+        await (transient ? patch : patch.set({ expandTried: true })).commit().catch(() => {})
+      }
     }
   }
   await Promise.all([worker(), worker(), worker()])
