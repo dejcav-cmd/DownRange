@@ -3,29 +3,66 @@
   "dryRun": true,
   "remaining": 337,
   "ok": 1,
-  "failed": 2,
+  "failed": 8,
   "results": [
-   {
-    "id": "news-8c44e80aa1cab897b5ec266e4523d83f",
-    "title": "Gun Rights Group Submits Reply in Supreme Court Stun Gun Challenge",
-    "ok": false,
-    "why": "unsupported number 7",
-    "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-46.html"
-   },
    {
     "id": "news-0fa49a086aa6ff0338227a6b74dd6fb5",
     "title": "Gun Owners of America Criticizes Concessions Made by Pro-Gun Lawyers at High Court",
-    "ok": true,
-    "url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-238_jiek.pdf",
-    "words": 234,
-    "section": "The Supreme Court's official transcript covers oral argument held December 2, 2026, beginning at 10:05 a.m. It involves two consolidated cases: No. 25-238, Khaya v. Cook County, Illinois, and No. 25-566, Grant v. Higgins, a Connecticut matter naming the state's emergency services commissioner in his official capacity. The transcript runs 163 pages and is marked as subject to final review. Peter Patterson argued for the petitioners, the Solicitor General argued for the United States as amicus supporting them, and Elizabeth Prelogar argued for the respondents. In his opening, Patterson framed the dispute as a Heller application and said the AR-15 is not an exception for arms outside common use. Justices Thomas and Sotomayor questioned him on historical basis and public carry. The Court has yet to issue a decision; the justices act next."
+    "ok": false,
+    "why": "url not in results"
+   },
+   {
+    "id": "news-6aa186f6cf7487496d5edccece417e33",
+    "title": "Gun Rights Group Revives Court Bid Against California Firearm and Ammunition Excise Tax",
+    "ok": false,
+    "why": "no primary"
    },
    {
     "id": "news-180f47b55b31ed3c640f4261f966ac28",
     "title": "Gun Rights Group Submits Rebuttal to Supreme Court in 3D-Printing Dispute",
     "ok": false,
-    "why": "write failed: Unexpected end of JSON input",
+    "why": "unsupported number 184",
     "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-184.html"
+   },
+   {
+    "id": "news-8c44e80aa1cab897b5ec266e4523d83f",
+    "title": "Gun Rights Group Submits Reply in Supreme Court Stun Gun Challenge",
+    "ok": true,
+    "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-46.html",
+    "words": 231,
+    "section": "The Supreme Court docket for No. 26-46, Calce v. City of New York, lists a petition for certiorari filed July 7, 2026, and docketed July 10. It seeks review of a Second Circuit decision dated April 13, 2026 (case 25-861). The City waived its right to respond on August 6, and amicus briefs were filed August 7 and August 10. The Court then requested a response on September 8. After an extension was granted on September 28, the City filed its opposition November 23. Petitioners' reply was submitted December 9, and the same day the case was distributed for the January 8, 2027 conference. The Court acts next, at that conference. The docket entry does not record any ruling on the petition."
+   },
+   {
+    "id": "news-b1952e829665bdc18630f0689e62906b",
+    "title": "Gun Rights Group Seeks Early Win Against California's 11% Firearms Tax",
+    "ok": false,
+    "why": "no primary"
+   },
+   {
+    "id": "news-deef715401fb95c7194446306f79506e",
+    "title": "Gun Industry Group Appeals Illinois Assault Weapon Restrictions to High Court",
+    "ok": false,
+    "why": "no primary"
+   },
+   {
+    "id": "news-66ac81a929315415f13b617c115cd56f",
+    "title": "Full Ninth Circuit Court Sustains California's Ban on Open Carry",
+    "ok": false,
+    "why": "too close to source",
+    "url": "https://cdn.ca9.uscourts.gov/datastore/opinions/2026/12/08/24-565.pdf"
+   },
+   {
+    "id": "news-57073e217301b991410a85fa47067359",
+    "title": "Firearms Group Asks High Court to Review Illinois Magazine Restriction",
+    "ok": false,
+    "why": "no primary"
+   },
+   {
+    "id": "news-cd8c9ebc2a008bdff03f95be3cddcd6f",
+    "title": "Federal Agency Plans Update to Decades-Old Dealer License Ownership Rule",
+    "ok": false,
+    "why": "too close to source",
+    "url": "https://www.atf.gov/news/press-releases/atf-proposes-rule-to-clarify-firearms-license-processes-when-business-entities-change-control"
    }
   ]
  }
