@@ -70,11 +70,16 @@ Reply with JSON only: {"match":true|false,"section":"<text>"}
 
 (B) SOURCE (${p.url}):
 ${src}`
-  let o
-  try {
-    const raw = await callAIText({ prompt, useCase: 'news', chain: 'anthropic:claude-sonnet-5-5', maxTokens: 900 })
-    o = JSON.parse((raw.match(/\{[\s\S]*\}/) || [''])[0])
-  } catch (e) { return { id: d._id, title: d.title, ok: false, why: 'write failed: ' + String((e && e.message) || e).slice(0, 70), url: p.url } }
+  let o = null, lastErr = ''
+  for (let a = 0; a < 2 && !o; a++) {
+    try {
+      const raw = await callAIText({ prompt, useCase: 'news', chain: 'anthropic:claude-sonnet-5-5', maxTokens: 1500 })
+      const m = String(raw || '').match(/\{[\s\S]*\}/)
+      if (!m) { lastErr = 'no json: ' + String(raw || '').slice(0, 60).replace(/\s+/g, ' '); continue }
+      o = JSON.parse(m[0])
+    } catch (e) { lastErr = String((e && e.message) || e).slice(0, 70) }
+  }
+  if (!o) return { id: d._id, title: d.title, ok: false, why: 'write failed: ' + lastErr, url: p.url }
   const section = String(o.section || '').trim()
   if (!o.match || !section) return { id: d._id, title: d.title, ok: false, why: 'source not same event', url: p.url }
   const n = section.split(/\s+/).length
@@ -82,7 +87,7 @@ ${src}`
   if (/^(i |as an ai|here)/i.test(section)) return { id: d._id, title: d.title, ok: false, why: 'refusal', url: p.url }
   if (tooSimilar(section, src, { maxRatio: 0.15, maxRun: 7 }).reject) return { id: d._id, title: d.title, ok: false, why: 'too close to source', url: p.url }
   const known = new Set([...numsOf(src), ...numsOf(brief)])
-  const bad = numsOf(section).filter(x => !known.has(x))
+  const bad = numsOf(section).filter(x => x.replace(/\D/g, '').length >= 2 && !known.has(x))
   if (bad.length) return { id: d._id, title: d.title, ok: false, why: 'unsupported number ' + bad[0], url: p.url }
   const host = hostOf(p.url)
   const block = `<h3>What the record shows</h3><p>${esc(section)}</p><p>Primary source: <a href="${esc(p.url)}" rel="noopener nofollow" target="_blank">${esc(host)}</a></p>`
