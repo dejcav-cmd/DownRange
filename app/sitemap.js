@@ -91,7 +91,7 @@ export default async function sitemap() {
       // No cap: the old [0...2000] silently dropped ~470 older articles
       sanity.fetch(
         `*[_type == "newsArticle" && approved == true && defined(publishedAt) && defined(slug.current)]
-         | order(publishedAt desc) [0...20000] { slug, publishedAt }`
+         | order(publishedAt desc) [0...20000] { slug, publishedAt, "shortBody": select(length(body) < 3500 => body, null) }`
       ).catch(() => []),
       sanity.fetch(
         `*[_type == "blogPost" && status == "published" && category != "history" && defined(slug.current)]
@@ -110,7 +110,10 @@ export default async function sitemap() {
     const d = v => (v ? new Date(v) : undefined)
     const latestNews = articles[0]?.publishedAt
 
-    const articleUrls = articles.map(a => ({
+    // Articles under 150 words are served noindex (app/news/[slug]/page.js), so keep them out of the
+    // sitemap too: listing noindex URLs is what produced the "Excluded by noindex" and soft-404 reports.
+    const isThin = a => a.shortBody != null && a.shortBody.replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length < 150
+    const articleUrls = articles.filter(a => !isThin(a)).map(a => ({
       url:             `${BASE}/news/${a.slug.current}`,
       lastModified:    d(a.publishedAt),
       priority:        0.7,

@@ -12,13 +12,15 @@ export async function GET() {
   const articles = await client.fetch(
     `*[_type=="newsArticle" && approved==true && publishedAt > $cutoff]
      | order(publishedAt desc)[0...1000]
-     { title, slug, publishedAt, _updatedAt, imageUrl, "heroImg": heroImage.asset->url, source, category }`,
+     { title, slug, publishedAt, _updatedAt, imageUrl, "heroImg": heroImage.asset->url, source, category, "shortBody": select(length(body) < 3500 => body, null) }`,
     { cutoff }
   ).catch(() => [])
 
   const esc = s => (s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 
-  const items = articles.map(a => {
+  // Under-150-word articles are noindex on the page, so leave them out of the news sitemap as well
+  const isThin = a => a.shortBody != null && a.shortBody.replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length < 150
+  const items = articles.filter(a => !isThin(a)).map(a => {
     const url  = `https://www.downrangeco.com/news/${a.slug?.current}`
     const date = a._updatedAt || a.publishedAt || new Date().toISOString()
     const img  = a.heroImg || a.imageUrl || null
