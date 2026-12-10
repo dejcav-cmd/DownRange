@@ -317,7 +317,7 @@ export async function GET(req) {
     for (let round = 1; round <= 3; round++) {
       const r = await review(packet, current, round)
       const majors = (r.issues || []).filter(i => i.severity === 'major').length
-      log.push({ round, verdict: r.verdict, issues: (r.issues || []).length, majors })
+      log.push({ round, verdict: r.verdict, issues: (r.issues || []).length, majors, majorList: (r.issues || []).filter(i => i.severity === 'major').map(i => String(i.problem || '').slice(0, 160)) })
       if (r.verdict === 'reject') { final = { reject: true, notes: r.issues }; break }
       current = { ...current, ...r.corrected }
       // round 2 is the verification pass: it must find no major issues in the already-corrected text
@@ -360,7 +360,7 @@ export async function GET(req) {
     let social = null
     if (publish) social = await blastSocial(sanity, id, doc.slug.current).catch(e => ({ error: e.message }))
     if (!publish) {
-      await sendCronAlert(`DownRange Daily held for review: "${art.title}". Reason: ${doc.holdReason}. Open it in Sanity (id ${id}).`, { jobId: JOB, bypassCooldown: true }).catch(() => {})
+      await sendCronAlert(`DownRange Daily held for review: "${art.title}". Reason: ${doc.holdReason}.${(() => { const l = [...log].reverse().find(x => x.majorList && x.majorList.length); return l ? ' Open issues: ' + l.majorList.join(' | ').slice(0, 500) + '.' : '' })()} Open it in Sanity (id ${id}).`, { jobId: JOB, bypassCooldown: true }).catch(() => {})
     }
     await report(JOB, { status: 'success', ms: Date.now() - t0 })
     return NextResponse.json({ ok: true, published: publish, social, id, title: art.title, review: log, hold: doc.holdReason || null })
