@@ -1,0 +1,30 @@
+name: Expand thin law briefs
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: dry or run
+        default: dry
+      limit:
+        description: briefs per call
+        default: "6"
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run
+        env:
+          ADMIN_KEY: ${{ secrets.ADMIN_KEY }}
+          MODE: ${{ github.event.inputs.mode }}
+          LIMIT: ${{ github.event.inputs.limit }}
+        run: python3 scripts/expand_briefs.py
+      - run: |
+          git config user.email "dj@downrangeco.com"
+          git config user.name "DownRange Co. Team"
+          git add docs/expand-briefs-*.json
+          git commit -m "chore: expand-briefs result" || exit 0
+          git pull --rebase -q && git push
