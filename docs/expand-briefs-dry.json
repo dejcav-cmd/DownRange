@@ -2,47 +2,30 @@
  {
   "dryRun": true,
   "remaining": 337,
-  "ok": 0,
-  "failed": 6,
+  "ok": 1,
+  "failed": 2,
   "results": [
-   {
-    "id": "news-180f47b55b31ed3c640f4261f966ac28",
-    "title": "Gun Rights Group Submits Rebuttal to Supreme Court in 3D-Printing Dispute",
-    "ok": false,
-    "why": "write failed",
-    "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-184.html"
-   },
-   {
-    "id": "news-0fa49a086aa6ff0338227a6b74dd6fb5",
-    "title": "Gun Owners of America Criticizes Concessions Made by Pro-Gun Lawyers at High Court",
-    "ok": false,
-    "why": "write failed",
-    "url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-238_jiek.pdf"
-   },
    {
     "id": "news-8c44e80aa1cab897b5ec266e4523d83f",
     "title": "Gun Rights Group Submits Reply in Supreme Court Stun Gun Challenge",
     "ok": false,
-    "why": "write failed",
+    "why": "unsupported number 7",
     "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-46.html"
    },
    {
-    "id": "news-b1952e829665bdc18630f0689e62906b",
-    "title": "Gun Rights Group Seeks Early Win Against California's 11% Firearms Tax",
-    "ok": false,
-    "why": "no primary"
+    "id": "news-0fa49a086aa6ff0338227a6b74dd6fb5",
+    "title": "Gun Owners of America Criticizes Concessions Made by Pro-Gun Lawyers at High Court",
+    "ok": true,
+    "url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-238_jiek.pdf",
+    "words": 234,
+    "section": "The Supreme Court's official transcript covers oral argument held December 2, 2026, beginning at 10:05 a.m. It involves two consolidated cases: No. 25-238, Khaya v. Cook County, Illinois, and No. 25-566, Grant v. Higgins, a Connecticut matter naming the state's emergency services commissioner in his official capacity. The transcript runs 163 pages and is marked as subject to final review. Peter Patterson argued for the petitioners, the Solicitor General argued for the United States as amicus supporting them, and Elizabeth Prelogar argued for the respondents. In his opening, Patterson framed the dispute as a Heller application and said the AR-15 is not an exception for arms outside common use. Justices Thomas and Sotomayor questioned him on historical basis and public carry. The Court has yet to issue a decision; the justices act next."
    },
    {
-    "id": "news-6aa186f6cf7487496d5edccece417e33",
-    "title": "Gun Rights Group Revives Court Bid Against California Firearm and Ammunition Excise Tax",
+    "id": "news-180f47b55b31ed3c640f4261f966ac28",
+    "title": "Gun Rights Group Submits Rebuttal to Supreme Court in 3D-Printing Dispute",
     "ok": false,
-    "why": "no primary"
-   },
-   {
-    "id": "news-deef715401fb95c7194446306f79506e",
-    "title": "Gun Industry Group Appeals Illinois Assault Weapon Restrictions to High Court",
-    "ok": false,
-    "why": "no primary"
+    "why": "write failed: Unexpected end of JSON input",
+    "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-184.html"
    }
   ]
  }
