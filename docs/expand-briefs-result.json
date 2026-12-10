@@ -1,0 +1,1121 @@
+[
+ {
+  "dryRun": false,
+  "remaining": 329,
+  "ok": 1,
+  "failed": 8,
+  "detail": [
+   {
+    "title": "Gun Owners of America Criticizes Concessions Made by Pro-Gun",
+    "ok": false,
+    "why": "url not in results",
+    "words": null
+   },
+   {
+    "title": "Gun Rights Group Submits Reply in Supreme Court Stun Gun Cha",
+    "ok": true,
+    "why": null,
+    "words": 233
+   },
+   {
+    "title": "Gun Rights Group Submits Rebuttal to Supreme Court in 3D-Pri",
+    "ok": false,
+    "why": "unsupported number 184",
+    "words": null
+   },
+   {
+    "title": "Gun Rights Group Seeks Early Win Against California's 11% Fi",
+    "ok": false,
+    "why": "no primary",
+    "words": null
+   },
+   {
+    "title": "Gun Rights Group Revives Court Bid Against California Firear",
+    "ok": false,
+    "why": "no primary",
+    "words": null
+   },
+   {
+    "title": "Gun Industry Group Appeals Illinois Assault Weapon Restricti",
+    "ok": false,
+    "why": "primary unreadable",
+    "words": null
+   },
+   {
+    "title": "Full Ninth Circuit Court Sustains California's Ban on Open C",
+    "ok": false,
+    "why": "too close to source",
+    "words": null
+   },
+   {
+    "title": "Firearms Group Asks High Court to Review Illinois Magazine R",
+    "ok": false,
+    "why": "no primary",
+    "words": null
+   },
+   {
+    "title": "Federal Agency Plans Update to Decades-Old Dealer License Ow",
+    "ok": false,
+    "why": "too close to source",
+    "words": null
+   }
+  ]
+ },
+ {
+  "dryRun": false,
+  "remaining": 321,
+  "ok": 1,
+  "failed": 8,
+  "detail": [
+   {
+    "title": "Gun Industry Group Appeals Illinois Assault Weapon Restricti",
+    "ok": false,
+    "why": "no primary",
+    "words": null
+   },
+   {
+    "title": "Gun Rights Groups Ask High Court to Hear Illinois Weapons Ca",
+    "ok": false,
+    "why": "no primary",
+    "words": null
+   },
+   {
+    "title": "California Gun Stores Face New 24/7 Recording Requirement",
+    "ok": false,
+    "why": "too close to source",
+    "words": null
+   },
+   {
+    "title": "Cochise County Declines Charges Against Saint David Homeowne",
+    "ok": false,
+    "why": "no primary",
+    "words": null
+   },
+   {
+    "title": "Justice Department Takes Glendale to Court Over Carry Permit",
+    "ok": false,
+    "why": "unsupported number 1971",
+    "words": null
+   },
+   {
+    "title": "Ontario Leader Urges Ottawa to Shield Home Defenders From Pr",
+    "ok": false,
+    "why": "host not open: fordmpp.ca",
+    "words": null
+   },
+   {
+    "title": "Appeals Court Reopens Dispute Over Gun Ban Tied to DUI Recor",
+    "ok": true,
+    "why": null,
+    "words": 261
+   },
+   {
+    "title": "Federal probe of Missouri farmer Jordan Derrick reportedly e",
+    "ok": false,
+    "why": "primary unreadable",
+    "words": null
+   },
+   {
+    "title": "Oregon High Court Largely Sustains Measure 114 Gun Limits Am",
+    "ok": false,
+    "why": "too close to source",
+    "words": null
+   }
+  ]
+ },
+ {
+  "dryRun": false,
+  "remaining": 313,
+  "ok": 3,
+  "failed": 6,
+  "detail": [
+   {
+    "title": "Carolina House GOP Stalls Permitless Carry Override for Eigh",
+    "ok": false,
+    "why": "url not in results",
+    "words": null
+   },
+   {
+    "title": "Federal probe of Missouri farmer Jordan Derrick reportedly e",
+    "ok": false,
+    "why": "primary unreadable",
+    "words": null
+   },
+   {
+    "title": "Supreme Court Firearms Docket Update Posted for December 202",
+    "ok": false,
+    "why": "too close to source",
+    "words": null
+   },
+   {
+    "title": "Virginia Set to Drop Carry Recognition for Fourteen States",
+    "ok": true,
+    "why": null,
+    "words": 268
+   },
+   {
+    "title": "Britain Plans Crossbow Restrictions and Knife Seller Licensi",
+    "ok": false,
+    "why": "host not open: gov.uk",
+    "words": null
+   },
+   {
+    "title": "Rhode Island's New Rifle Restriction Faces Doubts Ahead of H",
+    "ok": false,
+    "why": "url not in results",
+    "words": null
+   },
+   {
+    "title": "High Court Weighs Rifle Ban Challenges From Illinois and Con",
+    "ok": false,
+    "why": "primary unreadable",
+    "words": null
+   },
+   {
+    "title": "Justice Thomas Challenges Lawyer to Cite Historical Preceden",
+    "ok": true,
+    "why": null,
+    "words": 239
+   },
+   {
+    "title": "High Court Weighs Challenges to Illinois and Connecticut Rif",
+    "ok": true,
+    "why": null,
+    "words": 189
+   }
+  ]
+ },
+ {
+  "dryRun": false,
+  "remaining": 307,
+  "ok": 2,
+  "failed": 7,
+  "detail": [
+   {
+    "title": "High Court Weighs Rifle Ban Challenges From Illinois and Con",
+    "ok": false,
+    "why": "url not in results",
+    "words": null
+   },
+   {
+    "title": "High Court Hears Challenges to Two Semi-Auto Rifle Bans",
+    "ok": false,
+    "why": "url not in results",
+    "words": null
+   },
+   {
+    "title": "Texas Gun Group Seeks Clarity on Incoming AG's Carry Law Sta",
+    "ok": false,
+    "why": "url not in results",
+    "words": null
+   },
+   {
+    "title": "Brief Argues AR-15 Ballistics Resemble Select-Fire M-16 Rifl",
+    "ok": true,
+    "why": null,
+    "words": 237
+   },
+   {
+    "title": "Newsom Argues Assault Weapon Bans Save Lives as High Court H",
+    "ok": false,
+    "why": "url not in results",
+    "words": null
+   },
+   {
+    "title": "Gorsuch Points to Revolvers' Past Labeling in Assault-Weapon",
+    "ok": false,
+    "why": "primary unreadable",
+    "words": null
+   },
+   {
+    "title": "Sotomayor Questions AR-15 Hunting Use During High Court Argu",
+    "ok": true,
+    "why": null,
+    "words": 255
+   },
+   {
+    "title": "Supreme Court Hears Challenges to Semi-Automatic Rifle Bans",
+    "ok": false,
+    "why": "primary unreadable",
+    "words": null
+   },
+   {
+    "title": "Solicitor General Cites Unnamed Army Officer During Justices",
+    "ok": false,
+    "why": "primary unreadable",
+    "words": null
+   }
+  ]
+ },
+ {
+  "dryRun": false,
+  "remaining": 299,
+  "ok": 4,
+  "failed": 5,
+  "detail": [
+   {
+    "title": "Supreme Court Hears Challenges to Semi-Automatic Rifle Bans",
+    "ok": false,
+    "why": "primary unreadable",
+    "words": null
+   },
+   {
+    "title": "Gorsuch Points to Revolvers' Past Labeling in Assault-Weapon",
+    "ok": true,
+    "why": null,
+    "words": 237
+   },
+   {
+    "title": "Solicitor General Cites Unnamed Army Officer During Justices",
+    "ok": true,
+    "why": null,
+    "words": 211
+   },
+   {
+    "title": "Summit Council Member Reverses Course on Proposed Gun Shop P",
+    "ok": false,
+    "why": "host not open: cityofsummitlegalnotices.org",
+    "words": null
+   },
+   {
+    "title": "Justice Alito Questions Government Lawyer on Pistol Magazine",
+    "ok": true,
+    "why": null,
+    "words": 195
+   },
+   {
+    "title": "Federal Solicitor General Argues AR-15 Bans Still Face Histo",
+    "ok": false,
+    "why": "primary unreadable",
+    "words": null
+   },
+   {
+    "title": "Alito Presses Counsel on Pre-AR-15 Semiautomatic Rifles at H",
+    "ok": false,
+    "why": "url not in results",
+    "words": null
+   },
+   {
+    "title": "Sotomayor Downplays AR-15 Use for Hunting and Home Defense a",
+    "ok": true,
+    "why": null,
+    "words": 267
+   },
+   {
+    "title": "High Court to Weigh AR-15 Protections in Two Cases",
+    "ok": false,
+    "why": "url not in results",
+    "words": null
+   }
+  ]
+ },
+ {
+  "dryRun": false,
+  "remaining": 290,
+  "ok": 2,
+  "failed": 7,
+  "detail": [
+   {
+    "title": "Wisconsin Democrats Eye Expanded Gun Restrictions After Asse",
+    "ok": false,
+    "why": "no primary",
+    "words": null
+   },
+   {
+    "title": "North Carolina House Faces Deadline on Permitless Carry Bill",
+    "ok": true,
+    "why": null,
+    "words": 231
+   },
+   {
+    "title": "Federal Solicitor General Argues AR-15 Bans Still Face Histo",
+    "ok": false,
+    "why": "primary unreadable",
+    "words": null
+   },
+   {
+    "title": "Queens Man Receives Nearly Decade in Prison Over Homemade Fi",
+    "ok": false,
+    "why": "no primary",
+    "words": null
+   },
+   {
+    "title": "North Carolina Senate Bill 50 Awaits House Action on Permitl",
+    "ok": true,
+    "why": null,
+    "words": 253
+   },
+   {
+    "title": "Appeals Court Reopens Suits Against New York City Gun Limits",
+    "ok": false,
+    "why": "too close to source",
+    "words": null
+   },
+   {
+    "title": "Blumenthal Says Democrats May Expand Court Over AR-15 Ruling",
+    "ok": false,
+    "why": "too close to source",
+    "words": null
+   },
+   {
+    "title": "Home Gunmaker Receives 9.5-Year New York Prison Term",
+    "ok": false,
+    "why": "no primary",
+    "words": null
+   },
+   {
+    "title": "Lamont Asks High Court to Preserve Connecticut's Rifle Restr",
+    "ok": false,
+    "why": "url not in results",
+    "words": null
+   }
+  ]
+ },
+ {
+  "dryRun": false,
+  "remaining": 281,
+  "ok": 1,
+  "failed": 8,
+  "detail": [
+   {
+    "title": "Florida Police Clear Towing Yard Shooter, Citing Self-Defens",
+    "ok": false,
+    "why": "host not open: fwb.org",
+    "words": null
+   },
+   {
+    "title": "Philadelphia Armed Civilian Stops Knife Robbery With Fatal S",
+    "ok": false,
+    "why": "no primary",
+    "words": null
+   },
+   {
+    "title": "Florida City Pays $40,000 to End Gun-Ban Signage Dispute",
+    "ok": false,
+    "why": "host not open: citystaug.com",
+    "words": null
+   },
+   {
+    "title": "High Court to Weigh Illinois and Connecticut Rifle Restricti",
+    "ok": false,
+    "why": "url not in results",
+    "words": null
+   },
+   {
+    "title": "Record Holiday Weekend Brings Over Half a Million Gun Checks",
+    "ok": false,
+    "why": "no primary",
+    "words": null
+   },
+   {
+    "title": "Gun Rights Group Urges Court to Block Colorado Nonresident C",
+    "ok": false,
+    "why": "host not open: dockets.justia.com",
+    "words": null
+   },
+   {
+    "title": "Democratic Gun Owners Confront Party Firearm Proposals in Fo",
+    "ok": false,
+    "why": "no primary",
+    "words": null
+   },
+   {
+    "title": "Federal Suit Targets Pennsylvania's Age-21 Carry License Req",
+    "ok": true,
+    "why": null,
+    "words": 239
+   },
+   {
+    "title": "Arizona Lawmakers Face Major Firearm Storage Showdown Ahead",
+    "ok": false,
+    "why": "url not in results",
+    "words": null
+   }
+  ]
+ },
+ {
+  "dryRun": false,
+  "remaining": 272,
+  "ok": 2,
+  "failed": 7,
+  "detail": [
+   {
+    "title": "Georgia Man Arrested After Fatal Shooting of Wife in Rossvil",
+    "ok": false,
+    "why": "no primary",
+    "words": null
+   },
+   {
+    "title": "Cook County Asks Justices to Dismiss AR-15 Suit After Plaint",
+    "ok": true,
+    "why": null,
+    "words": 264
+   },
+   {
+    "title": "GOA Unveils Black Friday Member Perks Newsletter",
+    "ok": false,
+    "why": "no primary",
+    "words": null
+   },
+   {
+    "title": "Virginia Court Strikes Down Permanent Felon Firearm Ban for ",
+    "ok": false,
+    "why": "url not in results",
+    "words": null
+   },
+   {
+    "title": "High Court to Weigh Illinois and Connecticut Rifle Prohibiti",
+    "ok": false,
+    "why": "url not in results",
+    "words": null
+   },
+   {
+    "title": "Ohio Court Says Under-21 Adults Are Protected By Second Amen",
+    "ok": false,
+    "why": "url not in results",
+    "words": null
+   },
+   {
+    "title": "Gun Rights Group Publishes Primer Ahead of High Court Rifle ",
+    "ok": true,
+    "why": null,
+    "words": 251
+   },
+   {
+    "title": "Wisconsin Democrats Plan Gun Measures After Full Party Contr",
+    "ok": false,
+    "why": "no primary",
+    "words": null
+   },
+   {
+    "title": "Groups Sue to Overturn New Jersey's Monthly Handgun Purchase",
+    "ok": false,
+    "why": "source not same event",
+    "words": null
+   }
+  ]
+ },
+ {
+  "dryRun": false,
+  "remaining": 264,
+  "ok": 1,
+  "failed": 8,
+  "detail": [
+   {
+    "title": "High Court to Weigh Semi-Auto Rifle Bans in Illinois and Con",
+    "ok": false,
+    "why": "url not in results",
+    "words": null
+   },
+   {
+    "title": "High Court Set to Weigh AR-15 Restrictions From Illinois and",
+    "ok": false,
+    "why": "url not in results",
+    "words": null
+   },
+   {
+    "title": "Gun Groups Seek Court Halt to Maryland Pistol Sales Restrict",
+    "ok": false,
+    "why": "host not open: dockets.justia.com",
+    "words": null
+   },
+   {
+    "title": "Missouri Content Creator Charged After Videos Found on Attac",
+    "ok": false,
+    "why": "primary unreadable",
+    "words": null
+   },
+   {
+    "title": "Bell Road Shooting Victim Dies; Nashville Self-Defense Revie",
+    "ok": false,
+    "why": "too close to source",
+    "words": null
+   },
+   {
+    "title": "Nineteen States Back Gun Limits on AR-Style Rifles Before Hi",
+    "ok": false,
+    "why": "too close to source",
+    "words": null
+   },
+   {
+    "title": "Louisiana Man Freed Pending Review After Hotel Shooting Over",
+    "ok": false,
+    "why": "source not same event",
+    "words": null
+   },
+   {
+    "title": "Ohio Governor Approves Bill Relaxing State Limits on Suppres",
+    "ok": false,
+    "why": "url not in results",
+    "words": null
+   },
+   {
+    "title": "Gun Groups Contest Justice Department Push to End Park Carry",
+    "ok": true,
+    "why": null,
+    "words": 244
+   }
+  ]
+ },
+ {
+  "dryRun": false,
+  "remaining": 255,
+  "ok": 4,
+  "failed": 5,
+  "detail": [
+   {
+    "title": "Missouri Content Creator Charged After Videos Found on Attac",
+    "ok": false,
+    "why": "primary unreadable",
+    "words": null
+   },
+   {
+    "title": "Gun Owners of America and Silencer Shop Target State Limits ",
+    "ok": false,
+    "why": "no primary",
+    "words": null
+   },
+   {
+    "title": "Gun Rights Group Pushes Back Against Justice Department Dism",
+    "ok": true,
+    "why": null,
+    "words": 193
+   },
+   {
+    "title": "Democratic Senators Press Amtrak to Reverse Firearms Carry P",
+    "ok": true,
+    "why": null,
+    "words": 228
+   },
+   {
+    "title": "Ohio Governor Signs Senate Bill 214 Into Law",
+    "ok": false,
+    "why": "url not in results",
+    "words": null
+   },
+   {
+    "title": "Texas Democrats Introduce Bills Modeled on California Gun La",
+    "ok": false,
+    "why": "url not in results",
+    "words": null
+   },
+   {
+    "title": "Summit, New Jersey Advances Town-Wide Ban on Firearms Retail",
+    "ok": false,
+    "why": "host not open: cityofsummit.org",
+    "words": null
+   },
+   {
+    "title": "Appeals Court Says Second Amendment Shields Firearm Commerce",
+    "ok": true,
+    "why": null,
+    "words": 207
+   },
+   {
+    "title": "Federal Approval Still Required for Moving Unregistered Shor",
+    "ok": true,
+    "why": null,
+    "words": 200
+   }
+  ]
+ },
+ {
+  "dryRun": false,
+  "remaining": 246,
+  "ok": 3,
+  "failed": 6,
+  "detail": [
+   {
+    "title": "Federal Court Dismisses DOJ Challenge to Maryland County Fir",
+    "ok": false,
+    "why": "url not in results",
+    "words": null
+   },
+   {
+    "title": "Minnesota Gun Advocates Push Counties to Resist Proposed Sem",
+    "ok": false,
+    "why": "too close to source",
+    "words": null
+   },
+   {
+    "title": "Gun Rights Group Urges Justices to Overturn Rifle Bans",
+    "ok": true,
+    "why": null,
+    "words": 194
+   },
+   {
+    "title": "GOA Testifies on ATF Registry; Ohio and Florida Roll Back St",
+    "ok": true,
+    "why": null,
+    "words": 197
+   },
+   {
+    "title": "Charlottesville Investigators Preliminarily Find Self-Defens",
+    "ok": false,
+    "why": "source not same event",
+    "words": null
+   },
+   {
+    "title": "Gun Groups Ask Full Fifth Circuit to Restrict Lifetime Firea",
+    "ok": true,
+    "why": null,
+    "words": 194
+   },
+   {
+    "title": "Charging Decision Pending in Downtown Nashville Guard Shooti",
+    "ok": false,
+    "why": "too close to source",
+    "words": null
+   },
+   {
+    "title": "New Mexico Pauses Enforcement of Gun Purchase Waiting Period",
+    "ok": false,
+    "why": "url not in results",
+    "words": null
+   },
+   {
+    "title": "Court Filing Seeks Pause on New Mexico's Seven-Day Firearm D",
+    "ok": false,
+    "why": "source not same event",
+    "words": null
+   }
+  ]
+ },
+ {
+  "dryRun": false,
+  "remaining": 238,
+  "ok": 3,
+  "failed": 6,
+  "detail": [
+   {
+    "title": "Advocacy Groups Launch Campaign Targeting State Limits on NF",
+    "ok": false,
+    "why": "no primary",
+    "words": null
+   },
+   {
+    "title": "Ohio Panel Advances Tougher Gun Preemption Bill, Lowers Carr",
+    "ok": false,
+    "why": "url not in results",
+    "words": null
+   },
+   {
+    "title": "North Carolina Governor Seeks Stricter Firearm Storage Rules",
+    "ok": false,
+    "why": "source not same event",
+    "words": null
+   },
+   {
+    "title": "Appeals Court Reopens Man's Bid to Challenge Gun Prohibition",
+    "ok": true,
+    "why": null,
+    "words": 202
+   },
+   {
+    "title": "GOA Witness Set to Address Congressional Panel on ATF Dealer",
+    "ok": false,
+    "why": "too close to source",
+    "words": null
+   },
+   {
+    "title": "Johnston Set to Address Congress on ATF's Dealer Record Arch",
+    "ok": false,
+    "why": "primary unreadable",
+    "words": null
+   },
+   {
+    "title": "Texas Lawmaker Proposes Police Alerts for Multiple Rifle Pur",
+    "ok": false,
+    "why": "url not in results",
+    "words": null
+   },
+   {
+    "title": "Firearms Seized From Pastor Fincher Reportedly Destroyed Bef",
+    "ok": true,
+    "why": null,
+    "words": 185
+   },
+   {
+    "title": "Appeals Court Reopens Fight Over New York City's Handgun Lim",
+    "ok": true,
+    "why": null,
+    "words": 208
+   }
+  ]
+ },
+ {
+  "dryRun": false,
+  "remaining": 229,
+  "ok": 3,
+  "failed": 6,
+  "detail": [
+   {
+    "title": "Johnston Set to Address Congress on ATF's Dealer Record Arch",
+    "ok": false,
+    "why": "primary unreadable",
+    "words": null
+   },
+   {
+    "title": "State Supreme Court Keeps Age-21 Carry Limit in Place",
+    "ok": false,
+    "why": "url not in results",
+    "words": null
+   },
+   {
+    "title": "Texas Lawmakers Eye Nearly Three Dozen Gun Bills Next Sessio",
+    "ok": true,
+    "why": null,
+    "words": 192
+   },
+   {
+    "title": "New York Man Held in Albany County Jail Despite Probation Ad",
+    "ok": false,
+    "why": "no primary",
+    "words": null
+   },
+   {
+    "title": "Appeals Court Declines Expedited Review of Machine Gun Ban C",
+    "ok": true,
+    "why": null,
+    "words": 202
+   },
+   {
+    "title": "Colorado and Denver Briefs Leave Visitors Without Clear Carr",
+    "ok": false,
+    "why": "host not open: dockets.justia.com",
+    "words": null
+   },
+   {
+    "title": "Delaware Asks Court to Revisit Ruling Against Ghost Gun Laws",
+    "ok": false,
+    "why": "url not in results",
+    "words": null
+   },
+   {
+    "title": "Steve_MP5 Acknowledges Sharing ARHK Trigger With Rare Breed",
+    "ok": false,
+    "why": "url not in results",
+    "words": null
+   },
+   {
+    "title": "High Court Takes Up Assault Weapons Bans, Turns Away Fifteen",
+    "ok": true,
+    "why": null,
+    "words": 211
+   }
+  ]
+ },
+ {
+  "dryRun": false,
+  "remaining": 221,
+  "ok": 1,
+  "failed": 8,
+  "detail": [
+   {
+    "title": "Florida's Attorney General Deems Bump Stock Prohibition Unco",
+    "ok": false,
+    "why": "url not in results",
+    "words": null
+   },
+   {
+    "title": "Texas Democrats File Red Flag Measure With Rapid Gun Surrend",
+    "ok": false,
+    "why": "url not in results",
+    "words": null
+   },
+   {
+    "title": "Rifle Share of Firearm Murders Dropped After Federal Ban Lap",
+    "ok": false,
+    "why": "url not in results",
+    "words": null
+   },
+   {
+    "title": "Lawmakers Schedule Late-November Session on ATF Closed-Deale",
+    "ok": false,
+    "why": "primary unreadable",
+    "words": null
+   },
+   {
+    "title": "Texas Democrats Introduce Two Dozen Gun Control Measures at ",
+    "ok": false,
+    "why": "url not in results",
+    "words": null
+   },
+   {
+    "title": "Gun Rights Group Urges Supreme Court to Keep Cook County Ass",
+    "ok": true,
+    "why": null,
+    "words": 202
+   },
+   {
+    "title": "Federal Court Tosses Justice Department Challenge to Montgom",
+    "ok": false,
+    "why": "url not in results",
+    "words": null
+   },
+   {
+    "title": "Justice Department Challenges Glendale's Carry Permit Fees a",
+    "ok": false,
+    "why": "unsupported number 1971",
+    "words": null
+   },
+   {
+    "title": "Ohio Store Worker Leaves Job After Company Bans Armed Defens",
+    "ok": false,
+    "why": "no primary",
+    "words": null
+   }
+  ]
+ },
+ {
+  "dryRun": false,
+  "remaining": 212,
+  "ok": 2,
+  "failed": 7,
+  "detail": [
+   {
+    "title": "Lawmakers Schedule Late-November Session on ATF Closed-Deale",
+    "ok": false,
+    "why": "primary unreadable",
+    "words": null
+   },
+   {
+    "title": "Rifle Share of Gun Murders Dropped After Federal Ban Lapsed",
+    "ok": false,
+    "why": "no primary",
+    "words": null
+   },
+   {
+    "title": "Gun Rights Group Vows Court Challenges to Incoming Democrati",
+    "ok": false,
+    "why": "no primary",
+    "words": null
+   },
+   {
+    "title": "Albany County Jury Convicts Man on Fifteen Weapons Charges",
+    "ok": false,
+    "why": "no primary",
+    "words": null
+   },
+   {
+    "title": "ATF Pauses NFA Registration Enforcement, But Protection May ",
+    "ok": true,
+    "why": null,
+    "words": 201
+   },
+   {
+    "title": "Texas Democrats Pre-File Sweeping Gun Bills Ahead of 2027 Se",
+    "ok": false,
+    "why": "url not in results",
+    "words": null
+   },
+   {
+    "title": "Shooting Leaves Several Wounded in Washington's Logan Circle",
+    "ok": false,
+    "why": "too close to source",
+    "words": null
+   },
+   {
+    "title": "Gun Rights Group Urges High Court to Revive Cook County Weap",
+    "ok": true,
+    "why": null,
+    "words": 204
+   },
+   {
+    "title": "Texas Gun Group Flags Concern Over Thompson's Speaker Campai",
+    "ok": false,
+    "why": "no primary",
+    "words": null
+   }
+  ]
+ },
+ {
+  "dryRun": false,
+  "remaining": 203,
+  "ok": 2,
+  "failed": 7,
+  "detail": [
+   {
+    "title": "Ohio Panel Backs Senate Bill 214 With Short-Barrel Rule Chan",
+    "ok": false,
+    "why": "url not in results",
+    "words": null
+   },
+   {
+    "title": "Iowa City Transit Lifts Firearm Restriction on Campus Bus Ro",
+    "ok": false,
+    "why": "host not open: cyride.com",
+    "words": null
+   },
+   {
+    "title": "Ohio Senate Sends SB 214 to Governor for Signature",
+    "ok": true,
+    "why": null,
+    "words": 192
+   },
+   {
+    "title": "New South Wales Opens Year-Long Firearm Surrender Program Wi",
+    "ok": false,
+    "why": "host not open: nsw.gov.au",
+    "words": null
+   },
+   {
+    "title": "Ohio Committee Advances SB 214 With Gun Group's Changes",
+    "ok": false,
+    "why": "url not in results",
+    "words": null
+   },
+   {
+    "title": "Ohio Gun Group Urges Lawmakers to Fix Suppressor Rules Quick",
+    "ok": false,
+    "why": "url not in results",
+    "words": null
+   },
+   {
+    "title": "Post-Midterm Push: Democrats Eye Expanded Firearm Restrictio",
+    "ok": false,
+    "why": "url not in results",
+    "words": null
+   },
+   {
+    "title": "Gun Owners of America Marks Half Century of Gun Rights Advoc",
+    "ok": false,
+    "why": "url not in results",
+    "words": null
+   },
+   {
+    "title": "Arkansas Residents Endorse Broader Constitutional Gun Protec",
+    "ok": true,
+    "why": null,
+    "words": 174
+   }
+  ]
+ },
+ {
+  "dryRun": false,
+  "remaining": 195,
+  "ok": 4,
+  "failed": 5,
+  "detail": [
+   {
+    "title": "Gun Lobby Seeks Huge Damages From Texas Law Firm; Firm Dispu",
+    "ok": false,
+    "why": "no primary",
+    "words": null
+   },
+   {
+    "title": "Gunman in Car Kills Five in Krakow Square, Police Confirm",
+    "ok": false,
+    "why": "host not open: malopolska.policja.gov.pl",
+    "words": null
+   },
+   {
+    "title": "Montana Trio Drafts Bills to Loosen State Suppressor and Sho",
+    "ok": false,
+    "why": "no primary",
+    "words": null
+   },
+   {
+    "title": "High Court Takes Up Two Assault-Weapons Ban Challenges, Argu",
+    "ok": true,
+    "why": null,
+    "words": 184
+   },
+   {
+    "title": "Industry Groups Challenge New Mexico's Seven-Day Firearm Pur",
+    "ok": true,
+    "why": null,
+    "words": 204
+   },
+   {
+    "title": "County Seeks Exit From High Court Weapons Case Before Argume",
+    "ok": true,
+    "why": null,
+    "words": 200
+   },
+   {
+    "title": "Florida Panel Finds Woman Guilty of Murder, Dismisses Defens",
+    "ok": false,
+    "why": "host not open: sao7.com",
+    "words": null
+   },
+   {
+    "title": "High Court Passes on Maine's Three-Day Handgun Purchase Dela",
+    "ok": true,
+    "why": null,
+    "words": 180
+   },
+   {
+    "title": "Alaska Official Pushes Lawmakers to Resolve Suppressor Statu",
+    "ok": false,
+    "why": "primary unreadable",
+    "words": null
+   }
+  ]
+ },
+ {
+  "dryRun": false,
+  "remaining": 186,
+  "ok": 2,
+  "failed": 7,
+  "detail": [
+   {
+    "title": "Washington Man Freed After Fatal Family Shooting Near Prosse",
+    "ok": false,
+    "why": "no primary",
+    "words": null
+   },
+   {
+    "title": "Gun Owners Seek Full-Court Rehearing Over D.C. Magazine Ban ",
+    "ok": false,
+    "why": "no primary",
+    "words": null
+   },
+   {
+    "title": "GOA Opens Ticket Sales for New Outdoor and Overlanding Event",
+    "ok": false,
+    "why": "no primary",
+    "words": null
+   },
+   {
+    "title": "Alaska Official Pushes Lawmakers to Resolve Suppressor Statu",
+    "ok": false,
+    "why": "primary unreadable",
+    "words": null
+   },
+   {
+    "title": "Virginia Enacts Sweeping Gun Package; Massachusetts Voters B",
+    "ok": true,
+    "why": null,
+    "words": 198
+   },
+   {
+    "title": "Gun Group Seeks Broader Relief in Young Adult Handgun Case",
+    "ok": false,
+    "why": "no primary",
+    "words": null
+   },
+   {
+    "title": "Ohio Lawmakers Urged to Oppose NFA Restrictions Now",
+    "ok": false,
+    "why": "unsupported number 16",
+    "words": null
+   },
+   {
+    "title": "Gun Groups Challenge Pennsylvania's Under-21 Carry License B",
+    "ok": true,
+    "why": null,
+    "words": 211
+   },
+   {
+    "title": "Alan Wilson Claims South Carolina Governor Seat, Backed by G",
+    "ok": false,
+    "why": "url not in results",
+    "words": null
+   }
+  ]
+ },
+ {
+  "raw": ""
+ }
+]
