@@ -23,5 +23,30 @@
         "error": ""
       }
     }
+  },
+  {
+    "n": 3,
+    "date": "2026-12-08",
+    "at": "2026-12-10T17:53:20Z",
+    "blog": false,
+    "posted": true,
+    "results": {
+      "bluesky": {
+        "ok": true,
+        "error": ""
+      },
+      "facebook": {
+        "ok": true,
+        "error": ""
+      },
+      "instagram": {
+        "ok": true,
+        "error": ""
+      },
+      "twitter": {
+        "ok": true,
+        "error": ""
+      }
+    }
   }
 ]
