@@ -1,12 +1,4 @@
 {
-  "url": "https://cdn.sanity.io/images/vbnsqnkg/production/c36b71b3e51d1bf818ffdfe7a7e98e3a790ae95a-3840x2400.jpg",
-  "file": "File:California State Capitol (top), NW view up.jpg",
-  "license": "Public domain",
-  "credit": "Photograph:  Radomianin",
-  "bytes": 1281589,
-  "width": 5483,
-  "height": 3427,
-  "pageUrl": "https://commons.wikimedia.org/wiki/File:California_State_Capitol_(top),_NW_view_up.jpg",
   "tried": [
     {
       "title": "File:U.S. Capitol dome, Washington, D.C LCCN2011630889.tif",
@@ -23,13 +15,6 @@
       "h": 3406
     },
     {
-      "title": "File:Dome, U.S. Capitol, Washington, D.C LCCN2011633782.tif",
-      "ok": false,
-      "lic": "public domain",
-      "w": 5147,
-      "h": 6603
-    },
-    {
       "title": "File:Dome, U.S. Capitol, Washington, D.C LCCN2011634360.tif",
       "ok": false,
       "lic": "public domain",
@@ -44,6 +29,13 @@
       "h": 5159
     },
     {
+      "title": "File:Dome, U.S. Capitol, Washington, D.C LCCN2011634359.tif",
+      "ok": false,
+      "lic": "public domain",
+      "w": 5178,
+      "h": 6445
+    },
+    {
       "title": "File:Dome, U.S. Capitol, Washington, D.C LCCN2011633827.tif",
       "ok": false,
       "lic": "public domain",
@@ -51,18 +43,18 @@
       "h": 4927
     },
     {
+      "title": "File:Dome, U.S. Capitol, Washington, D.C LCCN2011633782.tif",
+      "ok": false,
+      "lic": "public domain",
+      "w": 5147,
+      "h": 6603
+    },
+    {
       "title": "File:Dome, U.S. Capitol, Washington, D.C LCCN2011633780.tif",
       "ok": false,
       "lic": "public domain",
       "w": 5125,
       "h": 6633
-    },
-    {
-      "title": "File:Dome, U.S. Capitol, Washington, D.C LCCN2011634359.tif",
-      "ok": false,
-      "lic": "public domain",
-      "w": 5178,
-      "h": 6445
     },
     {
       "title": "File:The United States Capitol building sits atop Capitol Hill at the eastern end of the National Mall, Washington, D.C LCCN2010641920.tif",
@@ -86,18 +78,18 @@
       "h": 6903
     },
     {
-      "title": "File:U.S. Capitol dome, Washington, D.C. LCCN2015645993.tif",
-      "ok": false,
-      "lic": "public domain",
-      "w": 5920,
-      "h": 4718
-    },
-    {
       "title": "File:U.S. Capitol dome, Washington, D.C LCCN2011630607.tif",
       "ok": false,
       "lic": "public domain",
       "w": 6000,
       "h": 4685
+    },
+    {
+      "title": "File:U.S. Capitol dome, Washington, D.C. LCCN2015645993.tif",
+      "ok": false,
+      "lic": "public domain",
+      "w": 5920,
+      "h": 4718
     },
     {
       "title": "File:Texas Capitol dome, Austin, Texas LCCN2011630475.tif",
@@ -121,6 +113,13 @@
       "h": 3164
     },
     {
+      "title": "File:Inside view of the Colorado Capitol dome in Denver. On the outside, the distinctive gold dome is covered in real gold leaf, first added in 1908 to commemorate the Colorado Gold Rush LCCN2017885399.tif",
+      "ok": false,
+      "lic": "public domain",
+      "w": 10572,
+      "h": 7931
+    },
+    {
       "title": "File:Looking up at the dome of the Senate Chamber of the Texas Capitol in Austin, Texas LCCN2014632117.tif",
       "ok": false,
       "lic": "public domain",
@@ -129,13 +128,6 @@
     },
     {
       "title": "File:Inside view of the Colorado Capitol dome in Denver. On the outside, the distinctive gold dome is covered in real gold leaf, first added in 1908 to commemorate the Colorado Gold Rush LCCN2017689064.tif",
-      "ok": false,
-      "lic": "public domain",
-      "w": 10572,
-      "h": 7931
-    },
-    {
-      "title": "File:Inside view of the Colorado Capitol dome in Denver. On the outside, the distinctive gold dome is covered in real gold leaf, first added in 1908 to commemorate the Colorado Gold Rush LCCN2017885399.tif",
       "ok": false,
       "lic": "public domain",
       "w": 10572,
@@ -170,11 +162,11 @@
       "h": 4936
     },
     {
-      "title": "File:U.S. Botantical Garden and the U.S. Capitol dome, Washington, D.C LCCN2011631178.tif",
+      "title": "File:The gold-leaf dome of the West Virginia Capitol in Charleston LCCN2015631773.tif",
       "ok": false,
       "lic": "public domain",
-      "w": 7584,
-      "h": 5795
+      "w": 4912,
+      "h": 7360
     },
     {
       "title": "File:Spring at the U.S. Capitol, Washington, D.C LCCN2011633645.tif",
@@ -198,6 +190,20 @@
       "h": 5356
     },
     {
+      "title": "File:U.S. Capitol, Washington, D.C LCCN2011630602.tif",
+      "ok": false,
+      "lic": "public domain",
+      "w": 5000,
+      "h": 6203
+    },
+    {
+      "title": "File:U.S. Capitol, Washington, D.C LCCN2011630747.tif",
+      "ok": false,
+      "lic": "public domain",
+      "w": 4704,
+      "h": 5873
+    },
+    {
       "title": "File:U.S. Capitol, Washington, D.C LCCN2011631139.tif",
       "ok": false,
       "lic": "public domain",
@@ -212,11 +218,11 @@
       "h": 4302
     },
     {
-      "title": "File:U.S. Capitol, Washington, D.C LCCN2011631205.tif",
+      "title": "File:U.S. Capitol, Washington, D.C LCCN2011630569.tif",
       "ok": false,
       "lic": "public domain",
-      "w": 6020,
-      "h": 3836
+      "w": 3360,
+      "h": 4350
     },
     {
       "title": "File:U.S. Capitol, Washington, D.C LCCN2011636269.tif",
@@ -226,18 +232,11 @@
       "h": 9220
     },
     {
-      "title": "File:U.S. Capitol, Washington, D.C LCCN2011630602.tif",
+      "title": "File:U.S. Capitol, Washington, D.C LCCN2011631205.tif",
       "ok": false,
       "lic": "public domain",
-      "w": 5000,
-      "h": 6203
-    },
-    {
-      "title": "File:U.S. Capitol, Washington, D.C LCCN2011630569.tif",
-      "ok": false,
-      "lic": "public domain",
-      "w": 3360,
-      "h": 4350
+      "w": 6020,
+      "h": 3836
     },
     {
       "title": "File:U.S. Capitol, Washington, D.C LCCN2011630593.tif",
@@ -245,13 +244,6 @@
       "lic": "public domain",
       "w": 3964,
       "h": 3194
-    },
-    {
-      "title": "File:U.S. Capitol, Washington, D.C LCCN2011630747.tif",
-      "ok": false,
-      "lic": "public domain",
-      "w": 4704,
-      "h": 5873
     },
     {
       "title": "File:U.S. Capitol, Washington, D.C LCCN2011630732.tif",
@@ -275,18 +267,18 @@
       "h": 3449
     },
     {
-      "title": "File:Art in the U.S. Capitol, Washington, D.C LCCN2011631920.tif",
+      "title": "File:Art in the U.S. Capitol, Washington, D.C LCCN2011632257.tif",
       "ok": false,
       "lic": "public domain",
-      "w": 6879,
-      "h": 5457
+      "w": 3417,
+      "h": 6963
     },
     {
-      "title": "File:Art in the U.S. Capitol, Washington, D.C LCCN2011632267.tif",
+      "title": "File:Art of the U.S. Capitol, Washington, D.C LCCN2011633488.tif",
       "ok": false,
       "lic": "public domain",
-      "w": 6925,
-      "h": 5464
+      "w": 4531,
+      "h": 7283
     }
   ]
 }
