@@ -2,13 +2,13 @@
   "ok": true,
   "slug": "the-51-vote-fuse-senate-rules-court-size-statehood-second-amendment",
   "blog_url": "https://www.downrangeco.com/blog/the-51-vote-fuse-senate-rules-court-size-statehood-second-amendment",
-  "imageUrl": "https://cdn.sanity.io/images/vbnsqnkg/production/c36b71b3e51d1bf818ffdfe7a7e98e3a790ae95a-3840x2400.jpg",
-  "words": 2750,
+  "imageUrl": "https://cdn.sanity.io/images/vbnsqnkg/production/21321162a2b5b1141c1d9a0a074f5da918ae0a75-3840x2447.jpg",
+  "words": 2751,
   "mutate": {
-    "transactionId": "JS3yzjxUy2lRmAXVjeVuNP",
+    "transactionId": "JS3yzjxUy2lRmAXVjeW8qa",
     "results": [
       {
-        "operation": "create"
+        "operation": "update"
       }
     ]
   }
