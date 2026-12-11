@@ -212,13 +212,6 @@
       "h": 5873
     },
     {
-      "title": "File:U.S. Capitol, Washington, D.C LCCN2011631139.tif",
-      "ok": false,
-      "lic": "public domain",
-      "w": 4352,
-      "h": 3360
-    },
-    {
       "title": "File:U.S. Capitol, Washington, D.C LCCN2011630577.tif",
       "ok": false,
       "lic": "public domain",
@@ -226,11 +219,11 @@
       "h": 4302
     },
     {
-      "title": "File:U.S. Capitol, Washington, D.C LCCN2011630569.tif",
+      "title": "File:U.S. Capitol, Washington, D.C LCCN2011631139.tif",
       "ok": false,
       "lic": "public domain",
-      "w": 3360,
-      "h": 4350
+      "w": 4352,
+      "h": 3360
     },
     {
       "title": "File:U.S. Capitol, Washington, D.C LCCN2011636269.tif",
@@ -245,6 +238,13 @@
       "lic": "public domain",
       "w": 6020,
       "h": 3836
+    },
+    {
+      "title": "File:U.S. Capitol, Washington, D.C LCCN2011630569.tif",
+      "ok": false,
+      "lic": "public domain",
+      "w": 3360,
+      "h": 4350
     },
     {
       "title": "File:U.S. Capitol, Washington, D.C LCCN2011630593.tif",
