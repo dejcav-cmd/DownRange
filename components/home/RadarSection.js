@@ -4,7 +4,8 @@ import { STATES, circuitLabel } from '../../lib/legalRadar/constants'
 
 // Home page 2A Radar. Text only (no images, no placeholders): it is a status board.
 export default function RadarSection({ items }) {
-  const cases = (items || []).filter(i => i.kind === 'case' || i.kind === 'doj')
+  // Real court cases only. DOJ press releases (kind 'doj') live on /laws/cases/doj, never in this list.
+  const cases = (items || []).filter(i => i.kind === 'case')
   if (!cases.length) return null
     const recent = cases
     .map(i => ({ ...i, act: lastActivity(i) }))
