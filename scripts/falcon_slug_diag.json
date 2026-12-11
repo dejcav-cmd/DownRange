@@ -1,0 +1,37 @@
+{
+  "docs": [
+    {
+      "_id": "blog-falcon-optic-medusa-m1v2-650l-first-look",
+      "_type": "blogPost",
+      "_updatedAt": "2026-12-11T03:47:39Z",
+      "editorLocked": true,
+      "hero": "image-5822f618448d7c4c17d1ac64545046cac5d6bf79-2000x2000-webp",
+      "imageUrl": "https://cdn.sanity.io/images/vbnsqnkg/production/5822f618448d7c4c17d1ac64545046cac5d6bf79-2000x2000.webp",
+      "slug": "falcon-medusa-m1v2-650l-thermal-scope",
+      "status": "published",
+      "title": "Falcon Optic Thermal Lineup: A First Look at the Medusa M1V2.0-650L"
+    },
+    {
+      "_id": "news-43cce92a4448f4d2ac1c1b0e02afb26d",
+      "_type": "newsArticle",
+      "_updatedAt": "2026-12-08T00:04:50Z",
+      "editorLocked": true,
+      "hero": "image-0faa299799400d0a10a4fa1378d9093d60f7541e-2400x1600-jpg",
+      "imageUrl": "https://cdn.sanity.io/images/vbnsqnkg/production/0faa299799400d0a10a4fa1378d9093d60f7541e-2400x1600.jpg",
+      "slug": "arken-s-epl-4-4-16-44-ffp-a-long-range-bargain-scope-43cce9",
+      "status": null,
+      "title": "Budget-Friendly Arken EPL-4 Scope Targets Long-Range Shooters"
+    },
+    {
+      "_id": "pool-pexels-36130946",
+      "_type": "imagePool",
+      "_updatedAt": "2026-12-08T01:23:05Z",
+      "editorLocked": null,
+      "hero": null,
+      "imageUrl": "https://cdn.sanity.io/images/vbnsqnkg/production/0faa299799400d0a10a4fa1378d9093d60f7541e-2400x1600.jpg",
+      "slug": null,
+      "status": null,
+      "title": null
+    }
+  ]
+}
