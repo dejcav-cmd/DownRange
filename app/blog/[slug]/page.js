@@ -235,9 +235,11 @@ export default async function BlogArticlePage({ params }) {
           top: 0.6rem;
         }
         @media (max-width: 640px) {
-          .blog-hero { min-height: 0 !important; }
-          .blog-hero-shade { background: linear-gradient(0deg, rgba(9,9,11,0.97) 0%, rgba(9,9,11,0.82) 55%, rgba(9,9,11,0.55) 100%) !important; }
-          .blog-hero-text > div { padding: 5rem 1.1rem 1.5rem !important; }
+          .blog-hero { min-height: 0 !important; display: block !important; overflow: visible !important; }
+          .blog-hero-img { position: relative !important; inset: auto !important; width: 100% !important; height: auto !important; aspect-ratio: 16 / 10; object-fit: cover; }
+          .blog-hero-shade { display: none !important; }
+          .blog-hero-text { background: var(--bg); border-bottom: 1px solid var(--border); }
+          .blog-hero-text > div { padding: 1.2rem 1.1rem 1.5rem !important; }
           .blog-hero-text h1 { font-size: 1.9rem !important; margin-bottom: 12px !important; }
           .blog-hero-sub, .blog-hero-tags { display: none !important; }
         }
@@ -247,7 +249,7 @@ export default async function BlogArticlePage({ params }) {
 
       {/* ── HERO ── */}
       <div className="blog-hero" style={{ width:'100%', minHeight:'clamp(320px, 50vw, 580px)', position:'relative', overflow:'hidden', display:'flex', alignItems:'flex-end' }}>
-        <img src={post.img} alt={post.imageAlt || post.title}
+        <img className="blog-hero-img" src={post.img} alt={post.imageAlt || post.title}
           style={{ position:'absolute', inset:0, width:'100%', height:'100%', objectFit:'cover', display:'block' }} />
         <div className="blog-hero-shade" style={{ position:'absolute', inset:0, background:'linear-gradient(0deg, rgba(9,9,11,0.97) 0%, rgba(9,9,11,0.6) 50%, rgba(9,9,11,0.15) 100%)' }} />
 

@@ -37,6 +37,17 @@ CSS = """<style>
 .fz .wi .pn{display:none;background:#111318;border:1px solid #2A2F38;border-radius:8px;padding:16px 20px}
 #w1:checked~.tabs label[for=w1],#w2:checked~.tabs label[for=w2],#w3:checked~.tabs label[for=w3]{background:#C8922A;color:#000;border-color:#C8922A}
 #w1:checked~.p1,#w2:checked~.p2,#w3:checked~.p3{display:block}
+@media (max-width:600px){
+.fz{overflow-x:hidden}.fz p,.fz li{text-align:left!important;hyphens:manual}
+.fz .tlwrap{padding:0}.fz .tl{padding-left:30px}.fz .tl::before{left:7px;width:3px}.fz .tl li{padding:12px 14px}.fz .tl li::before{left:-30px;top:16px;width:12px;height:12px;border-width:2px}
+.fz .tl h3{font-size:21px;line-height:1.1}.fz .tl p{font-size:15px}.fz .tl .d{font-size:12px}
+.fz .flt label,.fz .wi .tabs label{font-size:11px;padding:8px 11px}
+.fz .box{padding:14px}.fz details{padding:0 12px}.fz .wi .pn{padding:14px}
+.fz .bar{margin:46px 0 72px}.fz .bar .mk span{font-size:10px}
+.fz .bar .mk:nth-of-type(2) span{transform:translateX(-90%);text-align:right}
+.fz .bar .mk:nth-of-type(4) span{transform:translateX(-10%);text-align:left}
+.fz .board{display:block;overflow-x:auto;font-size:.86em}
+}
 @media (prefers-reduced-motion:reduce){.fz *,.fz *::before,.fz *::after{animation:none!important;transition:none!important}.fz .tl li{opacity:1!important}}
 </style>"""
 
