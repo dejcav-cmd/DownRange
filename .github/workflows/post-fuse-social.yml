@@ -1,0 +1,33 @@
+name: Post 51-Vote Fuse to social
+# Target: 12:00 PM EST (17:00 UTC) on Dec 11, 2026. Several runs; the log guard blocks duplicates.
+on:
+  schedule:
+    - cron: '0 16 11 12 *'
+    - cron: '30 16 11 12 *'
+    - cron: '5 17 11 12 *'
+    - cron: '40 17 11 12 *'
+    - cron: '30 18 11 12 *'
+    - cron: '30 20 11 12 *'
+    - cron: '30 23 11 12 *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: post-fuse-social, cancel-in-progress: false }
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - name: Post
+        env: { ADMIN_KEY: '${{ secrets.ADMIN_KEY }}' }
+        run: python3 scripts/post_fuse_social.py
+      - name: Commit log
+        if: always()
+        run: |
+          git config user.name "dr-bot"; git config user.email "bot@downrangeco.com"
+          git add data/social/fuse-log.json || true
+          git commit -m "chore: fuse social log" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done

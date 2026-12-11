@@ -1,0 +1,32 @@
+name: Publish 51-Vote Fuse
+on:
+  push:
+    paths: ['.github/workflows/publish-fuse.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - name: Upload Capitol photo
+        env: { SANITY_API_TOKEN: '${{ secrets.SANITY_TOKEN }}' }
+        working-directory: scripts
+        run: python3 upload_capitol_photo.py
+      - name: Publish article
+        env:
+          SANITY_API_TOKEN: ${{ secrets.SANITY_TOKEN }}
+          NEXT_PUBLIC_SANITY_PROJECT_ID: vbnsqnkg
+        working-directory: scripts
+        run: python3 publish_fuse.py
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "dr-bot"; git config user.email "bot@downrangeco.com"
+          git add scripts/capitol_photo_result.json scripts/fuse_result.json || true
+          git commit -m "chore: 51-Vote Fuse publish result" || true
+          git pull --rebase -q || true; git push || true
