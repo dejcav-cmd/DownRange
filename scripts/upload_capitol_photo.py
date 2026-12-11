@@ -22,10 +22,12 @@ for t in titles:
         info = list(r["query"]["pages"].values())[0]["imageinfo"][0]; em = info["extmetadata"]
         lic = (em.get("LicenseShortName", {}).get("value", "")).lower()
         desc = (re.sub("<[^>]+>", " ", em.get("ImageDescription", {}).get("value", "")) + " " + t).lower()
+        tl = t.lower()
         ok = (info["mime"] in ("image/jpeg","image/tiff") and info["width"] >= 2400 and 1.3 < info["width"]/info["height"] < 2.2
-              and ("public domain" in lic or "cc0" in lic or lic.startswith("pd")) and any(x in desc for x in ("united states capitol","u.s. capitol","us capitol","capitol building, washington","united states capitol building"))
-              and not any(x in desc for x in ("state capitol","california","texas","utah","kentucky","capitol reef","capitol hill neighborhood"))
-              and not any(x in desc for x in ("protest","riot","insurrection","crowd","trump","biden","obama","inaugurat","construction","night","interior","rotunda","statue","hallway","corridor","bust","inside","library","fireworks","art ","dome,")))
+              and ("public domain" in lic or "cc0" in lic or lic.startswith("pd"))
+              and any(x in tl for x in ("u.s. capitol","united states capitol","us capitol"))
+              and not any(x in tl for x in ("state capitol","library","hallway","corridor","bust","inside","fireworks","art ","art in","statue","interior","rotunda","night","dome,"))
+              and not any(x in desc for x in ("protest","riot","insurrection","trump","biden","obama","inaugurat","construction")))
         tried.append({"title": t, "ok": ok, "lic": lic, "w": info["width"], "h": info["height"]})
         if ok: cands.append((-abs(info["width"]/info["height"]-1.6), t, info, em))
     except Exception as e: tried.append({"title": t, "error": str(e)[:120]})
