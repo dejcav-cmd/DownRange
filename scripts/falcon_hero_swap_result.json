@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "dims": [
+    2000,
+    2000
+  ],
+  "uploaded": "https://cdn.sanity.io/images/vbnsqnkg/production/5822f618448d7c4c17d1ac64545046cac5d6bf79-2000x2000.webp",
+  "mutate": {
+    "transactionId": "oiJTYHzQG4AdLHL7wRZMfp",
+    "results": [
+      {
+        "operation": "update"
+      }
+    ]
+  },
+  "verify": {
+    "_id": "blog-falcon-optic-medusa-m1v2-650l-first-look",
+    "heroAsset": "image-5822f618448d7c4c17d1ac64545046cac5d6bf79-2000x2000-webp",
+    "imageAlt": "Hunter aiming a rifle with the Falcon Optic Medusa M1V2.0-650L thermal scope mounted",
+    "imageUrl": "https://cdn.sanity.io/images/vbnsqnkg/production/5822f618448d7c4c17d1ac64545046cac5d6bf79-2000x2000.webp",
+    "slug": "falcon-medusa-m1v2-650l-thermal-scope",
+    "status": "published"
+  },
+  "debug": []
+}
