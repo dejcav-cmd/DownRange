@@ -23,8 +23,9 @@ for t in titles:
         lic = (em.get("LicenseShortName", {}).get("value", "")).lower()
         desc = (re.sub("<[^>]+>", " ", em.get("ImageDescription", {}).get("value", "")) + " " + t).lower()
         ok = (info["mime"] == "image/jpeg" and info["width"] >= 2400 and 1.2 < info["width"]/info["height"] < 2.2
-              and ("public domain" in lic or "cc0" in lic or lic.startswith("pd")) and "capitol" in desc
-              and not any(x in desc for x in ("protest","riot","insurrection","crowd","trump","biden","obama","inaugurat","construction","night")))
+              and ("public domain" in lic or "cc0" in lic or lic.startswith("pd")) and any(x in desc for x in ("united states capitol","u.s. capitol","us capitol","capitol building, washington","united states capitol building"))
+              and not any(x in desc for x in ("state capitol","california","texas","utah","kentucky","capitol reef","capitol hill neighborhood"))
+              and not any(x in desc for x in ("protest","riot","insurrection","crowd","trump","biden","obama","inaugurat","construction","night","interior","rotunda","statue")))
         tried.append({"title": t, "ok": ok, "lic": lic, "w": info["width"], "h": info["height"]})
         if ok: cands.append((info["width"]*info["height"], t, info, em))
     except Exception as e: tried.append({"title": t, "error": str(e)[:120]})

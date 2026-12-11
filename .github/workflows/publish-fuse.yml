@@ -30,3 +30,4 @@ jobs:
           git add scripts/capitol_photo_result.json scripts/fuse_result.json || true
           git commit -m "chore: 51-Vote Fuse publish result" || true
           git pull --rebase -q || true; git push || true
+# rerun: U.S. Capitol filter
