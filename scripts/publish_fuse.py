@@ -43,7 +43,7 @@ CSS = """<style>
 .fz .tl h3{font-size:21px;line-height:1.1}.fz .tl p{font-size:15px}.fz .tl .d{font-size:12px}
 .fz .flt label,.fz .wi .tabs label{font-size:11px;padding:8px 11px}
 .fz .box{padding:14px}.fz details{padding:0 12px}.fz .wi .pn{padding:14px}
-.fz .bar{margin:46px 0 72px}.fz .bar .mk span{font-size:10px}
+.fz .bar{margin:46px 0 96px}.fz .bar .mk span{font-size:10px;top:74px}.fz .bar .mk.up span{top:-34px}
 .fz .bar .mk:nth-of-type(2) span{transform:translateX(-90%);text-align:right}
 .fz .bar .mk:nth-of-type(4) span{transform:translateX(-10%);text-align:left}
 .fz .board{display:block;overflow-x:auto;font-size:.86em}
