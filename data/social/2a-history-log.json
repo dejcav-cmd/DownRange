@@ -48,5 +48,30 @@
         "error": ""
       }
     }
+  },
+  {
+    "n": 4,
+    "date": "2026-12-11",
+    "at": "2026-12-12T05:52:18Z",
+    "blog": false,
+    "posted": true,
+    "results": {
+      "bluesky": {
+        "ok": true,
+        "error": ""
+      },
+      "facebook": {
+        "ok": true,
+        "error": ""
+      },
+      "instagram": {
+        "ok": true,
+        "error": ""
+      },
+      "twitter": {
+        "ok": true,
+        "error": ""
+      }
+    }
   }
 ]
