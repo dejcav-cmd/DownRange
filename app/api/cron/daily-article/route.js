@@ -268,7 +268,27 @@ Use approve only if the corrected version is accurate and publishable. Use rejec
   const issues = tag(t, 'issues').split('\n').map(l => l.trim()).filter(Boolean).map(l => { const [sev, problem, fix] = l.split('::').map(x => (x || '').trim()); return { severity: /^major/i.test(sev) ? 'major' : 'minor', problem, fix } })
   const corrected = parseArticle(t)
   if (!corrected.body) { if (/reject/i.test(tag(t, 'verdict'))) return { verdict: 'reject', issues: [{ severity: 'major', problem: 'reviewer rejected: ' + (tag(t, 'issues') || t).slice(0, 200) }], corrected: {} }; throw new Error('reviewer returned no corrected body: ' + String(t).slice(0, 300).replace(/\s+/g, ' ')) }
-  return { verdict: /reject/i.test(tag(t, 'verdict')) ? 'reject' : 'approve', issues, corrected }
+  // Copying is verified by code, not by the model: the reviewer is told to list problems it already fixed, so its
+  // "copied run" complaints are stale by the time they are read. Drop them and trust the automatic check instead.
+  const left = copiedRuns(corrected.body, packetText(p))
+  const kept = issues.filter(i => !(i.severity === 'major' && COPY_RE.test(i.problem || '')))
+  if (left.length) kept.push({ severity: 'major', problem: 'copied run remains: ' + left[0].slice(0, 120), fix: 'rewrite in own words' })
+  return { verdict: /reject/i.test(tag(t, 'verdict')) ? 'reject' : 'approve', issues: kept, corrected, copies: left }
+}
+
+const COPY_RE = /cop(y|ied|ies|ying)|repeat|verbatim|lifted|word run|9\+|identical|too close|mirror/i
+
+// One targeted pass that rewrites only the sentences still sharing 9+ words with the packet.
+async function fixCopies(p, d, runs) {
+  const prompt = `Rewrite ONLY the sentences of this article body that contain the runs listed below, in your own words, keeping every fact, number, name and attribution exactly as is. Do not change any other sentence. Keep the same HTML tags (p, h2, ul, li, strong, em).
+RUNS TO REWRITE:
+- ${runs.join('\n- ')}
+BODY:
+${d.body}
+Return ONLY <body>the full body</body>.`
+  const t = await callAIText({ prompt, useCase: 'default', chain: REVIEWER_CHAIN, maxTokens: 12000 })
+  const body = tag(t, 'body')
+  return body && strip(body).split(' ').length >= 400 ? body : null
 }
 
 function gate(c) {
@@ -340,6 +360,20 @@ export async function GET(req) {
       if (round >= 2 && majors === 0) { final = { ok: true, article: current }; break }
       if (round === 1 && (r.issues || []).length === 0) { final = { ok: true, article: current }; log.push({ note: 'clean on first pass' }); break }
     }
+    // The verification rounds can end with only copied wording outstanding. Fix just those sentences and re-check by code.
+    if (!final) {
+      for (let k = 0; k < 2 && !final; k++) {
+        const runs = copiedRuns(current.body, packetText(packet))
+        if (!runs.length) break
+        const nb = await fixCopies(packet, current, runs).catch(() => null)
+        if (!nb) break
+        current = { ...current, body: nb }
+        log.push({ note: 'targeted copy fix', pass: k + 1, remaining: copiedRuns(nb, packetText(packet)).length })
+      }
+      const lastR = [...log].reverse().find(x => x.round)
+      const otherMajors = lastR ? Math.max(0, (lastR.majors || 0) - (lastR.majorList || []).filter(m => /copied run remains/i.test(m)).length) : 1
+      if (lastR && lastR.verdict !== 'reject' && otherMajors === 0 && !copiedRuns(current.body, packetText(packet)).length) final = { ok: true, article: current }
+    }
     const reviewNotes = JSON.stringify(log) + '\nWhy chosen: ' + why
 
     const blocked = await guardWriter({ title: current.title, body: current.body, url: packet.url }, { where: 'daily-article' })
@@ -375,7 +409,10 @@ export async function GET(req) {
     await sanity.createOrReplace(doc)
     let social = null
     if (publish) social = await blastSocial(sanity, id, doc.slug.current).catch(e => ({ error: e.message }))
-    if (!publish) {
+    const lastAttempt = mode === 'research' && (url.searchParams.get('attempt') || '1') === '2'
+    // Earlier attempts hold quietly: a later retry uses a different source. Alert once, from the last attempt, if nothing went out.
+    const stillNone = !publish && lastAttempt ? !(await sanity.fetch('*[_id==$id][0].publishedAt', { id }).catch(() => null)) : false
+    if (stillNone) {
       await sendCronAlert(`DownRange Daily held for review: "${art.title}". Reason: ${doc.holdReason}.${(() => { const l = [...log].reverse().find(x => x.majorList && x.majorList.length); return l ? ' Open issues: ' + l.majorList.join(' | ').slice(0, 500) + '.' : '' })()} Open it in Sanity (id ${id}).`, { jobId: JOB, bypassCooldown: true }).catch(() => {})
     }
     await report(JOB, { status: 'success', ms: Date.now() - t0 })
