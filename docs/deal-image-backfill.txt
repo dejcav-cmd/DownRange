@@ -1,37 +1,42 @@
-600 scanned, 31 need a real image, 7 coupon posts skipped
+600 scanned, 35 need a real image, 7 coupon posts skipped
 
-  + Men's Stretch Tactical Pants,Water Resistant Rip — 805925b 1390x1402 sha=21e220d2df45
-  + PTEROMY Hooded Rain Poncho Reusable Waterproof R — 13214b 375x500 sha=df90447f1858
-  + STOEGER M3000 12 Gauge 18.5" 4rd - Tungsten - $6 — 33619b 1500x535 sha=439925f7e77b
-  + TacFire Pistol Caliber Linear Compensator 1/2x36 — 23779b 700x460 sha=db16ad84a0dc
-  + Glock 20V MOS 10mm Optic Ready Semi-Auto Pistol  — 100855b 1135x770 sha=39e0176718dd
-  + Taurus RPC 9mm 4.5" Barrel 32-Rounds w/SI FSA Br — 50268b 1116x551 sha=30b5cb8d8318
-  + Kaw Valley Precision 9mm Linear Comp Black 1/2x2 — 13633b 500x301 sha=10ea8b819493
-  + Heckler & Koch SP5 9mm 8" barrel 10 Rnds Black - — 23886b 680x339 sha=663667168505
-  + 30% off CVLIFE Sight Pusher Tool for Glock Squar — 29212b 500x500 sha=52d5b295ca62
-  + CVLIFE EDC Fixed Blade Knife with Kydex Sheath,  — 21084b 500x500 sha=9b528f49c773
-  + CVLIFE 30% Carbon Fiber Bipod Picatinny Bipod Qu — 19724b 500x500 sha=35943ab3d069
-  + 30% off CVLIFE BearMight Solar Enclosed Red/Gree — 19338b 500x500 sha=e9f622ef7fe2
-  + CVLIFE Two Point Rifle Sling, Anti-Slip Design P — 18377b 500x500 sha=a14db991fa8f
-  + CVLIFE X-Block Shooting Rest for Rifles Gun Bloc — 14881b 500x500 sha=da5a91684409
-  + 36% off CVLIFE Solar Multiple Reticle Red/Green  — 22243b 500x500 sha=a9a631f5ffa2
-  + Atrius Ambidextrous Forced Reset Selector - $170 — 11414b 640x427 sha=20097207b1bb
-  + Kimber 2K11 Pro OR Minotaur 9mm 4.25" Barrel 19  — 215780b 614x465 sha=c9146aee9c5b
-  + FALCON Medusa M1V2.0-650L Thermal Rifle Scope 64 — 454051b 560x698 sha=0080b2f46da8
-  + 7.5" .300 BLK 1:7 Black Nitride Barrel - $69.95 — 18288b 857x331 sha=7a0782df51af
-  + Akora Defense, Ripper 5.56/6mm, Inconel 718, Coy — 83263b 1500x1252 sha=857dc0f8c963
-  + Partisan Disruptor - Forced Reset Device - 9MM K — 14244b 500x500 sha=04697e4f2ab1
-  + Smith & Wesson Bodyguard 2.0 Carry Comp 380 ACP  — 62451b 1000x666 sha=bd9b88c2f688
-  + SureFire G2X-C Tactical 600 Lumen LED Flashlight — 126811b 1200x844 sha=a0b573bf0697
-  + Remington Range 9mm 124gr Brass FMJ 1000 Count C — 706194b 1190x768 sha=7424a9e9799d
+  + Springfield Armory Kuna Tri-lug 9mm 6.125" 30rd  — 63541b 1500x627 sha=c7fede018227
+  x Polite Society Temperance .22 cal .22 LR · .22 M — image not downloadable
+  + Texas Triggers SIG P320 Reaper Forced Reset Trig — 178080b 1000x508 sha=1c23a5ad1c67
+  + Sightmark Ultra Shot M-Spec 1x33mm x 24mm Reflex — 69729b 1000x1000 sha=350fd34de638
+  + CZ TS 2 9mm 5" 20 RD, Black / Orange - $1799.99 — 112697b 1500x1125 sha=7b5e5e658093
+  + Texas Triggers 1911/2011 Forced Reset Trigger -  — 263970b 886x782 sha=c1ae1526e191
+  + Charles Daly 1911 Field .45 ACP 5" 8rd Pistol, C — 511518b 1500x987 sha=1e89dd8a5665
+  + Sig Sauer P385 Comp Carry Steel Frame 9mm Luger  — 61504b 1000x1000 sha=54a46755323e
+  + Ruger Security 380 Semi-Auto 3.42" Barrel 10/15+ — 19219b 386x386 sha=626ccf3e5f99
+  + FLYEGO Camouflage Netting, Bulk Roll Mesh Milita — 384198b 1479x1500 sha=75e303a92a15
+  + Collapsible Rain Barrel Water Storage Containers — 17182b 500x500 sha=a17987c9006f
+  + BROWNELLS BUNDLES - Vortex LPVO Bundle - $249.99 — 24424b 520x470 sha=1ce2c331c313
+  + Shadow Systems CR920 Elite BLEM, 9MM Luger, 3.41 — 28449b 587x512 sha=8819f960b9f7
+  + Ruger LCP Max Mongoose Purple .380 Acp 2.8 " Bar — 31408b 579x498 sha=e00960244aff
+  + Kahr Arms Cw9 9mm 3.6in Barrel 7rd Carbon Fiber/ — 93107b 1166x934 sha=c45d36427134
+  + Mossberg 590m 12ga 5 + 1 Capacity, 11.5 " Stand  — 15315b 549x280 sha=861e79f3e25d
+  + Cammenga EasyMag – AR‑15 30‑Round Steel Magazine — 29190b 600x600 sha=545bd93e69ee
+  + Hornady Frontier 5.56 NATO 68gr BTHP - Rifle Amm — 80332b 1100x734 sha=e451fd2ca767
+  + AR15 FS2000 SCAR 16 10 Rd 556 Steel Magazine - $ — 101801b 583x512 sha=dfe39c4dbfc0
+  + Luth-AR 5.56 Stripped A2 Upper Receiver w/ Rear  — 30303b 1000x666 sha=4b218646fc98
+  + Muddy Pro Cam 24 Trail Camera Combo 2 Pack with  — 81699b 1000x1000 sha=d4985f0fad9b
+  + Backorder - Dead Air Lazarus 6 6mm 5.88" FDE Sup — 32114b 1000x1000 sha=0fcd9a224156
+  + 3 In 1 Tactical 85L Military Backpack Travel Duf — 35196b 500x392 sha=fab0050e2ca5
+  + Taurus TX22 Gen3 .22LR Pistol w/ Brace, Viridian — 10178b 518x297 sha=d490a01f8ef6
+  + Glock 19 Gen 5 - LE Trade-in - 4.02" Barrel - 9x — 28592b 712x497 sha=e17daec9220b
+  ... 25/35  ok=24 fail=1
+  + Smith & Wesson Bodyguard 2.0 MS Leopard Print 38 — 26516b 529x395 sha=9d5e3924d6c0
+  + Hump Day Overstock Bonanza: 50 Select Top Brands — 71335b 561x590 sha=e63dd4a4beec
+  + Vortex Optics Micro6X 6x Magnifier - Red Dot Mag — 83539b 1500x1000 sha=c356678721f4
+  + CMMG Resolute Mk4 .350 Legend 16.1" barrel 10 Rn — 11060b 519x355 sha=b2095471a9ae
   x Gemtech Integra .22 LR 17.5" Barrel Suppressed U — rejected: too small (536x67)
   x CMMG MK3 Semi-automatic Stripped Lower Receiver  — image not downloadable
   x Bergara Premier HMR Pro .308 Win 5 Round 20" Bol — image not downloadable
   x Taurus GX2 9mm 3.38'' 2x13RD Pistol, Mongoose Pu — image not downloadable
   x Winchester USA White Box .22 LR - $https://www.b — unreachable after retries
   x Daniel Defense DDM4 V7 Pro 5.56x45mm NATO 18" 30 — image not downloadable
-  x 50% off CVLIFE Sling Stud Bipod Sling Mounting B — image not downloadable
 
-fixed 24, failed 7  (77% success)
-distinct images: 24 across 24 deals
+fixed 28, failed 7  (80% success)
+distinct images: 28 across 28 deals
 PASS — no image shared between products
