@@ -1,67 +1,48 @@
-600 scanned, 66 need a real image, 7 coupon posts skipped
+600 scanned, 48 need a real image, 4 coupon posts skipped
 
-  + ProMag AR-15 7.62x39mm 5-Round Blued Steel Magaz — 16939b 352x665 sha=ba8da16eeb04
+  + HK SP5 PISTOL 9mm 8" BBL - 2-30rd- W/ SB HKPDW B — 11941b 500x242 sha=ef75a5077823
+  + Shadow Systems CR920 Elite 9mm Pistol - $469.99 — 101459b 1000x758 sha=81e24589e906
+  + 50 BMG Real Authentic Brass Casing Refillable Tw — 843780b 1500x1071 sha=5e836cc03e6a
+  + Derya TM22 Fresh with Brace 22 Long Rifle 6.5in  — 59830b 1200x745 sha=c1a8cc3ddca4
+  + BUYYAH Police Gear Rack Police Vest Hanger Wall  — 47483b 500x500 sha=cff7962b0d9e
+  + Length: 35.4” Flex Cuffs, 10Pcs Heavy Duty Zip T — 17713b 500x500 sha=7663307848ca
+  + Rise Armament Rev 535 Slide and Snap AR-15 Drop- — 198396b 1000x666 sha=5502e4b4bf3c
+  + Rise Armament T24 Blitz G2 Drop-In AR-15 Trigger — 112554b 1000x666 sha=3d85df51cb48
+  + Smith & Wesson M&P Shield X, 9mm, 3.6" Barrel, 1 — 31668b 616x444 sha=56692059d7eb
+  + Canik METE SFT Pistol, 9MM, 4.46" Barrel, 18 RDs — 132280b 565x460 sha=14dc57027b5b
+  + Beretta APX A1 Tactical Flat Dark Earth 9mm 4.8" — 307030b 1000x666 sha=2abca206917a
+  + CCI Blazer Brass 9mm 115gr JHP 1145 fps 50/ct -  — 57708b 800x800 sha=7290a7a5cc88
+  + Nonkky 12 Slot Gun Rack, Heavy Duty Steel Adjust — 36388b 500x500 sha=6c48ed288092
+  + Monstrum Dovetail (11 mm / 3/8 inch) Scope Rings — 17988b 500x500 sha=2a257f7c06de
+  + Juvale Paper Shooting Targets for Shooting Range — 26812b 449x500 sha=512c24615d0e
+  + Kimber 1911 DS Warrior LW 9mm 5" Bbl 17/20rd Pis — 159222b 609x456 sha=1cc1585605b0
+  + Portable Shooting Bench, 300 lb Cap, Adjustable  — 21066b 500x500 sha=8a4ca9001eea
+  + Kinghardcase Gun Case for Glock Handguns,TSA App — 31434b 500x500 sha=64988ecff365
+  + SABRE PepperLight 2-in-1 Flashlight Pepper Spray — 12130b 500x500 sha=461b9c5e33a4
+  + Wotony Military Tactical Backpack for Men Army 3 — 30390b 378x500 sha=ae5881cf8b93
+  + TRUGLO Head Banger TG181X Mossberg 835 935 12 GA — 11003b 500x333 sha=5f0c9d73270f
+  + 704 Gear Rogue Fixed Blade Knife Serrated 4.5 in — 16819b 500x500 sha=6af7843616af
+  + TACNEX 1.75" MOLLE Duty Belt with Genuine Cobra  — 27849b 500x500 sha=4cdde48518a1
+  + 12x18-Inch Bullseye Glowshot Splatter Targets 50 — 130513b 1017x1500 sha=016e9897476a
+  + Case Club Pre-Cut Carrying Rifle Case to Fit Spe — 47622b 466x500 sha=dae782508c38
+  ... 25/48  ok=25 fail=0
+  + Concealed Carry Pistol Pouch Ultimate Fanny Pack — 161454b 1445x1001 sha=5b73938fa27a
+  + Concealed Carry Holster Metal Clip IWB OWB Holst — 36780b 1430x405 sha=16972d4f9cfa
+  + 45 Degree Offset Iron Sights, Flip Up Fiber Opti — 33344b 500x500 sha=7aa7f2d6388e
+  + Toolcraft 6.5 Grendel Bolt Carrier Group (BCG) - — 33838b 1280x853 sha=f830dfb3d2b4
+  + Pulsar Thermion 2 LRF XG50 Thermal Rifle Scope - — 34750b 718x565 sha=a12097b005d1
+  + Harrington & Richardson T48 .308/7.62x51mm 21" 2 — 36799b 1500x499 sha=5f318f089b87
+  + LEOPARD SMITH & WESSON BODYGUARD 2.0 MS leopard  — 392626b 912x776 sha=d6624da65b79
+  + Taurus TX22 TORO 4.6" 22LR Pistol w/Viridian RFX — 23456b 484x392 sha=d0c86a6781b3
+  + LifeStraw Sip Reusable Stainless Steel Water Fil — 8065b 390x500 sha=5476bfa4b157
+  + Arken EP-5 GENII 5-25x56 FFP Illuminated VPR/TOR — 90000b 630x630 sha=ee51fcde23ed
+  + Lancer L5AWM 300BLK 30RD Magazine Translucent Sm — 21179b 1000x666 sha=564c1ca1ef00
+  + GLOCK G43X/G48 9mm 15-Round Factory Magazine - $ — 28085b 970x795 sha=d862ba1b414f
+  + Vortex Optics Razor AMG UH-1 Gen II Holographic  — 29445b 1000x585 sha=b30e093522fe
   x Pointer ACRIUS 20-Gauge Over/Under Shotgun with  — image not downloadable
-  + Daniel Defense Overmolded Pistol Grip BROWN - $3 — 24606b 355x653 sha=49865c4315ad
-  + Winchester USA 10mm Auto 180 Grain FMJ 500 Rnds  — 49553b 515x831 sha=394b3170294e
-  + Pietta Deluxe Grande Californian Revolver .45 LC — 28039b 680x352 sha=16cb29c296ad
-  + Outdoor Connection Elastic Rifle Stock Cartridge — 22637b 600x600 sha=c0fe28f34b11
-  + One Horse OH-15 Stripped Lower 5.56 / .300 AAC B — 23180b 800x410 sha=237334acc855
-  + PPU Supreme Line .223 Rem 69 Grain 20-Rounds SMB — 15834b 400x250 sha=ff5ff87e0f5d
   x Remington 783 7mm Mag, 24" Barrel, SuperCell Rec — image not downloadable
-  + Volquartsen LLV-4 .22LR 3" Barrel Mini Upper for — 23024b 800x210 sha=c9432ce0bdcc
-  + DPMS CAR-15 Complete Lower Hard Anodized Multi-C — 24503b 777x363 sha=153eefad04c7
-  + Check Mate Industries 2011 9mm 16-Round Magazine — 19499b 241x745 sha=24dd35211238
-  + American Tactical GSG FireFly Pink .22 LR 4.9" T — 40437b 789x541 sha=6b1307b1800b
-  + Zev Z365XL Micro Compact Mod 9mm 3.70" 12+1(2) B — 26383b 600x430 sha=e1b2a9a09846
-  + 36% off CVLIFE BearMight Enclosed Red/Green Dot  — 20248b 500x500 sha=324421d28e0b
-  + CVLIFE 2.5-10x40e Red & Green Illuminated Scope  — 24071b 500x402 sha=2b350a4b45c7
-  + CVLIFE Two Point Sling Rifle Sling Quick Adjust, — 24190b 500x500 sha=eae92ce4c6da
-  + Steiner MPS Micro Pistol Sight Handgun Red Dot S — 93568b 1151x769 sha=2270b60580fd
-  + 35% off CVLIFE BearMight 3 MOA Red/Green Dot Sig — 18189b 500x500 sha=ad52a701823f
-  + SABRE Self Defense Kit With Pepper Spray And Stu — 69500b 1157x1500 sha=19c0bf561cad
-  + Heavy Duty Pocket Knife with Ball Bearing & Case — 32391b 500x500 sha=cc2097930956
-  + CVLIFE Quick Release Bipod M-Rail Bipod Attach D — 16395b 500x500 sha=3796552b5070
-  + Highwild AR500 Steel Target Gong & Torso Shootin — 1207700b 1500x922 sha=665f7d18a625
-  + BURRIS P.E.R.P. Secure Reliable Durable Full Rin — 42086b 994x673 sha=e1b72e209f6b
-  + MOSSBERG MMR Carbine Rifle 5.56mm NATO/223 Rem 3 — 11340b 600x178 sha=cbc32ca205d9
-  ... 25/66  ok=23 fail=2
-  + Olight Odin 300/760/1,000/2,000 Lumens White LED — 29401b 800x389 sha=7ef965f962dc
-  + 31% off CVLIFE WolfCloak X03 Motion Awake Green  — 231391b 616x542 sha=b545be3eb7d4
-  + Smith and Wesson Bodyguard 2.0 Leopard .380 ACP  — 59814b 782x562 sha=970fe7ec1e31
   x Thompson 1927A-1 Deluxe 45 ACP 16.5" Bbl Rifle w — image not downloadable
-  + Browning Prism III Pocket Knife - $9 — 52040b 1500x283 sha=0df92b62d96e
-  + Sonicore Rekkr DT .223 Rem / 5.56 1/2x28 Direct  — 22305b 632x221 sha=098f7d2ba794
-  + Glock 45 Gen 6 MOS 9mm 4.02" Barrel 10-Rounds -  — 54120b 746x656 sha=0fc8076f9db6
-  + ProMag Ruger LCP MAX .380 ACP 10 Round Magazine  — 66932b 427x835 sha=8bde72782faf
-  + Marlin 1895 Dark Series .45-70 16.1" Threaded Ba — 16579b 721x187 sha=232af3e92887
-  + Beretta Crater Moon Fixed Blade Knife, Dark Gray — 45378b 1243x345 sha=bedf9b0f5ed6
-  + ALG Defense Quality Mil-Spec Trigger (QMS) - $68 — 21607b 438x554 sha=64f2667f1483
-  + ZEV AR15 Forged Upper - $131 — 19208b 621x206 sha=e39431b1ab53
-  + AR-15 Angled Foregrip Black - $6.95 — 21970b 783x270 sha=5e81c7f52d6f
-  + Hornady Critical Defense Nickel Plated Brass .30 — 114777b 954x842 sha=0b401d853a3b
-  + Dead Air KeyMo GOV Lock HUB Taper Adapter - R-Se — 26765b 791x556 sha=f1872c43e528
-  + Rise Armament Super Sporting Drop-In Trigger Gro — 22985b 680x510 sha=b4749e46a15d
-  + US Palm Storm CAT4, Semi Auto AR-15 Rifle, 5.56  — 16517b 800x266 sha=9403cb0e9692
-  + Rise Armament OPMOD Hex-C RA-240 AR-15/AR-10 Enh — 32367b 978x550 sha=a187b634570a
-  + Warrior Systems Legionary 22LR Suppressor - Blac — 21833b 1057x598 sha=19c2f2bc3db3
   x Ballistic Advantage 9mm Glock 43/43X PVD SS (Lig — image not downloadable
-  + TRYBE Defense R.O.C.S. Rapid Offense Chassis Sys — 24109b 978x550 sha=4d897fc718d7
-  + Smith and Wesson 1854 Stealth Hunter .45-70 16.3 — 17487b 900x332 sha=b54cca4a99e6
-  + Glock 17 V 9mm 4.49" Barrel 17-Rounds - $449.99 — 35202b 800x562 sha=f5e749f23f59
-  + Ballistic Advantage 14.5" 5.56 NATO Government P — 20671b 1000x853 sha=ccbd0ab55486
-  + Kel-Tec KP50 5.7x28 9.5" Threaded arrel 50-Round — 26167b 975x365 sha=c10274c20ce8
-  ... 50/66  ok=46 fail=4
-  + Moriarti MA-15 5" Micro ARP Pistol 5.56 NATO, 4" — 37964b 1000x1000 sha=c3a1bd389f54
-  + Glock 9mm 15rd Magazine fits 43x/48, Black Polym — 96427b 422x722 sha=d319bb0df693
-  + Hoffman Tactical Trigger Kicker - TK-15 - $37.95 — 132196b 1000x666 sha=e36b8c7a2858
-  + NBS AR-9 Billet Upper Receiver for 9mm / .45 - $ — 411548b 1920x1280 sha=beed9d52b2de
-  + Walker's Razor Slim XTRM Electronic Earmuffs (NR — 28337b 626x520 sha=3ab9f7c7c26b
-  + ETS 9mm 40rd Clear Magazine for Glock 17/18/19/1 — 18213b 640x640 sha=be22a9af1984
-  + MidwayUSA Discreet Tactical Rifle Case, Black -  — 22103b 680x395 sha=68a68d37d55d
-  + Vortex Optics Crossfire HD 1-4x24 Illuminated De — 60538b 1280x645 sha=7c13853b6eef
-  + LN LENQIN Mens Watches Unisex Military Sport Nyl — 30270b 500x500 sha=3ac08c7f2d58
-  + Garmin Instinct 3 Solar, Rugged GPS Smartwatch,  — 22487b 500x500 sha=8e8b829a408a
   x Polite Society Temperance .22 cal .22 LR · .22 M — image not downloadable
   x Gemtech Integra .22 LR 17.5" Barrel Suppressed U — rejected: too small (536x67)
   x CMMG MK3 Semi-automatic Stripped Lower Receiver  — image not downloadable
@@ -69,6 +50,6 @@
   x Taurus GX2 9mm 3.38'' 2x13RD Pistol, Mongoose Pu — image not downloadable
   x Winchester USA White Box .22 LR - $https://www.b — unreachable after retries
 
-fixed 56, failed 10  (84% success)
-distinct images: 56 across 56 deals
+fixed 38, failed 10  (79% success)
+distinct images: 38 across 38 deals
 PASS — no image shared between products
