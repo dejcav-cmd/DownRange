@@ -98,5 +98,30 @@
         "error": ""
       }
     }
+  },
+  {
+    "n": 6,
+    "date": "2026-12-17",
+    "at": "2026-12-17T20:33:23Z",
+    "blog": false,
+    "posted": true,
+    "results": {
+      "bluesky": {
+        "ok": true,
+        "error": ""
+      },
+      "facebook": {
+        "ok": true,
+        "error": ""
+      },
+      "instagram": {
+        "ok": true,
+        "error": ""
+      },
+      "twitter": {
+        "ok": false,
+        "error": "Zernio error (403): Account 6a2109ef2b2567671ac1458c (twitter \"DownRangeNews2A\") is disconnected and cannot be posted to. The platform token expired or was revo"
+      }
+    }
   }
 ]
