@@ -1,41 +1,29 @@
-600 scanned, 45 need a real image, 4 coupon posts skipped
+600 scanned, 34 need a real image, 4 coupon posts skipped
 
-  + North American Arms Mini Revolver Stainless .22  — 27486b 800x437 sha=242a07eaebd0
-  + HK AR-10, MR762, HK417 Carbine Stock - $69.99 — 27365b 692x489 sha=dc096fb9d4a0
-  + Bear Cutlery Bold Action XV with Bead Finish - $ — 14538b 573x550 sha=0a1562cd42d9
-  + GForce AR-12 12 Gauge Semi-Automatic Shotgun - $ — 37358b 1350x605 sha=4bb5ef1b87f6
-  + Dillon Precision Ammunition Box 9mm 50 Rnds - $2 — 24844b 681x546 sha=aed7b32c3dc3
-  + Winchester Varmint High Energy 17 Winchester Sup — 75030b 639x512 sha=980681987eaf
-  + 20% off CVLIFE WolfCloak Motion Awake 2 & 32 MOA — 20603b 500x500 sha=e5a4c95051d8
-  + 25% off MidTen 3-9x40 Rifle Scope with Green Las — 19495b 500x500 sha=0c1afb8ff8ff
-  + 30% off CVLIFE Mini Folding Pocket Knife, 1.7" 8 — 22000b 500x500 sha=b31b6ab680ac
-  + 50% off CVLIFE 7.5-9 Inches Bipod for M-Rail Bip — 17967b 500x500 sha=772e73386442
-  + 50% off EZshoot Shotgun Sling with Widened Shoul — 20737b 500x500 sha=ec6c9d91fa2e
-  + 45% off MidTen 380AUTO/380 ACP/.40 S&W/300BLK/30 — 18624b 500x500 sha=aed21b228a4f
-  + 40% off EZshoot 800 Lumens Pistol Light Laser Co — 20813b 500x500 sha=dd6280bc3cbf
-  + 32% off CVLIFE WolfCovert 7 Reticles Red Dot Sig — 18025b 500x500 sha=0710d6b4f16c
-  + Athlon Optics Rangecraft Velocity Pro Radar Chro — 24355b 500x500 sha=77c9087fb7cf
-  + Highwild Sight in Splatter Paper Targets - Splas — 40397b 500x500 sha=51407e80f619
-  + Voidspec TX22 Active Reset Trigger + Guide Rod K — 200187b 1500x1000 sha=da6ef2ee4615
-  + B&T Tiger Ti 22 LR Titanium Suppressor - $299.99 — 49488b 1000x666 sha=b6ecb8e24286
-  + Warrior Systems Manufacturing Legionary 22, .22  — 18545b 1107x499 sha=34470d4df2c0
-  + Strike Industries Folding Picatinny Stock Alumin — 20685b 680x376 sha=5c535d073448
-  + Rugged Suppressors RU3 Universal 3-Lug Mount - $ — 48089b 948x715 sha=61902677a46c
-  + Ruger RXM 9mm 4.5" Threaded barrel 15 Rnds FDE - — 38905b 680x487 sha=51a791356629
-  + Gemtech Neutron 7.62 30CAL-300WM Suppressor, 5/8 — 16377b 750x452 sha=8360b7e1b001
-  + EOTech G43 Micro 3x Magnifier w/ STS Mount - Bla — 555131b 1000x1000 sha=499f6a913a8e
-  + InfiTac Fast Mini FMP13 0.5x Thermal Rifle Scope — 28915b 784x532 sha=d8570cc73174
-  ... 25/45  ok=25 fail=0
-  + Dirty Bird Industries AR-15 Trigger 3.5lb Reduce — 15132b 677x357 sha=a53c61ff81f5
-  + GLOCK 43X/48 15-Round Magazine - $31.99 — 53790b 1500x1271 sha=ed1fe33cc8f2
-  + Diamondback DB15 223 Rem/5.56 NATO 16" TB 30rd R — 61464b 691x227 sha=d50ad2b5fe84
-  + IWI Tavor 7 S-A 7.62 NATO AR-10 Rifle 20rd 20" B — 101351b 1500x772 sha=3246041718af
-  + Vltor A5 Light Weight Buffer - 4.56 Oz. - A5H1 - — 28862b 1000x649 sha=3c794569ae4c
-  + Otter Creek Labs Universe-36 Suppressor Flat Dar — 12796b 1000x1000 sha=89dd02741be9
-  + Diamondback DB-15 300 Blackout 10" 30-Rds Semi-A — 36084b 1000x666 sha=5d40edffb411
-  + EOTech Model 512 Holographic Weapon Sight - $379 — 20158b 600x442 sha=0fc10f1ec296
-  + FINPAC Concealed Carry Gun Pouch, Pistol Holster — 37924b 500x500 sha=bcb681ecee6c
-  + AC Undercover Women's Elite Concealed Carry Tank — 53323b 1000x749 sha=ea44b4476b39
+  + SIG SAUER P365X 9MM BLK 17+1 FOXTROT2R - $1047.1 — 18688b 479x416 sha=61f5b42a0b74
+  + Federal Premium Gold Medal .38 Special 148gr Lea — 424093b 582x869 sha=dc1f8fe779e1
+  + Silencerco Omega 300 DT .30 Caliber Suppressor - — 23923b 1001x819 sha=7a8305280f43
+  + S&W PC M&P 9 Shield 9mm 3.6" Barrel X Carry Comp — 411316b 919x792 sha=6ddf6e647202
+  + Primary Weapons Systems FSC Compensator M14x1 LH — 23357b 562x478 sha=d322f8962204
+  + New! Streamlight TLR-7 HL-X Sub USB Tactical Wea — 87824b 1000x724 sha=31d1016e2eec
+  + EOTech EFLX Mini Reflex Sight 3 MOA, Black - $19 — 19180b 600x600 sha=1cc73414ba4f
+  + Lake City 7.62x51 147 Grain FMJ M80 200 Rounds - — 32725b 825x535 sha=da9e9bff6664
+  + Remington - 9mm - 115 Grain - FMJ - 1000 Rounds  — 47987b 642x525 sha=f5b0673e5f90
+  + Magpul Technical Glove 2.0 Touchscreen Shooting  — 30137b 500x500 sha=0a152231834a
+  + Athlon Optics Rangecraft Velocity Pro Radar Chro — 12102b 500x500 sha=eb36ea5c17b1
+  + H&R Retro DOE 300BLK Pistol 7" A2 Carry Handle H — 13436b 486x289 sha=a5b64be57d5b
+  + Girsan Witness2311 SC9 XXX, 9mm Luger, 1" Barrel — 27152b 610x506 sha=d52e60fa0e98
+  + CZ P-10 C Ported Elite, 9mm, 4" Barrel, 3 Magazi — 26726b 500x422 sha=b5ff5670c8cf
+  + Glock 19 Gen 3 Complete Slide with RMR Optic rea — 43792b 1246x836 sha=e0c7157f8a9a
+  + Surefire SOCOM556-SB2, 5.56mm, FDE, Suppressor - — 21950b 800x444 sha=f719e3885e88
+  + ATI Alpha Maxx, 5.56mm, 7.5", Black, Pistol w/ C — 31675b 879x411 sha=e9a4c7fdc24e
+  + Charles Daly 1911 Field .45 ACP 5" 8rd Steel Col — 72941b 1133x807 sha=3e6ae155257d
+  + Eotech Vudu 3-9x32 SFP Ultra-Short Riflescope HC — 303348b 771x527 sha=2286523c8ee5
+  + PSA 10.5" Carbine-Length 5.56 Nitride 9" Lightwe — 11521b 508x283 sha=e520511ef026
+  + Ho-Ho-Holster Tent Sale: Blackhawk & Uncle Mike' — 42375b 460x464 sha=189e987e1d3f
+  + Advantage Arms 1.50X2.5 Super Short 5.56 Stainle — 8942b 259x442 sha=31920824e913
+  + Mission First Tactical React Compact Grip MLOK D — 53119b 1500x723 sha=9a9de7cd9167
+  + Beretta, Apx A1 Full Size, 9mm, 4.17" Barrel, 17 — 247547b 1000x631 sha=a14ad03df2e7
   x Pointer ACRIUS 20-Gauge Over/Under Shotgun with  — image not downloadable
   x Remington 783 7mm Mag, 24" Barrel, SuperCell Rec — image not downloadable
   x Thompson 1927A-1 Deluxe 45 ACP 16.5" Bbl Rifle w — image not downloadable
@@ -47,6 +35,6 @@
   x Taurus GX2 9mm 3.38'' 2x13RD Pistol, Mongoose Pu — image not downloadable
   x Winchester USA White Box .22 LR - $https://www.b — unreachable after retries
 
-fixed 35, failed 10  (77% success)
-distinct images: 35 across 35 deals
+fixed 24, failed 10  (70% success)
+distinct images: 24 across 24 deals
 PASS — no image shared between products
