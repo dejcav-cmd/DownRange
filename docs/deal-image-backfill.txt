@@ -1,44 +1,41 @@
-600 scanned, 48 need a real image, 4 coupon posts skipped
+600 scanned, 45 need a real image, 4 coupon posts skipped
 
-  + HK SP5 PISTOL 9mm 8" BBL - 2-30rd- W/ SB HKPDW B — 11941b 500x242 sha=ef75a5077823
-  + Shadow Systems CR920 Elite 9mm Pistol - $469.99 — 101459b 1000x758 sha=81e24589e906
-  + 50 BMG Real Authentic Brass Casing Refillable Tw — 843780b 1500x1071 sha=5e836cc03e6a
-  + Derya TM22 Fresh with Brace 22 Long Rifle 6.5in  — 59830b 1200x745 sha=c1a8cc3ddca4
-  + BUYYAH Police Gear Rack Police Vest Hanger Wall  — 47483b 500x500 sha=cff7962b0d9e
-  + Length: 35.4” Flex Cuffs, 10Pcs Heavy Duty Zip T — 17713b 500x500 sha=7663307848ca
-  + Rise Armament Rev 535 Slide and Snap AR-15 Drop- — 198396b 1000x666 sha=5502e4b4bf3c
-  + Rise Armament T24 Blitz G2 Drop-In AR-15 Trigger — 112554b 1000x666 sha=3d85df51cb48
-  + Smith & Wesson M&P Shield X, 9mm, 3.6" Barrel, 1 — 31668b 616x444 sha=56692059d7eb
-  + Canik METE SFT Pistol, 9MM, 4.46" Barrel, 18 RDs — 132280b 565x460 sha=14dc57027b5b
-  + Beretta APX A1 Tactical Flat Dark Earth 9mm 4.8" — 307030b 1000x666 sha=2abca206917a
-  + CCI Blazer Brass 9mm 115gr JHP 1145 fps 50/ct -  — 57708b 800x800 sha=7290a7a5cc88
-  + Nonkky 12 Slot Gun Rack, Heavy Duty Steel Adjust — 36388b 500x500 sha=6c48ed288092
-  + Monstrum Dovetail (11 mm / 3/8 inch) Scope Rings — 17988b 500x500 sha=2a257f7c06de
-  + Juvale Paper Shooting Targets for Shooting Range — 26812b 449x500 sha=512c24615d0e
-  + Kimber 1911 DS Warrior LW 9mm 5" Bbl 17/20rd Pis — 159222b 609x456 sha=1cc1585605b0
-  + Portable Shooting Bench, 300 lb Cap, Adjustable  — 21066b 500x500 sha=8a4ca9001eea
-  + Kinghardcase Gun Case for Glock Handguns,TSA App — 31434b 500x500 sha=64988ecff365
-  + SABRE PepperLight 2-in-1 Flashlight Pepper Spray — 12130b 500x500 sha=461b9c5e33a4
-  + Wotony Military Tactical Backpack for Men Army 3 — 30390b 378x500 sha=ae5881cf8b93
-  + TRUGLO Head Banger TG181X Mossberg 835 935 12 GA — 11003b 500x333 sha=5f0c9d73270f
-  + 704 Gear Rogue Fixed Blade Knife Serrated 4.5 in — 16819b 500x500 sha=6af7843616af
-  + TACNEX 1.75" MOLLE Duty Belt with Genuine Cobra  — 27849b 500x500 sha=4cdde48518a1
-  + 12x18-Inch Bullseye Glowshot Splatter Targets 50 — 130513b 1017x1500 sha=016e9897476a
-  + Case Club Pre-Cut Carrying Rifle Case to Fit Spe — 47622b 466x500 sha=dae782508c38
-  ... 25/48  ok=25 fail=0
-  + Concealed Carry Pistol Pouch Ultimate Fanny Pack — 161454b 1445x1001 sha=5b73938fa27a
-  + Concealed Carry Holster Metal Clip IWB OWB Holst — 36780b 1430x405 sha=16972d4f9cfa
-  + 45 Degree Offset Iron Sights, Flip Up Fiber Opti — 33344b 500x500 sha=7aa7f2d6388e
-  + Toolcraft 6.5 Grendel Bolt Carrier Group (BCG) - — 33838b 1280x853 sha=f830dfb3d2b4
-  + Pulsar Thermion 2 LRF XG50 Thermal Rifle Scope - — 34750b 718x565 sha=a12097b005d1
-  + Harrington & Richardson T48 .308/7.62x51mm 21" 2 — 36799b 1500x499 sha=5f318f089b87
-  + LEOPARD SMITH & WESSON BODYGUARD 2.0 MS leopard  — 392626b 912x776 sha=d6624da65b79
-  + Taurus TX22 TORO 4.6" 22LR Pistol w/Viridian RFX — 23456b 484x392 sha=d0c86a6781b3
-  + LifeStraw Sip Reusable Stainless Steel Water Fil — 8065b 390x500 sha=5476bfa4b157
-  + Arken EP-5 GENII 5-25x56 FFP Illuminated VPR/TOR — 90000b 630x630 sha=ee51fcde23ed
-  + Lancer L5AWM 300BLK 30RD Magazine Translucent Sm — 21179b 1000x666 sha=564c1ca1ef00
-  + GLOCK G43X/G48 9mm 15-Round Factory Magazine - $ — 28085b 970x795 sha=d862ba1b414f
-  + Vortex Optics Razor AMG UH-1 Gen II Holographic  — 29445b 1000x585 sha=b30e093522fe
+  + North American Arms Mini Revolver Stainless .22  — 27486b 800x437 sha=242a07eaebd0
+  + HK AR-10, MR762, HK417 Carbine Stock - $69.99 — 27365b 692x489 sha=dc096fb9d4a0
+  + Bear Cutlery Bold Action XV with Bead Finish - $ — 14538b 573x550 sha=0a1562cd42d9
+  + GForce AR-12 12 Gauge Semi-Automatic Shotgun - $ — 37358b 1350x605 sha=4bb5ef1b87f6
+  + Dillon Precision Ammunition Box 9mm 50 Rnds - $2 — 24844b 681x546 sha=aed7b32c3dc3
+  + Winchester Varmint High Energy 17 Winchester Sup — 75030b 639x512 sha=980681987eaf
+  + 20% off CVLIFE WolfCloak Motion Awake 2 & 32 MOA — 20603b 500x500 sha=e5a4c95051d8
+  + 25% off MidTen 3-9x40 Rifle Scope with Green Las — 19495b 500x500 sha=0c1afb8ff8ff
+  + 30% off CVLIFE Mini Folding Pocket Knife, 1.7" 8 — 22000b 500x500 sha=b31b6ab680ac
+  + 50% off CVLIFE 7.5-9 Inches Bipod for M-Rail Bip — 17967b 500x500 sha=772e73386442
+  + 50% off EZshoot Shotgun Sling with Widened Shoul — 20737b 500x500 sha=ec6c9d91fa2e
+  + 45% off MidTen 380AUTO/380 ACP/.40 S&W/300BLK/30 — 18624b 500x500 sha=aed21b228a4f
+  + 40% off EZshoot 800 Lumens Pistol Light Laser Co — 20813b 500x500 sha=dd6280bc3cbf
+  + 32% off CVLIFE WolfCovert 7 Reticles Red Dot Sig — 18025b 500x500 sha=0710d6b4f16c
+  + Athlon Optics Rangecraft Velocity Pro Radar Chro — 24355b 500x500 sha=77c9087fb7cf
+  + Highwild Sight in Splatter Paper Targets - Splas — 40397b 500x500 sha=51407e80f619
+  + Voidspec TX22 Active Reset Trigger + Guide Rod K — 200187b 1500x1000 sha=da6ef2ee4615
+  + B&T Tiger Ti 22 LR Titanium Suppressor - $299.99 — 49488b 1000x666 sha=b6ecb8e24286
+  + Warrior Systems Manufacturing Legionary 22, .22  — 18545b 1107x499 sha=34470d4df2c0
+  + Strike Industries Folding Picatinny Stock Alumin — 20685b 680x376 sha=5c535d073448
+  + Rugged Suppressors RU3 Universal 3-Lug Mount - $ — 48089b 948x715 sha=61902677a46c
+  + Ruger RXM 9mm 4.5" Threaded barrel 15 Rnds FDE - — 38905b 680x487 sha=51a791356629
+  + Gemtech Neutron 7.62 30CAL-300WM Suppressor, 5/8 — 16377b 750x452 sha=8360b7e1b001
+  + EOTech G43 Micro 3x Magnifier w/ STS Mount - Bla — 555131b 1000x1000 sha=499f6a913a8e
+  + InfiTac Fast Mini FMP13 0.5x Thermal Rifle Scope — 28915b 784x532 sha=d8570cc73174
+  ... 25/45  ok=25 fail=0
+  + Dirty Bird Industries AR-15 Trigger 3.5lb Reduce — 15132b 677x357 sha=a53c61ff81f5
+  + GLOCK 43X/48 15-Round Magazine - $31.99 — 53790b 1500x1271 sha=ed1fe33cc8f2
+  + Diamondback DB15 223 Rem/5.56 NATO 16" TB 30rd R — 61464b 691x227 sha=d50ad2b5fe84
+  + IWI Tavor 7 S-A 7.62 NATO AR-10 Rifle 20rd 20" B — 101351b 1500x772 sha=3246041718af
+  + Vltor A5 Light Weight Buffer - 4.56 Oz. - A5H1 - — 28862b 1000x649 sha=3c794569ae4c
+  + Otter Creek Labs Universe-36 Suppressor Flat Dar — 12796b 1000x1000 sha=89dd02741be9
+  + Diamondback DB-15 300 Blackout 10" 30-Rds Semi-A — 36084b 1000x666 sha=5d40edffb411
+  + EOTech Model 512 Holographic Weapon Sight - $379 — 20158b 600x442 sha=0fc10f1ec296
+  + FINPAC Concealed Carry Gun Pouch, Pistol Holster — 37924b 500x500 sha=bcb681ecee6c
+  + AC Undercover Women's Elite Concealed Carry Tank — 53323b 1000x749 sha=ea44b4476b39
   x Pointer ACRIUS 20-Gauge Over/Under Shotgun with  — image not downloadable
   x Remington 783 7mm Mag, 24" Barrel, SuperCell Rec — image not downloadable
   x Thompson 1927A-1 Deluxe 45 ACP 16.5" Bbl Rifle w — image not downloadable
@@ -50,6 +47,6 @@
   x Taurus GX2 9mm 3.38'' 2x13RD Pistol, Mongoose Pu — image not downloadable
   x Winchester USA White Box .22 LR - $https://www.b — unreachable after retries
 
-fixed 38, failed 10  (79% success)
-distinct images: 38 across 38 deals
+fixed 35, failed 10  (77% success)
+distinct images: 35 across 35 deals
 PASS — no image shared between products
