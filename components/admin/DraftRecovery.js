@@ -16,7 +16,7 @@ const STATUS_COLOR = {
 }
 
 const TYPE_COLOR = {
-  blogPost:       { text:'#a78bfa', label:'Blog Post' },
+  blogPost:       { text:'#a78bfa', label:'Analysis Post' },
   newsArticle:    { text: GOLD,     label:'News Article' },
   firearmRelease: { text:'#38bdf8', label:'Release' },
   'sanity-draft': { text:'#fb923c', label:'Sanity Draft' },
@@ -82,13 +82,13 @@ export default function DraftRecovery({ adminKey }) {
   const purgeArchived = async () => {
     const n = data?.blogUnpublished?.length || 0
     if (!n) return
-    if (!window.confirm(`Permanently delete ${n} archived blog posts? A JSON backup is in the DownRange-Backups repo (blog-archive/). This cannot be undone here.`)) return
+    if (!window.confirm(`Permanently delete ${n} archived Analysis posts? A JSON backup is in the DownRange-Backups repo (blog-archive/). This cannot be undone here.`)) return
     setFlash({ type: 'info', msg: `⏳ Deleting ${n} archived posts…` })
     try {
       const res = await fetch('/api/admin/drafts', { method: 'POST', headers: H, body: JSON.stringify({ action: 'purge-archived' }) })
       const d = await res.json()
       if (!d.ok) throw new Error(d.error || 'HTTP ' + res.status)
-      setFlash({ type: 'success', msg: `✅ Deleted ${d.deleted} archived blog posts` })
+      setFlash({ type: 'success', msg: `✅ Deleted ${d.deleted} archived Analysis posts` })
       load()
     } catch (e) { setFlash({ type: 'error', msg: '❌ ' + e.message }) }
   }
@@ -294,7 +294,7 @@ export default function DraftRecovery({ adminKey }) {
         {tab === 'blog-archived' && (data?.blogUnpublished?.length || 0) > 0 && (
           <div style={{ display:'flex', alignItems:'center', justifyContent:'space-between', gap:12, padding:'12px 16px', margin:'0 0 12px', border:'1px solid #ef4444', background:'rgba(239,68,68,.06)' }}>
             <span style={{ fontFamily:"'IBM Plex Mono',monospace", fontSize:11, color:'#fca5a5' }}>
-              {data.blogUnpublished.length} archived blog posts — not visible anywhere on the site. Backup: DownRange-Backups/blog-archive/
+              {data.blogUnpublished.length} archived Analysis posts — not visible anywhere on the site. Backup: DownRange-Backups/blog-archive/
             </span>
             <button onClick={purgeArchived} style={{ fontFamily:"'Barlow Condensed',sans-serif", fontWeight:700, fontSize:13, letterSpacing:'.05em', padding:'7px 16px', background:'#ef4444', color:'#fff', border:'none', cursor:'pointer' }}>
               🗑 DELETE ALL ARCHIVED

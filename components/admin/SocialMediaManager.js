@@ -337,7 +337,7 @@ function FirePanel({ adminKey, configured, onPosted }) {
       )}
 
       <div style={{ padding:'12px 16px', background:'#111318', border:'1px solid #1f2428', fontFamily:"'IBM Plex Mono',monospace", fontSize:'10px', color:'#4b5563', lineHeight:1.9 }}>
-        ✦ Posts from: <strong style={{color:'#9ca3af'}}>latest news articles + published blog posts</strong><br/>
+        ✦ Posts from: <strong style={{color:'#9ca3af'}}>latest news articles + published Analysis posts</strong><br/>
         ✦ Images: <strong style={{color:'#9ca3af'}}>always included</strong> (article image or category fallback)<br/>
         ✦ Copy: <strong style={{color:'#9ca3af'}}>AI-generated, platform-optimized</strong> (different tone per platform)<br/>
         ✦ De-dupe: <strong style={{color:'#9ca3af'}}>articles already posted today are skipped automatically</strong>

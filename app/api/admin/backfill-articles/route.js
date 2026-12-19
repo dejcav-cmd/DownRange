@@ -85,7 +85,7 @@ Return ONLY valid JSON: { "title": "Rewritten headline — DownRange phrasing, m
   },
 
   blogPost: {
-    label: 'Blog Post',
+    label: 'Analysis Post',
     query: (force, limit) => {
       const f = force
         ? '_type == "blogPost" && defined(title) && editorLocked != true'
