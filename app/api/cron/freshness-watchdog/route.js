@@ -20,7 +20,9 @@ const CHECKS = [
   { type: 'giveaway',      label: 'Giveaways',                 maxDays: 3,  field: '_createdAt' },
   { type: 'legislation',   label: 'Laws feed',                 maxDays: 4,  field: '_createdAt' },
   { type: 'legalCase',     label: '2A Radar (legal cases)',    maxDays: 10, field: '_updatedAt' },
-  { type: 'blogPost',      label: 'Blog',                      maxDays: 7,  field: '_createdAt' },
+  // Analysis is fed by DownRange Daily (newsArticle daily==true) plus occasional blogPost pieces; the Tue/Thu blog-writer cron was retired Dec 8 2026
+  { type: 'analysis',      label: 'Analysis (DownRange Daily + posts)', maxDays: 3, field: 'publishedAt',
+    query: `*[(_type=="blogPost" && status=="published") || (_type=="newsArticle" && daily==true && approved==true && defined(publishedAt))] | order(coalesce(publishedAt,_createdAt) desc)[0]{ "v": coalesce(publishedAt,_createdAt) }` },
   { type: 'pressRelease',  label: 'Manufacturer press releases', maxDays: 10, field: '_createdAt' },
   { type: 'stateProfile',  label: 'State law profiles',        maxDays: 14, field: '_updatedAt' },
   { type: 'huntingContent',label: 'Hunting page',              maxDays: 14, field: '_createdAt' },
@@ -37,7 +39,7 @@ export async function GET(req) {
   try {
     const now = Date.now()
     for (const c of CHECKS) {
-      const latestRow = await sanity.fetch(`*[_type==$t] | order(${c.field} desc) [0] { "v": ${c.field} }`, { t: c.type })
+      const latestRow = c.query ? await sanity.fetch(c.query) : await sanity.fetch(`*[_type==$t] | order(${c.field} desc) [0] { "v": ${c.field} }`, { t: c.type })
       const latest = latestRow && latestRow.v
       const days = latest ? Math.floor((now - new Date(latest).getTime()) / 86400000) : null
       if (days == null || days > c.maxDays) stale.push(`${c.label}: newest item is ${days == null ? 'missing' : days + ' days old'} (limit ${c.maxDays})`)
