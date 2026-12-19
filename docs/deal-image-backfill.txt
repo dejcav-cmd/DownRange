@@ -1,49 +1,30 @@
-600 scanned, 53 need a real image, 5 coupon posts skipped
+600 scanned, 35 need a real image, 5 coupon posts skipped
 
-  + Gerber Legendary Fuse Folding Knife - Flat Sage  — 11647b 703x116 sha=7014e70d3e0f
+  + Presma GP08 Tactical Folding Foregrip – 5 Positi — 18017b 427x630 sha=03a27b6f27b4
+  + Arex Delta L OR 4.5″ 9mm 17rd Semi-Automatic Pis — 21234b 600x462 sha=a3dd6e2e8b6f
+  + Sauer & Sohn 100 243 Win 22" 5RD Rifle, Veil Cam — 11307b 800x145 sha=9bd5469a99b1
+  + Assembled Nitride Low Profile Gas Block + Stainl — 47678b 905x474 sha=23fba5375e59
+  + Glock 45 Gen 6 9mm 4.02″ 17rd Pistol w/ Aimpoint — 33140b 680x510 sha=97ca96e812bd
+  + Leupold Deltapoint PRO 2.5 MOA Reflex Sight - FD — 975889b 1031x1031 sha=c112810cbdb3
+  + Chiappa Rhino 60DS 44MAG 6" 6rd Revolver - Alloy — 658173b 1388x803 sha=16e11cdf91f8
+  + AR15 A2 Front Sight Tool 4-Prong Premium Steel - — 291417b 939x939 sha=ab98e64db5e1
+  + AR15 Pistol Build Kit With Complete Lower Part K — 546156b 939x939 sha=b8b260209a63
+  + CMMG Zeroed 22 Suppressor .22lr Black 5.5in 1/2x — 111038b 638x546 sha=710f42aa1df4
+  + Strike Industries Strike FSA Single Folding Stoc — 682362b 993x745 sha=427860221ff5
+  + Smith & Wesson/Battenfeld Frame Lock Drop Point  — 92184b 815x342 sha=9b7c20323e22
+  + PMC Ammunition Bronze 660 Gr FMJ Boat Tail .50 B — 1173308b 1100x892 sha=e35217bc08f2
+  + Daniel Defense Ddm4 V7 SLW 14 5" P/W 5 56 NATO 3 — 282562b 1500x750 sha=fb80ecdaa006
+  + Hornady A-Tip Match .264 Diameter 6.5MM 135 Grai — 95082b 1500x743 sha=dd20e90df075
+  + Armscor Rock Island X4 Semi-Auto 12 GA 4-Rd 18.5 — 12102b 800x325 sha=4936d87dc71b
+  + Sightmark Wraith Mini 2-16x 35mm Thermal Rifle S — 536465b 1500x1095 sha=f802a2ce56ac
+  + FAB Defense Picatinny Rail for Tavor-21, Black - — 130249b 978x550 sha=c52f1d457da9
+  + FAB Defense Double Picatinny Rail for AR-15/M16/ — 551828b 978x550 sha=4b2f16092932
+  + OPMOD Atrius Ambidextrous Forced Reset Selector, — 133987b 978x550 sha=f6330c169157
+  + Versa-Pod US Tactical Systems MIL-STD-1913 Picat — 65143b 598x404 sha=9a028f6a556b
+  + Save Up to $138.23 on Holosun Red Dot Sights & O — 454051b 560x698 sha=0080b2f46da8
+  + Allen Tac Six Squad Tactical Rifle Case 42" BLAC — 27388b 652x406 sha=021185f0ba33
   x Beretta 688 Performance 12/30 BF Vitt 30" o/u Sh — image not downloadable
-  + Cold Steel La Fontaine Throwing Knife - $16.49 — 8094b 651x123 sha=9665e1ea1339
-  + H&K VP9 75th Anniversary Edition Package 1 of 50 — 76442b 1000x661 sha=a3266fc2559c
-  + Smith & Wesson M&P9 M2.0 Compact 9mm 4.22" 15rd  — 61501b 1000x720 sha=c1b17750a3f6
-  + Bergara B-14 Timber 308 Win 22" 4rd - Black / Wa — 29300b 1500x299 sha=5b622d92dd2a
-  + 21% off CVLIFE BearMight M05 Solar Red Dot for G — 142980b 1500x1014 sha=aedceffe8719
-  + 35% off EZshoot USB Rechargeable Red Green Laser — 21292b 500x500 sha=632959299265
-  + 15% off CVLIFE 4-16x50 Rifle Scope Combo with Re — 22042b 500x500 sha=c8a5e9555fde
-  + 30% off EZshoot Bore Cleaner, Bore Cleaning Kit  — 70335b 500x500 sha=81d01c34feaf
-  + 31% off CVLIFE BearMight Red/Green Dot Sight for — 19438b 500x500 sha=99726cff9bfa
-  + 50% off CVLIFE Bipod with Tiltable Head 8-11 Inc — 17145b 500x500 sha=e8674b5a69b8
-  + 50% off EZshoot Two Point Sling with Wide Pad, R — 16925b 500x500 sha=69c47d92e56e
-  + Howa HS Precision 6.5 Creedmoor 22" Bbl 5rd Tan  — 102736b 971x285 sha=d50c63936793
-  + XTS AR-15 Charging Handle, Anodized, Bronze - $1 — 65207b 560x488 sha=9ef7bb497813
-  + DMA Inc. XTS Front-2-Back Folding Vertical Grip  — 19123b 315x660 sha=63a218c35c74
-  + DMA Inc. XTS .308 / 7.62 Long Fake Suppressor /  — 25393b 700x700 sha=1596f26ae4ee
-  + DMA Inc. XTS .223 / 5.56 Short Fake Suppressor / — 13652b 378x383 sha=83e51c77d0a0
-  + EOTech Vudu 3-9x32mm SFP HC-1 MOA Reticle - $649 — 46522b 950x686 sha=0a4a65d755d8
-  + DMA Inc. Threaded Match Barrel for Gen 1-4 Glock — 16012b 675x379 sha=9e531aa49567
-  + DMA Inc. Threaded Match Barrel for Glock 43 Pist — 30978b 910x530 sha=9bf53b330be9
-  + DMA Inc. XTS Lower Parts Kits for Glock Pistols  — 24026b 700x340 sha=29e1895e5d8b
-  + Christmas SALE @ Black Rifle Depot — 66723b 1140x428 sha=d722357aeb96
-  + DMA Inc. XTS AR-15 6061 Charging Handle - $6.99 — 16137b 700x700 sha=3b486f3a5bc8
-  + GForce Arms GFA BLADE6 9mm 6" 33RD Handgun - $38 — 50591b 1000x787 sha=c3ff53693e0f
-  ... 25/53  ok=24 fail=1
-  + TAURUS TX22 Competition SCR 22 LR 5.25" 16-Rds O — 21110b 600x382 sha=51edde024d62
-  + Springfield SAINT Edge EVAC 5.56mm 7.5" 20 AR Pi — 56558b 1350x727 sha=d56c483ceb95
-  + Trijicon RMR Type 2 Reflex Sight, 3.25 MOA Green — 53241b 1000x749 sha=7065f31760e8
-  + Colt Firearms Gold Cup National Match 38 Super 5 — 202786b 1000x666 sha=3a71a71faf0e
-  + Real Avid Armorer's Master Kit - AR-15 - AVAR15A — 45051b 1000x666 sha=4823d9b50189
-  + Hawke Sport Optics Vantage IR Rifle Scope 3-9x40 — 72569b 556x299 sha=c30afbdf65e5
-  + Smith & Wesson/Battenfeld Smith and Wesson H.R.T — 18171b 886x210 sha=4e394664720c
-  + Panzer Arms Jaeger Tactical Over Under 12 Ga Sho — 12681b 680x244 sha=a03ddef27f0a
-  + Presma AR-15 Ambidextrous Charging Handle Black  — 30458b 1000x733 sha=9de4d818191e
-  + ATI Nomad 20 GA Single Shot 26" Black Shotgun -  — 12075b 800x356 sha=454972a74d5c
-  + IWI Tavor 7 S-A 20" 7.62x51 Rifle, Flat Dark Ear — 77677b 1200x700 sha=7752bbea9e0b
-  + Retay RA1522 .22 LR 16" 25-Rds Semi Auto Rifle w — 48209b 1500x566 sha=7dc6f548a2f9
-  + GEISSELE Super Duty MOD1 5.56 NATO 14.5" No Mag  — 43453b 1500x674 sha=590d4b38c623
-  + CMMG ZEROED 36 9mm/36 Caliber Suppressor Black 6 — 42389b 1500x828 sha=47ba46453c52
-  + Marlin 1895 Dark .45-70 Government 16.1" 5rd Lev — 16091b 800x278 sha=7e26d4862200
   x Dueling Tree Target 6"x3/8" 100% USA AR500 Zinc  — no og:image on page
-  + Aero Precision EPC-9 Upper Receiver - Assembled  — 13661b 500x500 sha=247a3bc2fe40
-  + Beretta 20X Bobcat .22LR 2.40" 8rds Semi-Auto Pi — 404761b 1103x850 sha=83e3e7677de8
   x Pointer ACRIUS 20-Gauge Over/Under Shotgun with  — image not downloadable
   x Remington 783 7mm Mag, 24" Barrel, SuperCell Rec — image not downloadable
   x Thompson 1927A-1 Deluxe 45 ACP 16.5" Bbl Rifle w — image not downloadable
@@ -55,6 +36,6 @@
   x Taurus GX2 9mm 3.38'' 2x13RD Pistol, Mongoose Pu — image not downloadable
   x Winchester USA White Box .22 LR - $https://www.b — unreachable after retries
 
-fixed 41, failed 12  (77% success)
-distinct images: 41 across 41 deals
+fixed 23, failed 12  (65% success)
+distinct images: 23 across 23 deals
 PASS — no image shared between products
