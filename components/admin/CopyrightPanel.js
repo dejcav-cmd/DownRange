@@ -11,7 +11,7 @@ const RISK_BG    = { HIGH:'rgba(239,68,68,.12)', MEDIUM:'rgba(245,158,11,.1)', L
 
 const TYPES = [
   { key:'newsArticle',    label:'News',     icon:'📰' },
-  { key:'blogPost',       label:'Blog',     icon:'✍️' },
+  { key:'blogPost',       label:'Analysis',     icon:'✍️' },
   { key:'firearmRelease', label:'Releases', icon:'🔫' },
   { key:'review',         label:'Reviews',  icon:'⭐' },
 ]

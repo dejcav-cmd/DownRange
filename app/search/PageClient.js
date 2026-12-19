@@ -14,7 +14,7 @@ const TYPE_ICONS = {
 const ALL_TYPES = ['all','newsArticle','legislation','pressRelease','blogPost','stateProfile','gunDeal']
 const TYPE_LABELS = {
   all:'All',newsArticle:'News',legislation:'Laws',
-  pressRelease:'Press Releases',blogPost:'Blog',stateProfile:'State Laws',gunDeal:'Deals',
+  pressRelease:'Press Releases',blogPost:'Analysis',stateProfile:'State Laws',gunDeal:'Deals',
 }
 const SORTS = [['relevance','Best match'],['newest','Newest first'],['oldest','Oldest first']]
 const WHENS = [['0','Any time'],['1','Past 24 hours'],['7','Past week'],['30','Past month'],['365','Past year']]
@@ -247,7 +247,7 @@ export default function SearchPage() {
             {!searched && !loading && (
               <div style={{ padding:'60px 0', textAlign:'center' }}>
                 <div style={{ fontFamily:mono, fontSize:11, color:'#4b5563', lineHeight:2 }}>
-                  Search across news articles, laws, manufacturer press releases, blog posts, deals, and state profiles.<br/>
+                  Search across news articles, laws, manufacturer press releases, Analysis, deals, and state profiles.<br/>
                   Sort by best match or by date, and narrow to the past day, week, month or year.
                 </div>
               </div>

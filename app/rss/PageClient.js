@@ -42,7 +42,7 @@ const FEEDS = [
   },
   {
     id:     'blog',
-    title:  'Blog & Analysis',
+    title:  'Analysis',
     emoji:  '✍',
     url:    '/feeds/blog',
     color:  '#22c55e',

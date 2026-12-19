@@ -29,7 +29,7 @@ export default function BlogManager({ adminKey, setMsg }) {
     <UniversalContentEditor
       adminKey={adminKey}
       config={{
-        label: 'Blog Posts',
+        label: 'Analysis Posts',
         icon: '✍',
         api: '/api/admin/blog-posts',
         type: 'blogPost',

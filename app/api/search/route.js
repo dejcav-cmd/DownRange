@@ -24,7 +24,7 @@ const TYPES = {
     date: 'lastActionDate',
   },
   blogPost: {
-    label: 'Blog',
+    label: 'Analysis',
     filter: 'defined(title)',
     fields: ['title','summary','body','tags'],
     project: '_id, _type, title, "slug": slug.current, summary, category, publishedAt, imageUrl, "heroImg": heroImage.asset->url',
