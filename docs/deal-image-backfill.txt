@@ -1,68 +1,47 @@
-600 scanned, 72 need a real image, 5 coupon posts skipped
+600 scanned, 51 need a real image, 5 coupon posts skipped
 
-  + Ergo X Grip Heavy Texture Ambi - $29.75 — 14348b 284x402 sha=65e687bc2e66
+  + Taurus Defender 856 .38 Special +P 3" 6RD Revolv — 63829b 1000x666 sha=a18bcd11c938
+  + AR500 Steel Targets Combo Set, 3/8'' Thick Gong  — 23561b 500x500 sha=484dcc5be10a
+  + Taurus G3C TORO 9mm 3.26" 10rd Pistol, 3 Magazin — 612785b 991x822 sha=a4cca9d8c476
+  + Vortex Denali HD 3-15x44mm Rifle Scope - Illumin — 245676b 1028x608 sha=6f6154c76a50
+  + Springfield Saint Victor Pistol Gear Pack .300 B — 87194b 451x393 sha=5f3669e2cbe4
+  + Vortex Driftless HD 3-9x 40mm Rifle Scope - Dead — 199030b 1017x612 sha=db645e47d134
+  + Savage Arms Mark II FV-SR .22 LR 16.5" Threaded  — 17752b 1000x234 sha=afe0fc62ce05
+  + Springfield Hellcat OSP Gear Up - 9mm 3" Bbl 13r — 1031734b 1136x878 sha=6f5a55f0788a
+  + Savage Arms 110 Core Hunter 7mm PRC 22" 2rd Rifl — 104077b 1174x225 sha=c6ef6126cab2
+  + Springfield 1911 DS Prodigy 4.25" AOS 9mm 17/20  — 188751b 652x435 sha=8c0a868d4458
+  + Tisas 1911 Duty Raider 45 ACP 5.5" 8rd OR Pistol — 466250b 1109x722 sha=cb65c8cd5909
+  + Tisas 1911 Carry .45 ACP 4.25" 8RD Semi-Auto Pis — 237848b 808x647 sha=0e84300d991d
+  + PTR VENT 2 9mm Titanium Suppressor, 1/2x28 DT Mo — 209253b 916x526 sha=b1bdf50c638d
+  + Viridian RFX11 3 MOA Green Dot Shield Footprint  — 327356b 807x500 sha=318b0ccf8eb1
+  + Radical Firearms 5.56 NATO 16" 30RD Mil-Spec Rif — 102413b 951x368 sha=40503083331c
+  + Tisas 1911 Duty B45R .45 ACP 5" Barrel 8 Rounds  — 891090b 1407x952 sha=2b607e030da6
+  + ATI Alpha Maxx 5.56mm 7.5" Barrel 60-Rounds - $3 — 687655b 1500x859 sha=d4e76c6bb3ef
+  + Sonicore REKKR DT 223/5.56 Direct Thread Suppres — 121974b 539x295 sha=008649b4ab7c
+  + Springfield Hellcat OSP Gear Pac .380 ACP 3" 11/ — 232826b 602x452 sha=59d801f425ac
+  + Sig Sauer P365 9mm 3.1" 10RD Pistol, 2 Mags, X-R — 313452b 836x703 sha=6835d5cfbdbc
+  + American Tactical AR Series Magazine .223 Rem /  — 235414b 663x1012 sha=8e75cb47e7f3
+  + Hornady Match 6mm GT 109 Grain ELD-M Rifle Ammo  — 68067b 600x455 sha=13b56fd3ffce
+  + Eotech Vudu Rifle Scope, 5 25x50mm, FFP, Illumin — 275318b 1500x750 sha=5866a27268c5
+  + Vortex Crossfire II 3-9x 50mm Rifle Scope - V-Pl — 239197b 1012x527 sha=044e16c011ae
+  + Vortex Crossfire HD 4-12x 44mm Rifle Scope - Dea — 170315b 1026x561 sha=1077144a8813
+  ... 25/51  ok=25 fail=0
+  + Vortex Venom 5-25x56 FFP EBR-7C (MRAD) Reticle - — 62647b 534x316 sha=fedf7db8f8ff
+  + Vortex Venom 5-25x56mm FFP EBR-7C MOA Riflescope — 141945b 802x407 sha=a1b13df7872d
+  + Vortex Viper PST 6-24x 50mm Rifle Scope - EBR-1  — 52661b 535x329 sha=711f06ce8c93
+  + Sig Sauer P385 Comp 9mm 4" 10+1 Rds Nitron Optic — 21962b 640x504 sha=dd3b3d347f02
+  + Taurus G3B 9mm 4" 15RD Pistol, 2 Mags, Tan / SS  — 377922b 994x761 sha=1a41846277e2
+  + Streamlight TLR-7 HL-X-USB Rail-Mounted Weapon L — 170167b 618x417 sha=3202c23152ee
+  + Mil Spec Buffer Tube Kit - Heavy Duty - $19.99 — 54124b 450x333 sha=2a3dcc70aea8
+  + Walther P22 22 Long Rifle 3.42" Tungsten Gray/Bl — 108538b 551x409 sha=38962d656139
+  + Crimson Trace CT-RAD Micro Pro 3 MOA Red Dot Sig — 113184b 537x481 sha=6d6a967da922
+  + Taurus RPC w/ Brace, 9mm, 4.5" Barrel, (2) 32rd, — 265526b 1007x609 sha=884204f8836e
+  + Vortex Triumph HD Binoculars 10x28mm - $89.99 — 24438b 600x340 sha=7670a86bba21
+  + Radians Lowset 21 Earmuff - $10.18 — 54781b 660x885 sha=dd9a1553d453
   x Kershaw Paring Fixed Blade Knife 3.5" Drop Point — image not downloadable
-  + MAXX Tech 9mm 124-Gr. FMJ 500 Rnds - $148 — 52629b 839x475 sha=57eee5c6e39c
-  + Gear up: Shooting & hunting under $60! @ Field S — 73874b 604x600 sha=d9dc7e9ea4af
-  + Stoeger STR-9MC Northern Lights 9mm 3.1" Barrel  — 30960b 604x472 sha=18ec46145a55
-  + OTUS SMX-20 20Ga Field Carbon Elite - $1484.27 — 15876b 800x274 sha=e5b382b1b95e
-  + Fiocchi Shooting Dynamics Brass .40 SW 180 Grain — 16593b 345x220 sha=f79b4c54912b
-  + Underwood Ammo Rifle Ammunition .50 Beowulf 350  — 27056b 502x335 sha=073b1ecdf746
-  + Winchester SX4 Waterfowl Hunter Mossy Oak Bottom — 13908b 800x134 sha=5fd921919cf2
   x 40% off EDC Pocket Folding Knife, 3.34" 14C28N S — image not downloadable
-  + 30% off CVLIFE Sight Pusher Tool for Glock Squar — 29212b 500x500 sha=52d5b295ca62
-  + 30% off CVLIFE BearPower One Piece 30mm Red Dot  — 31162b 679x359 sha=189d8382223c
-  + 35% off CVLIFE Laser Sight for Rifle, Red/IR/Gre — 25476b 500x500 sha=e567f6c679f2
-  + Heckler and Koch MR764A4 Upper Black 7.62 X 51 1 — 34461b 1173x299 sha=e121f9ad3903
   x Browning BLR Lightweight Stainless Nickel .308Wi — image not downloadable
-  + 50% off CVLIFE Screws Pack for Red Dot Sight Opt — 33955b 522x522 sha=5525f01300a5
-  + American Tactical GSG Firefly Purple .22 LR 4.9" — 43987b 788x532 sha=467cac1de261
-  + 50% off CVLIFE Bipod for M-Rail 30% Carbon Fiber — 20203b 500x500 sha=1ddfd95361cf
-  + Ruger LCP Rose Gold .380 ACP 2.75" Barrel 6-Roun — 49513b 800x594 sha=ad229268eec4
-  + Taurus G3, G3 Tactical 9mm 17 Round Extended Mag — 74067b 512x783 sha=66a066542d03
-  + Anderson Kiger 9C Pistol DLC Slide and Barrel Bl — 11611b 419x300 sha=0a948fa51a84
-  + Burris Fullfield 6-24x50 30mm Main Tube - $324.1 — 37596b 1280x649 sha=b0f1ff13f550
-  + GFORCE ARMS Engine No. 9 9mm 6.74" Black 10 Baff — 49109b 1500x500 sha=ab7a292e27f8
-  + Kimber 1911 Next Gen Custom Stainless 9mm 5" 9-R — 109539b 1358x857 sha=126359c3dbbb
-  + Colt Gold Cup National Match .38 Super 5" 9rd 19 — 202786b 1000x666 sha=3a71a71faf0e
-  ... 25/72  ok=22 fail=3
-  + Browning X-Bolt 2 Hunter 7mm Rem Mag 26" Barrel  — 22137b 1500x321 sha=268ea83f1a80
-  + Ltnsimy 2Pack PMAG Wall Mount Magazine Hodler Ra — 29097b 500x500 sha=6754b405d3e7
-  + 5-Pack Universal EDC KYDEX Belt Clip Holster - G — 30435b 609x558 sha=7c3178addf29
-  + TIVOLI Kukri Fixed Blade Knife Full Tang Surviva — 27392b 500x500 sha=c61e88726278
-  + Streamlight Strion LED HL 615-Lumen Rechargeable — 15226b 500x218 sha=30df676cdc63
-  + Springfield Hellcat RDP 9mm 10rd Pistol, 3.8" Ba — 119775b 1280x851 sha=c0e64335a4e5
-  + Streamlight 88065 ProTac HL-X 1,000-Lumen Flashl — 24405b 500x341 sha=530053509c3e
-  + Beretta 92XI 9mm 4.7" Barrel 15rd Semi-Auto Pist — 64508b 1000x697 sha=222b86976ccc
-  + CMMG Bravo 22LR AR-15 Conversion Kit 5.56/.223 t — 35542b 800x480 sha=6c7187305e79
-  + VEVOR Rifle Hard Case with 4 Layers Fully-protec — 233955b 1500x1442 sha=a1d22a822f90
-  + Springfield Hellcat Gear Pac 9mm 3" (3)13rd/(1)1 — 71555b 1000x832 sha=0f8375e08f5f
-  + Aero Precision AR-15 Mil-Spec Carbine Buffer 3oz — 8700b 500x334 sha=543e6be7f441
-  + EOTech EXPS-03 68 MOA Circle Dot Holographic Sig — 140986b 553x451 sha=d2121078aaac
-  + Highwild Shooting Range Silhouette Paper Target  — 229592b 1500x1489 sha=21c634001410
-  + PSA 16" Nitride M4 Carbine 5.56 B5 16" Systems R — 279946b 1500x479 sha=4f1f490c987d
-  + Kimber KHX Custom RL OI 9mm 5" Barrel w/ Trijico — 45753b 827x598 sha=efec42e6d2b1
-  + Beretta 500th Anniversary 12 GA 2.75" #7.5 Shot  — 308329b 917x500 sha=3e648186af1f
-  + Diamondback DB10 308 Win 18" 20+1 Rifle, Adjusta — 42341b 589x259 sha=7f34eca3e6e8
-  + Hellcat RDP WO/Optic 9mm 3.8″ 10RD Pistol - $638 — 322283b 800x527 sha=1d39e651bc0f
-  + Savage AC30 BOB Direct Thread Suppressor .30 Cal — 59870b 602x452 sha=ca7be7cdb13f
-  + Springfield Echelon 4.5F Comp 9mm 4.5" 20RD Gear — 219374b 652x435 sha=20940b9a2d30
-  + Springfield Hellcat RDP 9mm 3.8" 11/13RD OR Pist — 198276b 729x487 sha=4885a83dfc55
-  + Monstrum Vanguard Micro 1-6x LPVO with HD Glass  — 72059b 1500x663 sha=b76ab64259ae
-  + Taurus G3C TORO 9mm 3.2" 12RD Striker-Fired Comp — 467739b 992x838 sha=7daf6c7989b3
-  + Winchester Wildcat SR .22 LR 16.5" TB 10RD Semi- — 37922b 1335x388 sha=39421fe325f9
-  ... 50/72  ok=47 fail=3
-  + Taurus G3 9mm 4" 17RD Pistol, OD Green - $281.99 — 220391b 700x467 sha=2683feee7fd2
-  + Retay USA RXP22 .22LR 4" 13RD Semi-Auto Pistol w — 132341b 729x487 sha=572b7242bcdc
   x Taurus GX2 9mm 3.38'' 2x13 RDS Semi-Auto Pistol  — image not downloadable
-  + Taurus 605 .357 MAG 2" Barrel 5 Shot - Walnut Gr — 382992b 1103x808 sha=bf619a2fcaa4
-  + Taurus G3C 9mm 3.2" Barrel 12 Round Capacity - M — 958160b 1415x943 sha=c3f0a4a4fb93
-  + Taurus G2S 9mm 3.26" 7RD Pistol, 2 Mags, Purple/ — 278650b 983x795 sha=454fddb1945d
-  + Stealth Cam Fusion Max 2.0 w/ Solar Panel - $59. — 469523b 942x840 sha=9387b79d2b09
-  + Ravin Crossbows R8 Crossbow Package - Black - $9 — 447405b 1500x835 sha=18304fff369b
-  + AR-15 16" 5.56 Build Kit w/ Magpul MOE Stock - N — 412939b 1090x769 sha=e9c0192f8a43
-  + AR15 Custom Target Upper 20" 556 M-Lok Handguard — 66589b 1043x393 sha=2cb374586739
-  + AR15 Furniture Kit with Black Magpul BSL Brace - — 509439b 1150x897 sha=1eaf0b235b97
   x Beretta 688 Performance 12/30 BF Vitt 30" o/u Sh — image not downloadable
   x Dueling Tree Target 6"x3/8" 100% USA AR500 Zinc  — no og:image on page
   x Pointer ACRIUS 20-Gauge Over/Under Shotgun with  — image not downloadable
@@ -73,8 +52,7 @@
   x Gemtech Integra .22 LR 17.5" Barrel Suppressed U — rejected: too small (536x67)
   x CMMG MK3 Semi-automatic Stripped Lower Receiver  — image not downloadable
   x Bergara Premier HMR Pro .308 Win 5 Round 20" Bol — image not downloadable
-  x Taurus GX2 9mm 3.38'' 2x13RD Pistol, Mongoose Pu — image not downloadable
 
-fixed 57, failed 15  (79% success)
-distinct images: 57 across 57 deals
+fixed 37, failed 14  (72% success)
+distinct images: 37 across 37 deals
 PASS — no image shared between products
