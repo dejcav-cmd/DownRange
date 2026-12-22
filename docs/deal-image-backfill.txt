@@ -1,62 +1,45 @@
-600 scanned, 66 need a real image, 4 coupon posts skipped
+600 scanned, 50 need a real image, 4 coupon posts skipped
 
-  + Gerber Blue Curve Mini Multi-Tool - $13.47 — 12777b 386x386 sha=2062dd8b65ba
-  + NBS AR-15 Melonite Gas Tube Mid Length - $9.95 — 16402b 1000x666 sha=312449c39e88
-  + SCT Manufacturing SCT 19 Stripped Pistol Frame F — 46871b 1000x666 sha=4cc0f01bfcc5
-  + Steiner DBAL-D2 Dual Beam Green LED IR Illuminat — 17753b 473x324 sha=ea601757b0b6
-  + BCA 18" 6.5 Grendel Heavy Midlength 1:8 416R Sta — 44082b 1500x1000 sha=78e8bd70e5b0
-  + Blue Line Solutions TacOps Pk Black 22 LR 5'' Ri — 55423b 1300x859 sha=7b94d7f2d2ef
-  + Colt 1911 Combat Commander 9mm 4.25" 9+1 Blued C — 31367b 800x600 sha=2fdb98074905
-  + Walther PP 380 ACP 3.9" 7rd Pistol, Black w/ Wal — 278216b 920x605 sha=ff04e1a6b77e
-  + Kel-Tec SUB2000 Gen 3 Glock 17 Rifle Magazine Sl — 65724b 602x452 sha=7d5ba323b364
-  + FN Handgun Magazine for 509 Midsize - 15rd 9mm B — 40035b 1000x1000 sha=5a1725a1ffe4
-  + Glock G17 Gen4 9mm 4.49" 17rd LE Trade-in USED G — 380830b 892x664 sha=d3b8e4342f37
-  + Savage Arms Stevens 320 Security 12 GA 18.5" Bar — 28779b 549x200 sha=6a749f796bed
-  + Stoeger STR-9 9mm 4.17" 15rd Optic-Ready Pistol, — 177635b 712x475 sha=7a1f488a8bf1
-  + Grey Ghost Precision AR-15 Receiver Set Multi-Ca — 196013b 1178x472 sha=9ac5c2bf77d3
-  + Magtech 9mm 115gr FMJ Steel-Case Ammo 1000 Round — 13994b 570x570 sha=260284e52bd0
-  + Vortex Venom 1-6x 24mm Rifle Scope with Sport Mo — 258907b 1000x666 sha=dd56a88a865f
-  + Atrius Development 3 Position Super Selector Saf — 113979b 1000x666 sha=c06afab8953d
-  + Beretta 1301 Tactical Mod 2 18" 12ga 7rd Shotgun — 19931b 1000x489 sha=66edbecddd78
+  + Vortex Venom 1-6 24 SFP 30mm Rifle Scope -AR-BDC — 32167b 1011x266 sha=517d9ffa24dd
+  + North American Arms 1860 The Earl Stainless .22  — 20492b 800x393 sha=a15b9ecf0b87
+  + DMA Inc. XTS AR-15 Ripcord Ambidextrous Charging — 22468b 600x590 sha=929df83ba235
+  + Coast G32 Pure Beam Focusing Flashlight - $14.97 — 18568b 600x228 sha=11fa27b1a3da
+  + Zaffiri Z Series Ported Slide for G19 Gen 3 BLAC — 11706b 788x162 sha=0ade288432b2
+  + Inland I-CAN Suppressor 9mm 6" Direct Thread 1/2 — 15281b 716x187 sha=ee252527942c
+  x Winchester Model 70 Featherweight .270 WSM 24" b — image not downloadable
+  + Prvi Partizan 9mm 115-Gr. JHP 1000 Rnds - $399 — 78283b 844x468 sha=fa11e87d470c
+  + Federal 22LR 40gr AutoMatch Rimfire Ammo - 3250  — 165895b 1433x779 sha=3490e7619b82
+  + Kershaw Payout AO Folder - $43.17 — 26507b 600x600 sha=6f567eac4d7b
+  + RTB G17 Full Size Lightening Cut Slide, Gen 3 w/ — 10777b 425x319 sha=e6456456b33e
+  + FN 545 Tactical .45 ACP 4.7" Barrel 18-Rounds -  — 37548b 635x656 sha=7a0e2563cedc
+  + Smith & Wesson Special Tactical Folding Knife -  — 24496b 1009x193 sha=e951ad1711f7
+  + Federal Value Pack Brass Bulk .22 LR 36-Grain 32 — 131767b 975x657 sha=8fafdaad0402
+  + 30% off CVLIFE Rechargeable Rifle Laser Sight, R — 22435b 500x500 sha=4900c129b04f
+  + CVLIFE Pocket Folding Knife 2.12” 14C28N Stainle — 25617b 500x500 sha=9b98fc259ad8
+  + 4555 - $555 — 40030b 679x557 sha=10abff6a71d7
+  + CVLIFE 4-16x44 AO Rifle Scope Red and Green Illu — 22549b 500x500 sha=8ade758da23c
+  + 22% off CVLIFE BearMight Multi-Reticle Enclosed  — 14244b 500x500 sha=d42db834f5ef
+  + 31% off CVLIFE 25MM Obj 3X/4X/5X/6X Compact Magn — 27456b 500x500 sha=72b9f0edfd75
+  x Tactical Solutions Pac-Lite Gray .22LR 6" Barrel — image not downloadable
+  + CVLIFE Recoil Pad Adjustable Shoulder Recoil Pad — 48410b 679x679 sha=16b0acd03611
+  + Timber Creek Outdoors Enforcer Charging Handle A — 19999b 736x466 sha=81697209e001
+  + Winchester SX4 Hybrid Black / Gray 12 GA 28" Bar — 14418b 800x237 sha=9fc3d46a4c77
+  + GSG Firefly .22 LR 4" Barrel 10-Rounds Adjustabl — 22812b 606x461 sha=85ad11441625
+  ... 25/50  ok=23 fail=2
+  + Sig Sauer P320, P250 Sub-Compact 9mm 12 Round Ma — 191831b 534x766 sha=0b7ebaf8582d
+  + Zev Technologies ZR15 .300 Blackout 8.5″ barrel  — 30697b 840x316 sha=ae336c445675
+  + LUXPRO USA Series 100-Lumen American Flag LED Ke — 19356b 660x214 sha=9eb59d7855f6
+  + BCA 20" .223 Wylde Government Rifle 1:8 Nitride  — 18578b 1101x175 sha=bffe64a8471c
+  + BCA 12.5" 5.56 NATO M4 Carbine 1:7 Nitride Compl — 13541b 932x113 sha=2e59c0632ffd
+  x Smith & Wesson M&P 5.7x28mm 5" Threaded Barrel 2 — image not downloadable
+  + Atrius Development 3 Position Super Selector G-L — 45051b 1245x732 sha=70117afee86b
+  + Glock 45 Gen 6 MOS 9mm 4.02" Barrel 17-Rounds -  — 55876b 746x656 sha=97b9f0faf823
+  x Savage Arms Rascal 22 LR 16.1" 1 Rd Youth Bolt A — image not downloadable
+  + Rail Armor 6061 Aluminum M-LOK Caliber ID & Masc — 209857b 1024x768 sha=c061caea1410
+  x NBS 15" AR-15 Lightweight Free Float M-LOK Handg — image not downloadable
+  + BCA 16" 5.56 NATO M4 Carbine 1:7 Parkerized Comp — 73074b 1000x666 sha=363ac22bb9cd
+  + Aero Precision EPC-9 Threaded Upper Receiver w/  — 15584b 711x316 sha=33aebf2109a7
   x Noveske AR-15 Gas Tube - $16 — image not downloadable
-  + Athlon Talos G2 HD 8x42mm Binocular Gray - $99.9 — 186566b 695x452 sha=e90d46acf7a6
-  + Luth-AR AR-15/308 6 Position Mil-Spec Carbine Bu — 39454b 715x327 sha=0cd4f2b9f74e
-  + TRYBE Optics 1-6x24mm Rifle Scope, 30mm Tube, SF — 27093b 1120x630 sha=88359e82d24e
-  + Taurus Tx22 22lr 22 + 1 Capacity, 4.6 " Barrel S — 14157b 600x377 sha=39ac5e0b38b8
-  + SealLine Pro 70L Dry Pack, Polyester, Black - $2 — 111364b 978x550 sha=493dd93f68f1
-  + AR15 Custom Upper 18" Barrel 6.5 Grendel MLOK -  — 85425b 1024x370 sha=954372ebf76c
-  ... 25/66  ok=24 fail=1
-  + AR15 Custom Upper 16" 6.8 SPC II MLOK - No BCG/C — 83953b 1012x341 sha=8be40d6ca850
-  + Grand Power Stribog SP45A3 .45 ACP 8" Barrel 20- — 133121b 849x456 sha=9a961e2ff4e9
-  + Heckler & Koch VP9K 9mm 4" 15rd OR Pistol - $709 — 188857b 622x463 sha=7af1db4220f2
-  + Magtech 9mm 124 Grain Full Metal Jacket (FMJ) St — 229252b 509x367 sha=5541b9c076f9
-  + Marlin Mad Pig Customs 1894 16" .357 Magnum 8rd  — 206417b 1500x343 sha=5358c2752bf2
-  + EOTech G43, 3X Magnifier, QD Mount, Switch to Si — 448580b 989x693 sha=b5e174cb632d
-  + ATI Schmeisser S60 223/5.56 60-Round AR-15 Magaz — 24194b 1000x666 sha=73cf0b69524b
-  + Panzer ARP9 6.5" 9mm 15rd/33rd Pistol, Coyote Ta — 42979b 800x647 sha=500c554e256d
-  + Geissele Super Duty MOD1 5.56mm 12.5" Bbl DDC SB — 11859b 585x222 sha=256746cea648
-  + DPMS Panther Arms DP-10 308 Win 16" 20RD Rifle,  — 147722b 1073x378 sha=bd62a3200f41
-  + Springfield Echelon 4.5F Gear Pac 9mm 4.5" 15rd  — 284707b 602x452 sha=6541b49b9d2b
-  + Kinghardcase 9mm Gun Case Lockable, TSA Approved — 29384b 500x500 sha=b629f420a07d
-  + Burris Fastfire C Red Dot Reflex Sight 6 MOA Dot — 12039b 500x405 sha=e2df09369eae
-  + Shooting Targets USA USPSA/IPSC Harmonic Target  — 43812b 467x515 sha=aca9951aaf64
-  + SB Tactical HKPDW 3-Position Adjustable Brace -  — 23834b 793x494 sha=e4de807316ec
-  + CMMG Evolution .22LR Conversion Kit Bravo Stainl — 561271b 1280x703 sha=be31ba708258
-  + Tippmann Arms M4-22 Bug Out .22 LR 7" 25rd Micro — 163915b 875x468 sha=fa26922776bd
-  + Vortex Driftless HD 3-9x 40mm Rifle Scope - V-Pl — 199104b 1019x618 sha=f9b269fd2017
-  + Savage 110 Core Hunter 300 Win Mag 22" Fluted Ba — 152052b 1500x340 sha=29425a3eeb92
-  + Ruger American Predator 2, 7mm PRC 22" BBL 3+1 R — 138070b 1317x323 sha=f5d55ceab2e6
-  + Ruger American Scout 2 .308 Win 16.1" Threaded B — 108090b 1020x245 sha=726a8de2a5b9
-  + Tippmann M4-22 Elite ISS .22 LR 25rd 16" Suppres — 140840b 905x530 sha=4af91e87983e
-  + GLOCK G17/34 Extended 33rd Magazine - $32.99 — 27424b 756x1000 sha=3228fbbd879b
-  + Kimber CDS9 Classic 9mm 3.64" 13/15 Rd 3 Mags -  — 38990b 1000x666 sha=d9b495bc931c
-  + Sightmark Core 2.0 HX 4-16x50 HDR2 Riflescope -  — 29724b 992x569 sha=8d8c022a63ba
-  ... 50/66  ok=49 fail=1
-  + Eylar USA Printed 53" Premium Rolling Rifle Case — 127509b 730x336 sha=04943e663bb0
-  + Pulsar Thermion 2 XG50 Thermal Riflescope - $249 — 793084b 1500x1027 sha=52d952e4960c
-  + Shooting Targets USA's Texas Star - $946.49 w/co — 32396b 773x834 sha=f1bf8ede4a3f
-  + Hostage Target & Signature Stand - $419.99 w/cod — 20052b 366x851 sha=51ff868dbdd8
-  + Deluxe Plate Rack - $1299.99 w/code "RACK35" — 35926b 1125x787 sha=10cdcf3b05cc
   x Kershaw Paring Fixed Blade Knife 3.5" Drop Point — image not downloadable
   x 40% off EDC Pocket Folding Knife, 3.34" 14C28N S — image not downloadable
   x Browning BLR Lightweight Stainless Nickel .308Wi — image not downloadable
@@ -69,6 +52,6 @@
   x Ballistic Advantage 9mm Glock 43/43X PVD SS (Lig — image not downloadable
   x Polite Society Temperance .22 cal .22 LR · .22 M — image not downloadable
 
-fixed 54, failed 12  (81% success)
-distinct images: 54 across 54 deals
+fixed 33, failed 17  (66% success)
+distinct images: 33 across 33 deals
 PASS — no image shared between products
