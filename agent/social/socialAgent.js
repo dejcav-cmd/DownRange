@@ -8,6 +8,7 @@
 import { createClient } from '@sanity/client'
 import { callAIText }   from '../../lib/aiClient.js'
 import { searchForImage } from '../utils.js'
+import { sendCronAlert } from '../../lib/cronAlert.js'
 
 const sanity = createClient({
   projectId: process.env.NEXT_PUBLIC_SANITY_PROJECT_ID || 'vbnsqnkg',
@@ -805,7 +806,22 @@ async function fetchCandidates(minUrgency = 5, limit = 20) {
 }
 
 // ── Main run — single platform ────────────────────────────────────────────────
+// A platform whose account is disconnected / token revoked fails every time. Instead of logging a failed post per
+// scheduled run, pause it for PAUSE_HOURS after the first such failure (one alert), then probe again on its own.
+const AUTH_DEAD_RE = /disconnected|token (has )?expired|was revoked|reconnect the account|invalid[_ ]token|oauth/i
+const PAUSE_HOURS = 6
+async function authPaused(platform) {
+  const last = await sanity.fetch(`*[_type == "socialPost" && platform == $p && status in ["posted","failed"]] | order(_createdAt desc)[0]{status, error, _createdAt}`, { p: platform }).catch(() => null)
+  if (!last || last.status !== 'failed' || !AUTH_DEAD_RE.test(last.error || '')) return null
+  const ageH = (Date.now() - new Date(last._createdAt).getTime()) / 3600000
+  return ageH < PAUSE_HOURS ? last : null
+}
+
 export async function runSocialAgent({ platform, count = 2, dryRun = false, forceArticleId = null } = {}) {
+  if (!dryRun && platform) {
+    const paused = await authPaused(platform)
+    if (paused) return { ok: true, posted: 0, total: 0, paused: true, message: `${platform} paused: account needs reconnecting (${String(paused.error).slice(0, 120)}). Retries automatically after ${PAUSE_HOURS}h.` }
+  }
   const config       = await sanity.fetch(`*[_type == "socialConfig"][0]`).catch(() => null)
   const minUrgency   = config?.minUrgencyScore ?? 5
 
@@ -874,6 +890,11 @@ export async function runSocialAgent({ platform, count = 2, dryRun = false, forc
         error: result.error || null, hasImage: result.hasImage || false,
       }).commit()
 
+      if (!result.ok && AUTH_DEAD_RE.test(result.error || '')) {
+        await sendCronAlert(`${platform} posting is paused: the account is disconnected or its token expired. Reconnect it (Zernio for X, Meta for Facebook/Instagram). Error: ${String(result.error).slice(0, 200)}`, { jobId: `social-${platform}-auth` }).catch(() => {})
+        results.push({ platform, title: article.title, status: 'failed', error: result.error, docId: logDoc._id })
+        break
+      }
       posted += result.ok ? 1 : 0
       results.push({ platform, title: article.title, status: result.ok ? 'posted' : 'failed', postUrl: result.postUrl, error: result.error, hasImage: result.hasImage || false, docId: logDoc._id })
     } catch (e) {

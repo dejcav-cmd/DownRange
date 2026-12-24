@@ -98,8 +98,8 @@ async function dojCandidates() {
 }
 
 // Fallback tier: the day's strongest news story, researched on the open web into a sourced fact sheet.
-async function newsStoryCandidates() {
-  const since = new Date(Date.now() - 40 * 3600 * 1000).toISOString()
+async function newsStoryCandidates(hours = 40) {
+  const since = new Date(Date.now() - hours * 3600 * 1000).toISOString()
   const rows = await sanity.fetch(
     `*[_type=="newsArticle" && daily!=true && approved==true && defined(publishedAt) && publishedAt > $since && category in ["breaking","law","news"]] | order(urgencyScore desc, publishedAt desc)[0...10]{_id,title,summary,source,"url":coalesce(externalUrl,sourceUrl,""),publishedAt}`,
     { since }).catch(() => [])
@@ -316,6 +316,13 @@ export async function GET(req) {
   const JOB = mode === 'research' ? 'daily-article-retry' + (url.searchParams.get('attempt') || '1') : 'daily-article'
   const today = pacificDate()
   const id = `daily-${today}`
+  const isLast = mode === 'research' && (url.searchParams.get('attempt') || '1') === '2'
+  // Days that end with no article and no held draft used to pass silently. The last attempt now says so.
+  const alertNone = async (why) => {
+    if (!isLast || force) return
+    const pub = await sanity.fetch('*[_id==$id][0].publishedAt', { id }).catch(() => null)
+    if (!pub) await sendCronAlert(`DownRange Daily: no article today (${why}). All three attempts finished with nothing to publish.`, { jobId: JOB, bypassCooldown: true }).catch(() => {})
+  }
   try {
     const existing = await sanity.fetch('*[_id==$id][0]{publishedAt}', { id }).catch(() => null)
     if (existing?.publishedAt && !force) {
@@ -328,9 +335,9 @@ export async function GET(req) {
     if (force) { const held = await sanity.fetch('*[_id==$id][0].sourceRefs', { id }).catch(() => null); (held || []).forEach(r => used.refs.add(r)) }
     if (mode === 'research' || !force) { const held = await sanity.fetch('*[_id==$id][0].sourceRefs', { id }).catch(() => null); (held || []).forEach(r => used.refs.add(r)) }
     const cands = (mode === 'research'
-      ? await newsStoryCandidates()
+      ? await newsStoryCandidates(url.searchParams.get('attempt') === '2' ? 120 : 40) // last attempt looks back 5 days so a slow news day still yields a story
       : [...(await federalRegister()), ...(await dojCandidates()), ...(await legislationCandidates())]).filter(c => c.url && !used.refs.has(c.id))
-    if (!cands.length) { await report(JOB, { status: 'warning', ms: Date.now() - t0, details: 'no primary-source candidates today; research retry will run' }); return NextResponse.json({ ok: true, skipped: 'no primary-source candidates today' }) }
+    if (!cands.length) { await alertNone('no source candidates'); await report(JOB, { status: 'warning', ms: Date.now() - t0, details: 'no primary-source candidates today; research retry will run' }); return NextResponse.json({ ok: true, skipped: 'no primary-source candidates today' }) }
     let cand = null, why = '', packet = null
     let pool = cands
     for (let attempt = 0; attempt < 4 && pool.length; attempt++) {
@@ -341,6 +348,7 @@ export async function GET(req) {
       pool = pool.filter(c => c.id !== pick.cand.id)
     }
     if (!cand) {
+      await alertNone('no source had enough substance')
       await report(JOB, { status: 'success', ms: Date.now() - t0 })
       return NextResponse.json({ ok: true, skipped: 'nothing substantive today', why })
     }
