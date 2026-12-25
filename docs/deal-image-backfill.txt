@@ -1,35 +1,39 @@
-600 scanned, 48 need a real image, 6 coupon posts skipped
+600 scanned, 52 need a real image, 5 coupon posts skipped
 
-  + LMT MARS-L LOWER Multi Stripped Lower - Black -  — 91479b 593x305 sha=c43f2cbe38f3
-  + KAK LR-308 Carbine Buffer - $24.95 — 29810b 1000x853 sha=5f8741a0b93d
-  + Sig Sauer "Guns & Roses Mongoose Purple" P365 Op — 95375b 810x654 sha=27637d2693cd
-  + Ruger 5104 Vaquero Medium Frame 45 Colt (Long Co — 30950b 643x419 sha=867ec7508ac6
-  + TR Imports Silver Eagle RZ17 Tactical Shotgun 12 — 22061b 800x450 sha=d21e622af833
-  + FAB Defense Scorpus M1 Level 1 OWB Belt/Paddle H — 22926b 389x476 sha=4f2f5683585a
-  + Speer Gold Dot Personal Protection 10mm Auto 200 — 37671b 555x536 sha=1418875043fb
-  + Cold Steel Mini Recon 1 3" AUS10A Spear Point Bl — 21721b 500x500 sha=dfcc57e4cbc5
-  + AmazonBasics Security Safe 0.5 Cubic Feet - $50. — 124808b 1305x778 sha=9734a28ea63e
-  + Uncle Mikes RH Reflex 1911 Holster Size 11 - $4. — 130420b 1200x1065 sha=bb419b4dd236
-  + Uncle Mikes XD XDM Compact Rh OWB Holster - $4.9 — 153828b 1316x1060 sha=e08f7ea0918f
-  + Uncle Mikes Rh Reflex Glock Holster Size 21 - $4 — 195131b 1311x978 sha=455b54cccc48
-  + KAK AR15 Standard Rifle Buffer - $13.95 — 8323b 475x351 sha=b9a270ab5ab4
-  + Angstadt Arms Reticent 22 .22 LR Suppressor 1/2x — 28827b 414x701 sha=a74ce92061c6
-  + VORTEX OPTICS - 250 Ann Diamondback HD 10x42 Bin — 579413b 780x779 sha=e39f6c7f3178
-  + CCI .22 Long Rifle 40gr LRN Standard Velocity Am — 26233b 546x546 sha=150d506aa30d
-  + Beretta USA JAXQ921 APX Centurion 9mm Luger 3.70 — 144251b 1500x1147 sha=7b968a8f4ae6
-  + Military Armament Corporation Agency MAC 4 Trade — 14002b 889x199 sha=08367f76f8e0
-  + Taurus 856 Defender 38 Special +P 6rd 2" Barrel  — 22742b 609x493 sha=51f005fc8728
-  + Taurus 856 38 Special +P 6rd 3" Barrel Two-Tone  — 21946b 1000x726 sha=725f42085d75
-  + Beretta USA J32TT18 A300 Ultima 12 Gauge 28" 3+1 — 94541b 1440x960 sha=b5122f841f26
-  + Holosun ARO 1x Red Dot - 2 MOA Dot - $109.99 — 64330b 1000x1000 sha=65c7d17e4f5d
-  + Taurus TX22 Gen 2 22LR Optic Ready Pistol with B — 26048b 1000x666 sha=fc6d1fbbf063
-  + Ruger 57 Gold / Black 5.7 X 28 4.94" Barrel 20-R — 51820b 800x653 sha=654986752dc8
-  + Ruger 77 Bolt Action 6-Round 17 Hornet Rifle - $ — 1426704b 1500x854 sha=2dce4c32fc06
-  ... 25/48  ok=25 fail=0
-  + PWS BDE556K-Ti 5.56 NATO Titanium Suppressor – B — 18655b 600x600 sha=b1b17640fd59
-  + outdoor plus Camo Backpack, Military Boys, 30L T — 23131b 500x500 sha=5bc589d3f534
-  + AGM Global Vision Spectrum 4K-Mini Digital Day & — 63872b 1500x967 sha=3d9c431414d8
-  + Kimber Custom LW Black 1911 45ACP 5" Barrel 7+1R — 598292b 1500x976 sha=ea5af828357b
+  + North American Arms Pug Mini-Revolver Stainless  — 14425b 461x300 sha=5f091f152da6
+  + Smith & Wesson/Battenfeld Smith and Wesson Swat  — 9120b 600x116 sha=03520c6da1b5
+  + Ballistic Advantage Premium Black AR-15 Mid-Leng — 11500b 811x217 sha=605e204b392a
+  + MIMTAC Drastic AR-15 Drop-In Single Stage Trigge — 21659b 414x600 sha=e7b192176dcb
+  + MIMTAC Drastic AR-15 Drop-In Single Stage Trigge — 21998b 464x600 sha=4cd6d41e6d30
+  + Buck Knives 286 Bantam BHW Pocket Knife - $24.29 — 9685b 675x135 sha=0bfe288a6fd9
+  + 21% off CVLIFE Solar Charging Red Dot for Glock  — 142980b 1500x1014 sha=aedceffe8719
+  + 40% off CVLIFE Rechargeable Laser Bore Sight wit — 31556b 500x500 sha=f29375d2f3cf
+  + CVLIFE 3.14" 14C28N Fixed Blade EDC Camping Knif — 30491b 500x500 sha=ca777318bf48
+  + 35% off CVLIFE Laser Sight for Rifle, Red/IR/Gre — 25476b 500x500 sha=e567f6c679f2
+  + Frontier FR420 7.62x39mm 123gr FMJ Rifle Ammunit — 343821b 1000x666 sha=3d275bec9deb
+  + 40% off CVLIFE WildHawk X Solar Red/Green Dot fo — 19725b 500x500 sha=8f8b9b8b7f93
+  + CVLIFE BearMight Enclosed Solar Multi Reticle Gr — 27637b 500x500 sha=aee5dcede8f6
+  + EZshoot Two Point Sling 550 Paracord Sling with  — 46455b 500x500 sha=fe00deef81e0
+  x B&T Stille 300BLK, 3D-printed titanium construct — image not downloadable
+  + Akora Defense, Ripper TI 5.56/6mm, Titanium, Gun — 149863b 1500x1195 sha=9eea78ea559e
+  + IWI Tavor X95 5.56mm 30rd Bullpup Rifle, 18.5" B — 75332b 1280x693 sha=00a4e4b2cbbd
+  + Breakthrough Clean Suppressor Cleaner, Clear, Si — 15322b 380x380 sha=2346de2079a1
+  + Ruger Super Redhawk 44 Rem Mag 9.5" 6rd Stainles — 54740b 1500x731 sha=2b2089e0f99d
+  + HUXWRX Ventum 12 K Suppressor, 12GA, HUB Mount,  — 23134b 987x751 sha=8289bac8fb0d
+  + Springfield Model 2020 Waypoint 6.5 PRC 24" 3-rd — 42352b 1350x438 sha=7aab1f9820d9
+  + NBS 16" 5.56 NATO M4 Carbine 1:8 Nitride M-LOK R — 224568b 1000x666 sha=1169237fb54c
+  + Ruger SP101 .357 Mag / .38 SPL 3" Barrel 5-Round — 22411b 655x407 sha=507e1c17e209
+  + CMC Triggers Drop-In Trigger Kit, Combat Curve T — 354766b 920x854 sha=4c6d8f39ddd9
+  + Geissele Super Duty MOD1-A 5.56mm 16" Bbl Ambide — 13950b 700x247 sha=47b3eb6a22dc
+  ... 25/52  ok=24 fail=1
+  + Glock 43X MOS 9mm 3.41" GMB Barrel 15rd Pistol,  — 26283b 680x510 sha=98297002db47
+  + Aero Precision Upper Parts Kit (Forward Assist K — 35295b 1000x853 sha=6d6f2f8ed924
+  + KAK AR15 Standard Carbine Buffer - AR-LP-105 - $ — 25014b 1000x853 sha=df8312ad9d1d
+  + Ruger 30rds 5.56/.223 Remington Magazine, Black  — 43204b 1053x931 sha=0ce001688501
+  + Assembled AR-15 Upper Receiver - Christmas Sale  — 39400b 1200x800 sha=59fe517db307
+  + PSA 16" Mid-Length 5.56 NATO 30-Rds 1/7 Nitride  — 26322b 1000x500 sha=4505f5a11cb2
+  + KELTEC SUB2000 Gen3 10mm 16" 15rds w/ Glock 20 G — 45177b 1500x370 sha=b4b6cf48646c
+  + Sig Sauer TANGO6 MSR 1-6x24 30mm Low Power Varia — 49530b 880x660 sha=0390065736f7
   x Henry Repeating Arms Varmint Express Large Loop  — image not downloadable
   x 6.5 Grendel 16" Black Nitride M4 Barrel 1:8 Twis — image not downloadable
   x UTG 9mm 33 Round Magazine For Glock Handguns - $ — rejected: extreme portrait (173x708)
@@ -50,6 +54,6 @@
   x Beretta 688 Performance 12/30 BF Vitt 30" o/u Sh — image not downloadable
   x Dueling Tree Target 6"x3/8" 100% USA AR500 Zinc  — no og:image on page
 
-fixed 29, failed 19  (60% success)
-distinct images: 29 across 29 deals
+fixed 32, failed 20  (61% success)
+distinct images: 32 across 32 deals
 PASS — no image shared between products
