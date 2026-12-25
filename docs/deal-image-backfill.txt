@@ -1,39 +1,18 @@
-600 scanned, 52 need a real image, 5 coupon posts skipped
+600 scanned, 32 need a real image, 5 coupon posts skipped
 
-  + North American Arms Pug Mini-Revolver Stainless  — 14425b 461x300 sha=5f091f152da6
-  + Smith & Wesson/Battenfeld Smith and Wesson Swat  — 9120b 600x116 sha=03520c6da1b5
-  + Ballistic Advantage Premium Black AR-15 Mid-Leng — 11500b 811x217 sha=605e204b392a
-  + MIMTAC Drastic AR-15 Drop-In Single Stage Trigge — 21659b 414x600 sha=e7b192176dcb
-  + MIMTAC Drastic AR-15 Drop-In Single Stage Trigge — 21998b 464x600 sha=4cd6d41e6d30
-  + Buck Knives 286 Bantam BHW Pocket Knife - $24.29 — 9685b 675x135 sha=0bfe288a6fd9
-  + 21% off CVLIFE Solar Charging Red Dot for Glock  — 142980b 1500x1014 sha=aedceffe8719
-  + 40% off CVLIFE Rechargeable Laser Bore Sight wit — 31556b 500x500 sha=f29375d2f3cf
-  + CVLIFE 3.14" 14C28N Fixed Blade EDC Camping Knif — 30491b 500x500 sha=ca777318bf48
-  + 35% off CVLIFE Laser Sight for Rifle, Red/IR/Gre — 25476b 500x500 sha=e567f6c679f2
-  + Frontier FR420 7.62x39mm 123gr FMJ Rifle Ammunit — 343821b 1000x666 sha=3d275bec9deb
-  + 40% off CVLIFE WildHawk X Solar Red/Green Dot fo — 19725b 500x500 sha=8f8b9b8b7f93
-  + CVLIFE BearMight Enclosed Solar Multi Reticle Gr — 27637b 500x500 sha=aee5dcede8f6
-  + EZshoot Two Point Sling 550 Paracord Sling with  — 46455b 500x500 sha=fe00deef81e0
+  + SIG SAUER Foxtrot365 Weapon Light - Black 550 Lu — 15065b 608x426 sha=b5c8d319fb22
+  + Springfield Firstline Hellcat Pro OSP 9mm 3.7" 1 — 162927b 1350x900 sha=b386e65aaf4c
+  + Retay USA Ace Type R 12 Gauge Semi 3.5" 3+1 28"  — 186549b 1500x843 sha=262e53c1d450
+  + Geissele Super Duty MOD1 5.56 NATO 14.5" 1:7" CH — 26805b 1028x476 sha=3b59d3d34555
+  + Glock Factory Magazine G17 G17L G19 G19X G26 G34 — 10910b 211x591 sha=f9663ad90271
+  + SLR Rifleworks Enhanched AR-15 Castle Nut and En — 34585b 680x510 sha=b68c16d05cf4
+  + Griffin Armament MK2 Ambi Terra Brown BLEM Strip — 18264b 542x416 sha=4f6b4bebd53f
+  + Retay KOTA DR300PG TAC 18.5" 12GA Shotgun with p — 17942b 994x413 sha=a6768da0671f
+  + CCI 9mm Luger 147 gr FMJ Blazer Brass 50/Box - $ — 59760b 1000x666 sha=741dbe45d49e
+  + CCI 380 Auto 95 gr FMJ Blazer Brass 50/Box - $15 — 58404b 1000x666 sha=d8230e4bf820
+  + AR-15 Build Kits – Up to 40% OFF Starting at $29 — 453272b 1000x1000 sha=784ebfdb9edd
+  + Moriarti M4/M16 Bolt Carrier Group, Full Auto, B — 40056b 1000x1000 sha=68cdb5974f1f
   x B&T Stille 300BLK, 3D-printed titanium construct — image not downloadable
-  + Akora Defense, Ripper TI 5.56/6mm, Titanium, Gun — 149863b 1500x1195 sha=9eea78ea559e
-  + IWI Tavor X95 5.56mm 30rd Bullpup Rifle, 18.5" B — 75332b 1280x693 sha=00a4e4b2cbbd
-  + Breakthrough Clean Suppressor Cleaner, Clear, Si — 15322b 380x380 sha=2346de2079a1
-  + Ruger Super Redhawk 44 Rem Mag 9.5" 6rd Stainles — 54740b 1500x731 sha=2b2089e0f99d
-  + HUXWRX Ventum 12 K Suppressor, 12GA, HUB Mount,  — 23134b 987x751 sha=8289bac8fb0d
-  + Springfield Model 2020 Waypoint 6.5 PRC 24" 3-rd — 42352b 1350x438 sha=7aab1f9820d9
-  + NBS 16" 5.56 NATO M4 Carbine 1:8 Nitride M-LOK R — 224568b 1000x666 sha=1169237fb54c
-  + Ruger SP101 .357 Mag / .38 SPL 3" Barrel 5-Round — 22411b 655x407 sha=507e1c17e209
-  + CMC Triggers Drop-In Trigger Kit, Combat Curve T — 354766b 920x854 sha=4c6d8f39ddd9
-  + Geissele Super Duty MOD1-A 5.56mm 16" Bbl Ambide — 13950b 700x247 sha=47b3eb6a22dc
-  ... 25/52  ok=24 fail=1
-  + Glock 43X MOS 9mm 3.41" GMB Barrel 15rd Pistol,  — 26283b 680x510 sha=98297002db47
-  + Aero Precision Upper Parts Kit (Forward Assist K — 35295b 1000x853 sha=6d6f2f8ed924
-  + KAK AR15 Standard Carbine Buffer - AR-LP-105 - $ — 25014b 1000x853 sha=df8312ad9d1d
-  + Ruger 30rds 5.56/.223 Remington Magazine, Black  — 43204b 1053x931 sha=0ce001688501
-  + Assembled AR-15 Upper Receiver - Christmas Sale  — 39400b 1200x800 sha=59fe517db307
-  + PSA 16" Mid-Length 5.56 NATO 30-Rds 1/7 Nitride  — 26322b 1000x500 sha=4505f5a11cb2
-  + KELTEC SUB2000 Gen3 10mm 16" 15rds w/ Glock 20 G — 45177b 1500x370 sha=b4b6cf48646c
-  + Sig Sauer TANGO6 MSR 1-6x24 30mm Low Power Varia — 49530b 880x660 sha=0390065736f7
   x Henry Repeating Arms Varmint Express Large Loop  — image not downloadable
   x 6.5 Grendel 16" Black Nitride M4 Barrel 1:8 Twis — image not downloadable
   x UTG 9mm 33 Round Magazine For Glock Handguns - $ — rejected: extreme portrait (173x708)
@@ -54,6 +33,6 @@
   x Beretta 688 Performance 12/30 BF Vitt 30" o/u Sh — image not downloadable
   x Dueling Tree Target 6"x3/8" 100% USA AR500 Zinc  — no og:image on page
 
-fixed 32, failed 20  (61% success)
-distinct images: 32 across 32 deals
+fixed 12, failed 20  (37% success)
+distinct images: 12 across 12 deals
 PASS — no image shared between products
