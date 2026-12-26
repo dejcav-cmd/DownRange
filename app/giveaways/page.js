@@ -32,8 +32,8 @@ export const metadata = {
   },
 }
 
-export const revalidate = 0
-export const dynamic    = 'force-dynamic'
+// Public list, same for every visitor: cache at the CDN for 5 min instead of running a function per view
+export const revalidate = 300
 
 // ── Sanity client ─────────────────────────────────────────────────────────────
 const sanity = createClient({
