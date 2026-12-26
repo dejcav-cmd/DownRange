@@ -1,0 +1,22 @@
+name: Post X test
+on:
+  push:
+    paths: ['.github/workflows/post-x-test.yml', 'data/social/x-test-payload.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Post once
+        env:
+          ADMIN_KEY: ${{ secrets.ADMIN_KEY }}
+        run: |
+          if [ -f data/social/x-test-result.json ]; then echo "already posted"; exit 0; fi
+          curl -sS -m 90 -X POST -H "x-admin-key: $ADMIN_KEY" -H "Content-Type: application/json" --data @data/social/x-test-payload.json "https://www.downrangeco.com/api/admin/social-custom" > data/social/x-test-result.json || echo '{"error":"curl failed"}' > data/social/x-test-result.json
+          cat data/social/x-test-result.json
+      - run: |
+          git config user.name "github-actions"; git config user.email "actions@users.noreply.github.com"
+          git add data/social/x-test-result.json && git commit -m "chore: x test result" && git pull --rebase -q && git push || true
