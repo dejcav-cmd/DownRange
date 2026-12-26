@@ -46,7 +46,9 @@ export default function middleware(req: NextRequest, evt: NextFetchEvent) {
         headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, s-maxage=86400, max-age=3600', 'x-robots-tag': 'noindex' },
       })
     }
-    return NextResponse.next()
+    const res = NextResponse.next()
+    res.headers.set('x-gone-size', String(GONE.size))
+    return res
   }
   return clerk(req, evt)
 }
