@@ -47,6 +47,11 @@ const nextConfig = {
       },
     ]
   },
+  // Retired articles -> 410 Gone (list refreshed by the "Generate gone slugs" workflow)
+  async rewrites() {
+    const gone = require('./lib/goneSlugs.json')
+    return { beforeFiles: gone.map(slug => ({ source: `/news/${slug}`, destination: '/api/gone' })) }
+  },
   async redirects() {
     return [
       { source: '/canada', destination: '/', permanent: true },
