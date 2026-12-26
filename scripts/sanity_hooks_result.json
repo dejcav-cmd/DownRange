@@ -1,6 +1,0 @@
-[
- {
-  "error": "HTTP Error 401: Unauthorized",
-  "body": "{\"statusCode\":401,\"error\":\"Unauthorized\",\"message\":\"User must have grant sanity.project.webhooks/read to perform this operation\"}"
- }
-]
