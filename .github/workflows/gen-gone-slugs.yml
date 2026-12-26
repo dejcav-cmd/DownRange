@@ -1,0 +1,18 @@
+name: Generate gone slugs
+on:
+  push:
+    paths: ['.github/workflows/gen-gone-slugs.yml', 'scripts/gen_gone_slugs.py', 'data/gone_seen.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/gen_gone_slugs.py
+        env:
+          SANITY_API_TOKEN: ${{ secrets.SANITY_TOKEN }}
+      - run: |
+          git config user.name "github-actions"; git config user.email "actions@users.noreply.github.com"
+          git add lib/goneSlugs.json && git commit -m "chore: refresh gone slugs list" && git pull --rebase -q && git push || true
