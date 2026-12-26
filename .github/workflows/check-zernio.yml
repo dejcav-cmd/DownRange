@@ -1,0 +1,22 @@
+name: Check Zernio accounts
+on:
+  push:
+    paths: ['.github/workflows/check-zernio.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Query accounts
+        env:
+          ADMIN_KEY: ${{ secrets.ADMIN_KEY }}
+        run: |
+          mkdir -p data/social
+          curl -sS -m 60 -H "x-admin-key: $ADMIN_KEY" "https://www.downrangeco.com/api/social/zernio-accounts" > data/social/zernio-accounts.json || echo '{"error":"curl failed"}' > data/social/zernio-accounts.json
+          cat data/social/zernio-accounts.json
+      - run: |
+          git config user.name "github-actions"; git config user.email "actions@users.noreply.github.com"
+          git add data/social/zernio-accounts.json && git commit -m "chore: zernio accounts check" && git pull --rebase -q && git push || true
