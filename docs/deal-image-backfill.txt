@@ -1,48 +1,44 @@
-600 scanned, 61 need a real image, 5 coupon posts skipped
+600 scanned, 56 need a real image, 5 coupon posts skipped
 
-  + Mantis Laser Academy Training Kit .223Rem/5.56NA — 55750b 753x791 sha=ea18ac2ba85e
-  + Otis Tech Earshield Ranger Passive Earmuff - $10 — 18673b 303x600 sha=91f6298dc0bd
+  + Get A Free F5 MFG Can Launcher Kit When You Buy  — 51677b 493x241 sha=9d50d29924f9
+  + Advantage Arms 1.75X9 AR Suppressor, Stainless S — 65267b 553x285 sha=fc68417ff4de
+  + Mantis Magazine Floor Plate Rail Adapter for Glo — 96705b 585x491 sha=4e6b1d99f664
+  + AIM Sports G.I. Style Mil-Spec Stock - $13.99 — 252349b 922x780 sha=b2e98626f6b8
+  + Archon Type B 9mm 10-Round Compact Magazine - $2 — 296841b 917x917 sha=27a4d509c812
+  + Vortex Venom 5-25X56mm FFPE BR-7C MOA Riflescope — 300871b 1408x824 sha=2f9a93ede6fb
+  + Tippmann Arms M4-22 LTE 22 LR 16" 25rd Semi-Auto — 77518b 685x303 sha=3f57eddb04b3
+  + Savage Axis 2 Pro 22-250 Rem 20" 4rd Bolt-Action — 78942b 697x234 sha=716970fc830a
+  + Ruger Super Redhawk 44 Magnum 7.5" 6rd Revolver  — 62191b 660x358 sha=279354cd7b07
+  + Swampfox Optics Warhorse 1-6x24mm Green Dragoon  — 22948b 949x487 sha=3a53a63cf2f9
+  + Taurus RPC Roller-Delayed Action, 9mm, 4.5" Barr — 167278b 808x438 sha=7b368830b1ba
+  + Akora Defense, Hub Compatible, Steel, Black, 1/2 — 36266b 654x630 sha=1f11ba42e062
+  + Exigent Defense, Rico309K, 5" Inconel, 9mm, 300, — 276893b 825x367 sha=453ef63434f8
+  + Exigent Defense Rico309K Inconel 9mm, 300, 338,  — 167178b 857x402 sha=400c67135cfc
+  + Smith & Wesson M&P 9 Shield Plus, 9mm 3.4" Threa — 372518b 1062x849 sha=ada7f482c496
+  + Benelli 828U Sport 12 Gauge 30" 2rd - Factory Bl — 46407b 765x234 sha=c2525e2971de
+  + Tisas PX-9 Carry Raptor Comp 9mm 3.5" 18/20rd Pi — 138317b 628x489 sha=2dce12d67d68
+  + Benelli 828U 20 Gauge 28" 2rd - Walnut - Factory — 38935b 735x236 sha=a8c66d69b673
+  + Ambient Arms STRATOS22 .22 Cal Suppressor – Matt — 62660b 387x482 sha=588015eede5f
+  + Franchi Affinity 3 Sport 12Ga 30" 2.75"/3" 4-Rd  — 43237b 1022x187 sha=98d756e7b838
+  + Franchi Momentum All-Terrain Elite 308 Win 18" 1 — 168884b 1098x311 sha=62dc60fe6605
+  + Tisas PX-9 Carry Optic Ready 9mm 3.5" 15rd Optic — 172070b 699x526 sha=c323040ec6d5
+  + Magnum Research Desert Eagle Mark XIX .50 AE 6"  — 171990b 812x503 sha=c1aba0f0a577
+  + Beretta 687 Silver Pigeon III 28 Ga Over/Under 2 — 66912b 900x143 sha=d456b2e2cb70
+  + Tisas PX-9 Duty 9mm 4.1" 20rd Pistol, Optic Read — 78795b 632x504 sha=6214bb6b7fc2
+  ... 25/56  ok=25 fail=0
+  + Colt Altamont Dragon 1911 45 ACP 5" Stainless AA — 154616b 840x630 sha=8dd7b3df183e
+  + Axeon Optics 4-16x44mm Riflescope Black - $149.9 — 42214b 540x292 sha=8df627fc7bfe
+  + Masterpiece Arms DS9 Hybrid Limited LOC V2 9mm 4 — 449103b 1065x780 sha=0a60c32be16a
+  + Hexmag Carbon Fiber AR-15 Magazine 10rd - $10.73 — 12552b 199x500 sha=6f0842518eb9
+  + James Madison Tactical AR-15 80% Gen 2 Carbon Po — 16505b 630x630 sha=4163f64b5c2d
+  + Beretta B22 Jaguar Tac Metal .22 LR 5.25" Thread — 353468b 897x678 sha=98cfe853dc59
+  + Panzer Arms M4 Marine 12 GA 18.5" Bbl 5rd Semi-A — 21535b 801x426 sha=aefce8b231e1
+  + Tisas PX-9 Carry Raptor Comp 9mm 3.5" 1/20rd Pis — 296034b 849x687 sha=5f3ef708d435
+  + Steyr Arms ATC Rock 9mm 5" 18rd Pistol, 3 Mags,  — 72391b 461x335 sha=d56b376a58e6
+  + Glock 19 Gen 5 9mm 15 Round Capacity Davidsons D — 94335b 1500x1041 sha=19b61fd69050
+  + Zev Technologies OZ9 Combat 9mm - $1099 — 81808b 873x852 sha=5f618b2c2a06
   x Criterion Barrels 18" 6.5 Creedmoor Hybrid Nitri — rejected: too small (1248x103)
-  + MIMTAC Drastic AR-15 Drop-In Single Stage Trigge — 30844b 549x771 sha=0da9a2b3bfc3
-  + Winchester Varmint HV 17 Winchester Super Magnum — 77864b 639x510 sha=bc9dd78c8fbd
-  + 30% off CVLIFE 800 Lumen Pistol Light Rechargeab — 27619b 500x500 sha=a7a988782498
-  + Winchester USA Brass Bulk .22 LR 36-Grain 555-Ro — 77435b 587x656 sha=a901054c0b98
-  + MidTen 7-10‘’ M-Rail Bipod 30% Carbon Fiber Bipo — 22462b 500x500 sha=dae32e7cc4fa
-  + 34% off CVLIFE BearMight Solar Enclosed Red/Gree — 34887b 679x539 sha=4833be48d3db
-  + 20% off CVLIFE WolfCloak Motion Awake 2 & 32 MOA — 20603b 500x500 sha=e5a4c95051d8
-  + EZshoot Adjustable Gun Holster for Men & Women,  — 27015b 500x500 sha=348d0e689e34
-  + CVLIFE WolfCovert 4-Reticle 2000G Shockproof Red — 18108b 500x500 sha=4aedf61aacc5
-  + Sig Sauer P365XL 9mm 3.7" barrel Value Pack Blac — 23270b 800x276 sha=b4e6e3afa2c0
-  + Burstfire 2 in 1 Case Prep Center + Annealer - $ — 72414b 630x630 sha=8e19c9e17a75
-  + Silent Steel Streamer 6.5mm Suppressor HUB Mount — 11270b 503x219 sha=435a2cac55d9
-  + Allen Company Pistol Case with Mag Pouch, Full-S — 17793b 500x500 sha=ccfe0817fb37
-  + Ruger 10/22 Carbine .22 LR 20" Barrel 10rd - $46 — 12744b 854x169 sha=e7b63c5c7e1c
-  + Beretta Cx4 Storm .40 S&W 16.6" Carbine 2x14rd M — 26037b 600x399 sha=cc7d4172369d
-  + SIG Sauer P229 Special Configuration 9mm DA/SA N — 22945b 600x400 sha=a2172b08e5fb
-  + SIG Sauer P320 Carry 9mm SIGLITE Night Sights 2x — 23470b 600x400 sha=93b1f7c3312d
-  + Bushmaster XM15-E2S 5.56 NATO Windham, Maine L-P — 39811b 600x400 sha=c30882bf7063
-  + 11.5" 5.56 NATO 1:7 Twist 4150V Black Nitride Mi — 12280b 837x262 sha=f4b5968450c2
-  + 11.5 5.56 NATO 1:7 Twist 4150V Black Nitride Car — 18894b 633x648 sha=eaadd1fdc159
-  + Glock 45 Gen5, 9mm 4.02" 17-Rds, GNS, LE Trade-I — 39536b 704x537 sha=6a08db5565a8
-  + Aimpoint PRO Patrol Rifle Optic, 2 MOA Red Dot,  — 18183b 537x367 sha=d4bbe8105500
-  ... 25/61  ok=24 fail=1
-  + Griffin Armament RECCE 5 AM 5.56mm Suppressor +  — 68997b 1363x368 sha=efe81c39af2e
-  + Derya TM22 Fresh AR Pistol 22 LR 6.5" 15rd w/ Wa — 13561b 600x253 sha=f8121fbd88cb
-  + LWRC High Flow 7.62-TI .30 Cal/7.62mm Suppressor — 22310b 1080x400 sha=42112e4ef91c
-  + Beretta 1301 Tactical C Mod 2 12 Ga 7rd Shotgun, — 40739b 1500x380 sha=4e67f44dddc0
-  + PTR 9CT Pistol 9mm 8.86" Barrel 30-Rounds Manual — 24483b 676x417 sha=2125788d0e16
-  + Rossi-braztech RS22P 22 LR 6" 10rd - Black - $29 — 11506b 600x195 sha=30d387eefe63
-  + Heckler & Koch P30 V3 9mm 3.85" 15rd - Black - $ — 61946b 971x791 sha=7d26b887da3d
-  + Silencer Central Banish .45 ACP Pistol Suppresso — 12162b 651x531 sha=46ec60988a9a
-  + Real Avid Handgun Maintenance Pack - AVHGMP - $4 — 96477b 1500x1000 sha=b956dc0e438f
-  + CZ P-10C Ported, 9mm, 4.02" Barrel, 2- 15rd Maga — 19717b 564x432 sha=75486395f0f0
-  + Dead Air Armament, Wolverine PBS-1, Designed for — 58534b 1009x900 sha=39ffad2c9142
-  + Vortex Optics Strike Eagle 1-8x24mm Rifle Scope, — 92224b 604x355 sha=16d5e6cb95e0
-  + Mossberg 990 AfterShock 12 Ga 3" Chamber 14.75"  — 36097b 1280x389 sha=1eca5e693187
-  + Ruger Mark IV 22/45 22 LR 10-Rd Rimfire Pistol w — 98795b 1350x900 sha=8306e7bf144e
   x ODIN Works .750 Low Profile Adjustable Gas Block — image not downloadable
-  + Ruger American Predator Gen II 6.5 Creedmoor 3-r — 26096b 1398x268 sha=9ad62915d1f4
-  + Heritage Manufacturing 92 Ranch Hand .44 Magnum  — 16670b 1000x208 sha=36c05b412e68
   x B&T Stille 300BLK, 3D-printed titanium construct — image not downloadable
   x Henry Repeating Arms Varmint Express Large Loop  — image not downloadable
   x 6.5 Grendel 16" Black Nitride M4 Barrel 1:8 Twis — image not downloadable
@@ -61,8 +57,7 @@
   x 40% off EDC Pocket Folding Knife, 3.34" 14C28N S — image not downloadable
   x Browning BLR Lightweight Stainless Nickel .308Wi — image not downloadable
   x Taurus GX2 9mm 3.38'' 2x13 RDS Semi-Auto Pistol  — image not downloadable
-  x Beretta 688 Performance 12/30 BF Vitt 30" o/u Sh — image not downloadable
 
-fixed 40, failed 21  (65% success)
-distinct images: 40 across 40 deals
+fixed 36, failed 20  (64% success)
+distinct images: 36 across 36 deals
 PASS — no image shared between products
