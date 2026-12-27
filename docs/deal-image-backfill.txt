@@ -1,41 +1,48 @@
-600 scanned, 54 need a real image, 6 coupon posts skipped
+600 scanned, 58 need a real image, 6 coupon posts skipped
 
-  + Aim Sports Pistol Grip for Remington 870 - $11.9 — 16432b 244x560 sha=05525a3d4acf
-  + MTM 50 Cal Orange Ammo Can - $8.22 — 26251b 582x579 sha=8f64b2a9e9c8
-  + Cryptic Coatings .223/5.56/.300BLK Bolt carrier  — 35716b 1130x250 sha=67e56cadb246
-  + Cryptic Coatings .223/5.56/.300BLK Bolt carrier  — 22110b 800x182 sha=9bc887a2422b
+  + Glock Compatible 9mm 33rd Magazine - Reinforced  — 13247b 160x534 sha=914cee17b5cd
+  x Warfighter Glock 33rd Polymer Stick Magazine - $ — rejected: too small (126x507)
+  + Eotech Vudu X Rifle Scope 1-6x24mm - Tactical Sc — 85094b 1000x259 sha=b8aa3f033c0a
+  + Retay RXP22 22 LR 4" 18rd Semi-Auto Pistol, Thre — 64540b 523x378 sha=93c18eb4518f
+  + Tisas 1911 Duty DS Comp 9mm Pistol - 5" Bull Bar — 121261b 568x436 sha=0407aa23d820
+  + Athlon Argos HMR 4-20x50 MILDOT SFP MIL Reticle  — 104190b 1000x823 sha=e6b77ceb65b2
+  + Shadow Systems XR920P Elite 9mm .5" Bbl 17rd Pis — 179101b 628x453 sha=ab5ed2c0340e
+  + Athlon Argos HMR 2-12x42 BDC 600 SFP MOA Reticle — 307139b 1000x687 sha=c298e3c418eb
+  + Athlon Heras SPR 6-24x56 Riflescope Side Focus 3 — 29406b 824x599 sha=cdf521711035
+  + Tisas 1911 Night Stalker SF 10mm 5" 8rd Pistol,  — 30217b 976x630 sha=2c810790739d
+  + Trijicon Credo HX 4-16x 50mm Rifle Scope, Illumi — 55122b 630x366 sha=2750ef7aeddc
+  + Swarovski Optik Z5 2.4x12x50mm BT-Plex MOA Rifle — 95378b 688x490 sha=56c1bcef6384
+  + Tisas PX-9D 9mm 4.11" 18/20rd Pistol, Optic Read — 34054b 384x297 sha=e690a033ad61
+  + Sig Sauer ROMEO-X Enclosed PRO Circle Dot - $379 — 259369b 865x576 sha=9cc77f926e8f
+  + Athlon Ares BTR GEN2 2.5-15x50mm DD SF 30mm APLR — 178228b 1005x596 sha=8b2fe36755a5
+  + Shadow Systems MR920P Elite 9mm 4.5" Pistol - 10 — 167848b 636x440 sha=630d481eb1ee
+  + Athlon Heras SPR 6-24x56 Riflescope Side Focus 3 — 29604b 833x581 sha=7dd7546dc2b6
+  + Athlon Ares BTR GEN2 4.5-27x50mm DD SF 30mm APRS — 78741b 667x381 sha=1d5f6700945b
+  + Holosun He507c Burnt Bronze Green Reticle LOWEST — 352187b 836x634 sha=78521e2fc1ea
+  + Tisas PX-9 Gen 3 9mm 4.1" Barrel 15rd Semi-Auto  — 50143b 954x713 sha=e1e00321350f
+  + ATI Alpha Maxx 300 BLK 7.5" 30rd AR-15 Pistol, B — 129511b 808x440 sha=7559bab4dabb
+  + Griffin Armament Sportsman Ultra Light 300 .30 C — 27172b 210x476 sha=219fe8c4564f
+  + Sig Sauer P320 9mm Carry NS - Like New + New Hol — 19015b 489x427 sha=057c524e4426
+  + Steyr Arms AUG A3 M2, Semi-Automatic Rifle Stand — 25659b 608x459 sha=d4cc5f4ce973
+  + EOTech HHS Unity 1 EXPS3-0 Holographic Hybrid Si — 285770b 792x622 sha=0faa1875517b
+  ... 25/58  ok=24 fail=1
+  + FN America Rush 9Ti 9mm Suppressor, 1/2x28 DT Pi — 129482b 641x347 sha=bc512703efb1
+  + HK CC9 9mm 10/12rd OR Pistol, 3.32" Barrel, Blac — 342191b 1137x664 sha=54435e25dad3
+  + Glock 17 Gen 6 ORS 9mm 4.49" 17rd Pistol, 3 Maga — 345311b 1095x867 sha=df44adde75f3
+  + Smith & Wesson 396 Night Guard 44 Special 3" 5rd — 218104b 1020x774 sha=fb5a78d9b421
+  + Kel-Tec PLR16 5.56 NATO 9.2" 10rd Long Range Pis — 175965b 1097x508 sha=dad79e600341
+  + Taurus TX22 Gen 2 TORO .22 LR 4 1" Threaded Barr — 707305b 1150x862 sha=708b97e63216
+  + Taurus TX22 Gen 2, .22 LR, 4.6" Barrel, 2 Magazi — 689352b 1183x862 sha=8342a7102932
+  + ProMag Taurus TX22, .22 LR, 52-Round, Black, Dru — 89190b 420x442 sha=00b24b80a272
+  + AB Suppressors Duty Can 5.56 NATO QD Suppressor  — 98192b 598x251 sha=5c17cd151fd6
+  + PSA PA-15 5.56 NATO 16" Nitride M4 Carbine Class — 19751b 1000x315 sha=ced85c3d0ab7
+  + American Tactical Alpha Maxx .300 AAC Blackout 1 — 16482b 800x215 sha=35822cf2b4a7
+  + Ruger 0680 Blackhawk Exclusive 22 LR 6rd 6.50" B — 108071b 380x172 sha=f4aaf23a6012
+  + Smith & Wesson M&P9 M2.0 Metal Compact 9mm 4" 15 — 342461b 639x492 sha=f681a20189d5
+  + Olight Seeker 4 Pro High Power Flashlight - $125 — 196483b 788x346 sha=1e9f3d3e20bc
+  + Stoeger STR-9 Micro Compact Optic Ready Night Si — 34794b 1000x750 sha=d9ff40de0d0d
   x Cold Steel Spontoon Hawk Tomahawk 1055 Carbon St — image not downloadable
-  + Prvi Partizan 38 Special 158-Grain LSWCHP 500 Rn — 61037b 841x482 sha=15e79269cdfa
-  + Americana Cap Blowout @ Field Supply — 73163b 599x600 sha=549355403115
-  + Silent Steel Streamer .30 Caliber Suppressor HUB — 18234b 705x322 sha=2f8495dfda19
-  + 36% off CVLIFE 3-9x40 Optics R4 Reticle Crosshai — 16563b 500x385 sha=2be5a5c9b126
-  + 40% off CVLIFE 42 Inch Soft Rifle Case, Double R — 17140b 500x500 sha=8472a3f99a7f
-  + 50% off CVLIFE Scope Level for 30mm Scope Tubes  — 22652b 500x500 sha=f2b995611cc8
-  + 38% off CVLIFE Solar Enclosed Red/Green Dot Sigh — 25469b 500x500 sha=9841be2b8cf5
-  + 33% off CVLIFE WolfCloak X03 Motion Awake Green  — 211166b 1500x1060 sha=696f17ce42c1
-  + 30% off CVLIFE Biometric Gun Safe for Handgun, F — 28350b 500x500 sha=e095350582b8
-  + CVLIFE Sturdy Bipod Portable M-Rail Bipod (Flat  — 19252b 406x500 sha=96f2b3ee773b
-  + CVLIFE WildHawk Enclosed Multi-Reticle Green Dot — 18726b 500x500 sha=b65422060378
-  + Beretta 92 SB 50th Anniversary 9mm 4.9" Barrel 1 — 60652b 986x626 sha=a537e9fe373e
-  + Rise Armament Rev 535 Slide and Snap AR-15 Drop- — 421014b 1500x1000 sha=dcbc8ca634e1
-  + Smith & Wesson MP Shield Plus 30 Super Carry 3.1 — 77663b 1248x820 sha=bac9f831c6f8
-  + Smith & Wesson M&P 9 Shield X 9mm 3.6" 13rd/15rd — 159510b 1265x967 sha=8834f92f4c30
-  + Springfield 1911 Ronin 9mm 4.25" barrel 9 Rnds D — 46816b 800x544 sha=2857748153e7
-  + FN America Rush 9Ti 9mm Suppressor, 1/2x28 DT Pi — 58467b 1136x579 sha=216910cc9cca
-  + EOTECH EXPS3-0 HWS Holographic Sight w/G33 Magni — 92872b 1280x1008 sha=0726aa0aab6a
-  + Daniel Defense DDM4 Complete Semi-Auto Lower Rec — 20486b 636x359 sha=16aca5084ba2
-  + Federal 22 LR Ammo 40gr Solid Champion AutoMatch — 144142b 1500x823 sha=058c5f8d0622
-  ... 25/54  ok=24 fail=1
   x HUXWRX FLOW 22 Ti Suppressor, Titanium, .22 Cali — image not downloadable
-  + PSA 11.5" Carbine-Length 5.56 1/7 Nitride 10.5"  — 24146b 1000x500 sha=529f69280e37
-  + Kaw Valley Precision AR-15 .750 Adjustable Low P — 23280b 1280x853 sha=55048edb333c
-  + Colt Firearms Gold Cup National Match 9mm 5" 9rd — 393955b 1000x666 sha=fe270c460e02
-  + Rise Armament AR-10 Ambi Charging Handle - Black — 77395b 1000x666 sha=44daed8ca6b2
-  + Griffin Armament MK1 Mil-Spec Stripped Lower Rec — 56807b 1200x657 sha=40c490bbd8e1
-  + PSA AR15 Complete Stealth Classic SBA3 Lower - $ — 25237b 1000x506 sha=38bc0e92bc05
-  + Remington Golden Saber LE 9mm 147gr BJHP Ammo, 5 — 81073b 1315x881 sha=5f3c052b07bd
-  + Sig Sauer P365X 9mm 3.1" 12rd Pistol, Used, Good — 201954b 900x900 sha=80b6fd6392c5
-  + Wilson Combat CQB 5" .45ACP 8rd Full Size Semi-A — 193408b 1500x1000 sha=a3da66b4511c
   x Criterion Barrels 18" 6.5 Creedmoor Hybrid Nitri — rejected: too small (1248x103)
   x ODIN Works .750 Low Profile Adjustable Gas Block — image not downloadable
   x B&T Stille 300BLK, 3D-printed titanium construct — image not downloadable
@@ -52,10 +59,7 @@
   x Savage Arms Rascal 22 LR 16.1" 1 Rd Youth Bolt A — image not downloadable
   x NBS 15" AR-15 Lightweight Free Float M-LOK Handg — image not downloadable
   x Noveske AR-15 Gas Tube - $16 — image not downloadable
-  x Kershaw Paring Fixed Blade Knife 3.5" Drop Point — image not downloadable
-  x 40% off EDC Pocket Folding Knife, 3.34" 14C28N S — image not downloadable
-  x Browning BLR Lightweight Stainless Nickel .308Wi — image not downloadable
 
-fixed 33, failed 21  (61% success)
-distinct images: 33 across 33 deals
+fixed 39, failed 19  (67% success)
+distinct images: 39 across 39 deals
 PASS — no image shared between products
