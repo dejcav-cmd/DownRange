@@ -117,7 +117,7 @@ Then 15 to 25 bullet facts (who, what, when, where, numbers, legal basis, proced
   try {
     const res = await fetch('https://api.anthropic.com/v1/messages', {
       method: 'POST', headers: { 'content-type': 'application/json', 'x-api-key': key, 'anthropic-version': '2023-06-01' },
-      body: JSON.stringify({ model: 'claude-sonnet-5-5', max_tokens: 4000, tools: [{ type: 'web_search_20250305', name: 'web_search', max_uses: 6 }], messages: [{ role: 'user', content: prompt }] }),
+      body: JSON.stringify({ model: 'claude-sonnet-5-5', max_tokens: 4000, tools: [{ type: 'web_search_20250305', name: 'web_search', max_uses: 4 }], messages: [{ role: 'user', content: prompt }] }),
       signal: AbortSignal.timeout(100000),
     })
     const d = await res.json()
@@ -233,7 +233,7 @@ function copiedRuns(draftHtml, packetStr, n = 9, max = 8) {
 }
 
 async function review(p, d, round) {
-  const prompt = `You are the senior fact-checking editor at DownRange. A staff writer drafted the article below from a source packet. Your job: make sure it contains NO mistakes, then correct it. Review round ${round}.
+  const prefix = `You are the senior fact-checking editor at DownRange. A staff writer drafted the article below from a source packet. Your job: make sure it contains NO mistakes, then correct it. Review round: see below.
 
 CHECK, in order:
 1. FACTS: every number, date, name, agency, bill number, status and claim must be supported by the SOURCE PACKET. Remove or fix anything unsupported. Do not add outside facts yourself.
@@ -246,6 +246,8 @@ CHECK, in order:
 
 SOURCE PACKET
 ${packetText(p)}
+`
+  const prompt = `REVIEW ROUND ${round}.
 ${(() => { const c = copiedRuns(d.body, packetText(p)); return c.length ? '\nCOPIED RUNS FOUND BY AUTOMATIC CHECK (each is 9+ words identical to the packet; rewrite every one in your own words, then it is not an issue):\n- ' + c.join('\n- ') + '\n' : '' })()}
 DRAFT
 Title: ${d.title}
@@ -264,7 +266,7 @@ Return ONLY these tags, nothing else:
 <imageQuery>3 to 5 word stock photo search</imageQuery>
 <body>the full corrected HTML body</body>
 Use approve only if the corrected version is accurate and publishable. Use reject if the packet is too thin to support an accurate article.`
-  const t = await callAIText({ prompt: prompt + '\nKeep <issues> to at most 10 short lines. You MUST finish with the complete <body> tag.', useCase: 'default', chain: REVIEWER_CHAIN, maxTokens: 16000 })
+  const t = await callAIText({ prompt: prompt + '\nKeep <issues> to at most 10 short lines. You MUST finish with the complete <body> tag.', cachePrefix: prefix, useCase: 'default', chain: REVIEWER_CHAIN, maxTokens: 16000 })
   const issues = tag(t, 'issues').split('\n').map(l => l.trim()).filter(Boolean).map(l => { const [sev, problem, fix] = l.split('::').map(x => (x || '').trim()); return { severity: /^major/i.test(sev) ? 'major' : 'minor', problem, fix } })
   const corrected = parseArticle(t)
   if (!corrected.body) { if (/reject/i.test(tag(t, 'verdict'))) return { verdict: 'reject', issues: [{ severity: 'major', problem: 'reviewer rejected: ' + (tag(t, 'issues') || t).slice(0, 200) }], corrected: {} }; throw new Error('reviewer returned no corrected body: ' + String(t).slice(0, 300).replace(/\s+/g, ' ')) }
