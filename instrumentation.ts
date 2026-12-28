@@ -5,6 +5,48 @@ export async function register() {
   if (process.env.NEXT_RUNTIME !== 'nodejs') return
   if (process.env.NODE_ENV !== 'production') return
 
+  // ── Anthropic usage meter ───────────────────────────────────────────────────
+  // Every call to api.anthropic.com is counted per day, route and model in one Sanity doc
+  // (aiUsage-YYYY-MM-DD) so spend can be ranked by job. Best-effort: never blocks or breaks a request.
+  try {
+    const g: any = globalThis
+    if (!g.__aiUsagePatched && process.env.SANITY_API_TOKEN) {
+      g.__aiUsagePatched = true
+      const origFetch: typeof fetch = g.fetch.bind(g)
+      const projectId = process.env.NEXT_PUBLIC_SANITY_PROJECT_ID || 'vbnsqnkg'
+      const record = async (route: string, model: string, inTok: number, outTok: number, cacheRead: number, cacheWrite: number) => {
+        const day = new Date().toISOString().slice(0, 10)
+        const key = (route + '__' + model).replace(/[^a-zA-Z0-9]/g, '_').slice(0, 90)
+        const id = 'aiUsage-' + day
+        const base = 'usage.' + key
+        await origFetch(`https://${projectId}.api.sanity.io/v2024-01-01/data/mutate/production`, {
+          method: 'POST',
+          headers: { 'content-type': 'application/json', authorization: 'Bearer ' + process.env.SANITY_API_TOKEN },
+          body: JSON.stringify({ mutations: [
+            { createIfNotExists: { _id: id, _type: 'aiUsage', day, usage: {} } },
+            { patch: { id, setIfMissing: { [base]: { route, model, calls: 0, inTok: 0, outTok: 0, cacheRead: 0, cacheWrite: 0 } } } },
+            { patch: { id, inc: { [base + '.calls']: 1, [base + '.inTok']: inTok, [base + '.outTok']: outTok, [base + '.cacheRead']: cacheRead, [base + '.cacheWrite']: cacheWrite } } },
+          ] }),
+        }).catch(() => {})
+      }
+      g.fetch = async (input: any, init?: any) => {
+        const res = await origFetch(input, init)
+        try {
+          const url = typeof input === 'string' ? input : (input?.url || String(input))
+          if (url.startsWith('https://api.anthropic.com/v1/messages')) {
+            const m = /app[\\/](api[\\/][^\n]*?)[\\/]route/.exec(new Error().stack || '') || /lib[\\/]([A-Za-z]+)\./.exec(new Error().stack || '')
+            const route = (m ? m[1] : 'unknown').replace(/\\/g, '/')
+            res.clone().json().then((d: any) => {
+              const u = d?.usage
+              if (u) record(route, String(d.model || 'unknown'), u.input_tokens || 0, u.output_tokens || 0, u.cache_read_input_tokens || 0, u.cache_creation_input_tokens || 0)
+            }).catch(() => {})
+          }
+        } catch { /* metering must never affect the call */ }
+        return res
+      }
+    }
+  } catch { /* ignore */ }
+
   try {
     const { createClient } = await import('@sanity/client')
     const sanity = createClient({
