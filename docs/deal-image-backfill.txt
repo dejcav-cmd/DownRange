@@ -1,42 +1,52 @@
-600 scanned, 59 need a real image, 5 coupon posts skipped
+600 scanned, 64 need a real image, 5 coupon posts skipped
 
-  + North American Arms Mini-Master Stainless .22 LR — 16251b 648x336 sha=07e3d3f14e67
-  + Aim Sports Pistol Grip w/ 6 Position Stock for R — 25980b 650x404 sha=3377ee125ae9
-  + Smith & Wesson Bodyguard 2.0 380 ACP Semi-Auto P — 26724b 600x445 sha=7fc108ef4ebe
-  + Vacod Universal Gun Holster for Concealed Carry  — 716250b 1500x1037 sha=2d5044892a46
-  + Sightmark Core TX 2.0 1-4x24 SFP MOA Riflescope, — 20547b 500x500 sha=f2999a70a3dd
-  + Traditions Pietta 1861 US Marshall Black Powder  — 13214b 661x258 sha=44773124ca04
-  + Remington 783 223 Rem, 24" Threaded Barrel, Kryp — 16207b 1000x183 sha=ec5a5abd6ad1
-  + 35% off CVLIFE Gun Cleaning Kit 119PCS with Rota — 44026b 500x500 sha=c71a6c2fa7f3
-  + Corbon 38 Super Auto +P Ammunition Glaser Blue G — 49382b 616x458 sha=d37fc63936ce
-  + CVLIFE Sling Stud Bipod Sling Mounting Bipod Swi — 15359b 500x500 sha=6f9cab003ced
-  + 40% off CVLIFE Enclosed Solar Red Dot Sight, 2 & — 28209b 500x500 sha=9449e4a6674c
-  + Sig Sauer P385-CARRY 9mm 4" Barrel 21-Rounds OR  — 24279b 541x484 sha=75f0746cd791
-  + Primary Arms Classic Series Gen ii Mini Reflex R — 26527b 792x462 sha=2439f795fcf0
-  + Picatinny Rail Sling Mount for Two Point and Tra — 28085b 500x500 sha=d8f0e22ac799
-  + 50% off CVLIFE 6-9” Picatinny Bipod Adjustable S — 26997b 500x500 sha=403f90a28931
-  + 50% off EZshoot Shotgun Sling Adjustable with Co — 17659b 406x500 sha=5994b4526301
-  + 41% off CVLIFE Solar Multiple Reticle Red/Green  — 21319b 500x500 sha=c40d46b2d0e5
-  + Crimson Trace RAD Micro 3 MOA RMS Footprint Red  — 43510b 900x700 sha=91086ff3699e
-  + CCI Ammunition Blazer High Velocity Ammo Brass . — 28783b 506x294 sha=cbac3612c37f
+  + Heckler & Koch VP9A1 F Midnight Bronze 9mm 4.5"  — 262035b 754x576 sha=1e3e7657156e
+  + EOTech G33 STS 3x Magnifier, Switch-to-Side Moun — 479742b 1182x883 sha=c45569eb314e
+  + North American Arms Chuckwagon 22 Magnum 5rd 1-1 — 134426b 1000x747 sha=f02917f451c6
+  + G-Force Jawbone Hybrid .45 ACP 7" Barrel 26-Roun — 15915b 656x308 sha=5c43ff9e4dc1
+  + Radical Firearms RPR 5.56x45mm NATO 10.5" Barrel — 280280b 1500x547 sha=2bdbc3d92872
+  + Stainless Steel Magazine Speed Loader for 9mm &  — 15159b 500x499 sha=aebd1bc301d0
+  + Ruger RXM 9mm 4" 15rd Pistol, Magpul EHG, 2 Mags — 368645b 896x676 sha=3d70748ea3c9
+  + DPMS Panther Arms Kitty Kat AR-15 Multi Caliber  — 285612b 1238x619 sha=d5496185a47f
+  + Aero Precision EPC-9 Threaded Upper Receiver w/  — 43227b 1500x1000 sha=5e9391bd21e0
+  + BCA 7.5" .223 Wylde M4 Pistol 1:7 Parkerized M-L — 68481b 1000x666 sha=13d8fc1fdeea
+  + BCA 7.5" 5.56 NATO M4 Pistol 1:7 Parkerized M-LO — 77395b 1000x666 sha=12624e015dff
+  + Ballistic Advantage 16" .308 Tactical Government — 20448b 1000x853 sha=41c8e4080e11
+  + Cryptic Coatings 9mm Bolt Carrier Group - Mystic — 230909b 1337x536 sha=deef8d6bdebb
+  + Cryptic Coatings 9mm Bolt Carrier group - Mystic — 266804b 1500x900 sha=27ee87a3b71a
+  + Dead Air Wolfman 9mm Modular Suppressor for 1/2- — 32148b 1350x900 sha=4ee8f2b56652
+  + Faxon Firearms AR-10 13.9" Big Gunner .308 WIN M — 71166b 1000x666 sha=10462d6e837a
+  + Timber Creek M-Lok 9 Slot Picatinny Rail, Red -  — 30636b 365x228 sha=b01d67923f28
+  + Roni Micro Roni Gen 4X Pistol Conversion Kit for — 81076b 622x353 sha=e1d5c428cf3b
+  + Toni System Sight With Fiber Optic 1.5 mm for Ki — 73605b 536x384 sha=27c25f4d1b6e
+  + QD Picatinny Rail Sling Mount MG-01QD (Red) - $8 — 16480b 500x500 sha=d8e8f6bfed5c
+  + Melt Proof Suppressor Cover 8" Burn Proof & Heat — 85035b 1226x710 sha=9da16887084a
+  + Bundle Deal - Black Vertx Urban Ghost Sling Bag  — 223613b 872x669 sha=c54b961b6bc9
+  + Midwest Industries Sig Sauer MPX M-LOK Handguard — 20477b 680x370 sha=5133dabbfc3e
+  + Sonicore Rekkr DT 5.56 NATO 7.60" Length Direct  — 750799b 1468x800 sha=80de3afddbf3
+  + Hornady - Frontier - 223 Rem - 55 Grain - FMJ -  — 175273b 685x481 sha=5c6a0899223e
+  ... 25/64  ok=25 fail=0
+  + Kel-Tec SUB2000 Defender 9mm 16.1" 15rd Glock-Ty — 50228b 538x261 sha=1f8f6c3d129d
+  + Kel-Tec KP50 Defender 5.7x28mm 9.6" 100rd Pistol — 242268b 1395x481 sha=431cf24b0b95
+  + Glock 43X Kavorka 9mm 3.4" 15rd FS Pistol, 2 Mag — 171609b 690x556 sha=8a29d1220761
+  + Heckler & Koch G36 22 LR 10.25" barrel 20RD Pist — 109078b 686x405 sha=4d6368046a2b
+  + Savage Arms Mark II Series Magazine 22 LR, 17 Ma — 17567b 659x510 sha=b3125e22321c
+  + Stealth Arms 1911 Platypus, 9mm, 4.25" Threaded  — 108144b 559x393 sha=b7c5740ca408
+  + PTR 9SDM-B-MP 9mm 6" 30rd SBR, Magpul Edition, C — 292818b 1400x564 sha=820a2088a3b7
+  + Ruger 10/22 250th Anniversary Edition .22 LR 18. — 169122b 1500x315 sha=46e3bec03f9e
+  + Panzer Arms Ar12 G5 Tactical 12 Gauge 18.5" 5rd  — 266991b 1500x438 sha=f393ebed4226
+  + Colt Python 2 5" 357 Magnum / 38 Special 6rd Rev — 127707b 738x513 sha=115cf9e68749
+  + Remington 1911 7-Rd .45 ACP Factory Magazine - B — 138473b 608x884 sha=e666b3c97055
+  + Quality European 17-Rd 9mm Window Magazine For G — 238303b 790x870 sha=cdbcc0d88eec
+  + Stoeger P3000 Feedom Series Defense 12 Gauge 3"  — 66588b 1100x275 sha=c6c9d2fc9af4
+  + Howa M1500 HS Precision 6.5 Creedmoor 22" 4rd Bo — 41212b 710x188 sha=03850051b66d
+  + Radical Firearms Glow-15 Rifle 5.56 NATO 16" 30+ — 21417b 786x471 sha=59ba3152ff89
+  + 50 BMG Ammo - Because Power Prevails — 29700b 574x307 sha=238bf693e296
+  + Sig Sauer P938 9mm 3" 6/7 Rd Pistol, 2-Tone, Ros — 17919b 534x413 sha=000517eb8e03
+  + Winchester Small Pistol Primers, 1-1/2, Qty: 100 — 145264b 784x522 sha=96a5b2d69e80
   x FosTech Outdoors Origin-12 Magazine 12 GA 10-Rou — image not downloadable
-  + Radical Firearms SOCOM Flat Dark Earth 5.56 NATO — 14612b 800x187 sha=ae411ae9e499
-  + US PeaceKeeper P30042 RAT Case Black 600D Polyes — 23883b 800x428 sha=c58584847854
-  + Bear & Son 61135 Fixed Blade Knife 3.625" Drop P — 16849b 572x510 sha=84efe644e6ff
-  + Partisan Triggers LAT AR-15 3 Position Drop In F — 21061b 510x478 sha=426c734298a7
-  + Partisan Triggers LAT AR-15 3 Position Drop In F — 28054b 629x589 sha=0c94b27f1583
-  ... 25/59  ok=24 fail=1
-  + Pyramex Venture Gear Clandestine Electronic Hear — 52115b 460x611 sha=9ed0f313d4ec
   x Burris FastFire E 3.5 MOA Red Dot Sight - $131.7 — image not downloadable
-  + Springfield Armory Hellion .223rem/5.56nato 18in — 24469b 574x578 sha=76862f72924e
-  + NBS AR-15 Minimalist Billet Upper Receiver - $39 — 144199b 1000x666 sha=b602660dfd2e
-  + Savage Axis 2, 400 Legend, 20-Inch, 4+1, OD Gree — 12875b 879x217 sha=23ebbc37dce0
-  + Taurus 22 TUC, .22lr, 3.1" Threaded Barrel, 1- 9 — 288610b 861x680 sha=9e9e8c10ec10
-  + Taurus GX4 Strike Bravo 9mm. 3.7" Barrel (2) 15r — 322327b 1500x589 sha=6ec3f82b9690
-  + Smith & Wesson Bodyguard 2.0, RMSC Optic Ready,  — 27675b 552x490 sha=edf978ced75a
-  + Smith & Wesson Bodyguard 2.0, RMSC Optic Ready,  — 31087b 601x477 sha=24ff085c23e3
   x Ruger 19100 PC Carbine 9mm Luger 16.12" 17+1 Bla — image not downloadable
-  + Aero Precision EPC-9 Threaded Upper Receiver w/  — 15584b 711x316 sha=33aebf2109a7
   x Witt Machine .223 Canooter Valve Suppressor 1/2x — image not downloadable
   x Stoeger Double Defense Side-By-Side 12 GA 20" Po — image not downloadable
   x Meprolight Self-Illuminated 3-Dot Sig 9mm/357SIG — unreachable after retries
@@ -55,12 +65,7 @@
   x Smith & Wesson Freelancer 8in High Carbon S.S. P — image not downloadable
   x Irregular Design Group Hesychia Sixk 5.56/6ARC S — image not downloadable
   x Volquartsen 10/22 HP Action Kit Plus for Ruger 1 — image not downloadable
-  x ProMag Steel Magazine For CZ-75 .40 S&W Blued 11 — image not downloadable
-  x Winchester Model 70 Featherweight .270 WSM 24" b — image not downloadable
-  x Tactical Solutions Pac-Lite Gray .22LR 6" Barrel — image not downloadable
-  x Smith & Wesson M&P 5.7x28mm 5" Threaded Barrel 2 — image not downloadable
-  x Savage Arms Rascal 22 LR 16.1" 1 Rd Youth Bolt A — image not downloadable
 
-fixed 33, failed 26  (55% success)
-distinct images: 33 across 33 deals
+fixed 43, failed 21  (67% success)
+distinct images: 43 across 43 deals
 PASS — no image shared between products
