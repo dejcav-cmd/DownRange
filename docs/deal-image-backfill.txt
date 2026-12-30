@@ -1,49 +1,57 @@
-600 scanned, 64 need a real image, 5 coupon posts skipped
+600 scanned, 70 need a real image, 4 coupon posts skipped
 
-  + Heckler & Koch VP9A1 F Midnight Bronze 9mm 4.5"  — 262035b 754x576 sha=1e3e7657156e
-  + EOTech G33 STS 3x Magnifier, Switch-to-Side Moun — 479742b 1182x883 sha=c45569eb314e
-  + North American Arms Chuckwagon 22 Magnum 5rd 1-1 — 134426b 1000x747 sha=f02917f451c6
-  + G-Force Jawbone Hybrid .45 ACP 7" Barrel 26-Roun — 15915b 656x308 sha=5c43ff9e4dc1
-  + Radical Firearms RPR 5.56x45mm NATO 10.5" Barrel — 280280b 1500x547 sha=2bdbc3d92872
-  + Stainless Steel Magazine Speed Loader for 9mm &  — 15159b 500x499 sha=aebd1bc301d0
-  + Ruger RXM 9mm 4" 15rd Pistol, Magpul EHG, 2 Mags — 368645b 896x676 sha=3d70748ea3c9
-  + DPMS Panther Arms Kitty Kat AR-15 Multi Caliber  — 285612b 1238x619 sha=d5496185a47f
-  + Aero Precision EPC-9 Threaded Upper Receiver w/  — 43227b 1500x1000 sha=5e9391bd21e0
-  + BCA 7.5" .223 Wylde M4 Pistol 1:7 Parkerized M-L — 68481b 1000x666 sha=13d8fc1fdeea
-  + BCA 7.5" 5.56 NATO M4 Pistol 1:7 Parkerized M-LO — 77395b 1000x666 sha=12624e015dff
-  + Ballistic Advantage 16" .308 Tactical Government — 20448b 1000x853 sha=41c8e4080e11
-  + Cryptic Coatings 9mm Bolt Carrier Group - Mystic — 230909b 1337x536 sha=deef8d6bdebb
-  + Cryptic Coatings 9mm Bolt Carrier group - Mystic — 266804b 1500x900 sha=27ee87a3b71a
-  + Dead Air Wolfman 9mm Modular Suppressor for 1/2- — 32148b 1350x900 sha=4ee8f2b56652
-  + Faxon Firearms AR-10 13.9" Big Gunner .308 WIN M — 71166b 1000x666 sha=10462d6e837a
-  + Timber Creek M-Lok 9 Slot Picatinny Rail, Red -  — 30636b 365x228 sha=b01d67923f28
-  + Roni Micro Roni Gen 4X Pistol Conversion Kit for — 81076b 622x353 sha=e1d5c428cf3b
-  + Toni System Sight With Fiber Optic 1.5 mm for Ki — 73605b 536x384 sha=27c25f4d1b6e
-  + QD Picatinny Rail Sling Mount MG-01QD (Red) - $8 — 16480b 500x500 sha=d8e8f6bfed5c
-  + Melt Proof Suppressor Cover 8" Burn Proof & Heat — 85035b 1226x710 sha=9da16887084a
-  + Bundle Deal - Black Vertx Urban Ghost Sling Bag  — 223613b 872x669 sha=c54b961b6bc9
-  + Midwest Industries Sig Sauer MPX M-LOK Handguard — 20477b 680x370 sha=5133dabbfc3e
-  + Sonicore Rekkr DT 5.56 NATO 7.60" Length Direct  — 750799b 1468x800 sha=80de3afddbf3
-  + Hornady - Frontier - 223 Rem - 55 Grain - FMJ -  — 175273b 685x481 sha=5c6a0899223e
-  ... 25/64  ok=25 fail=0
-  + Kel-Tec SUB2000 Defender 9mm 16.1" 15rd Glock-Ty — 50228b 538x261 sha=1f8f6c3d129d
-  + Kel-Tec KP50 Defender 5.7x28mm 9.6" 100rd Pistol — 242268b 1395x481 sha=431cf24b0b95
-  + Glock 43X Kavorka 9mm 3.4" 15rd FS Pistol, 2 Mag — 171609b 690x556 sha=8a29d1220761
-  + Heckler & Koch G36 22 LR 10.25" barrel 20RD Pist — 109078b 686x405 sha=4d6368046a2b
-  + Savage Arms Mark II Series Magazine 22 LR, 17 Ma — 17567b 659x510 sha=b3125e22321c
-  + Stealth Arms 1911 Platypus, 9mm, 4.25" Threaded  — 108144b 559x393 sha=b7c5740ca408
-  + PTR 9SDM-B-MP 9mm 6" 30rd SBR, Magpul Edition, C — 292818b 1400x564 sha=820a2088a3b7
-  + Ruger 10/22 250th Anniversary Edition .22 LR 18. — 169122b 1500x315 sha=46e3bec03f9e
-  + Panzer Arms Ar12 G5 Tactical 12 Gauge 18.5" 5rd  — 266991b 1500x438 sha=f393ebed4226
-  + Colt Python 2 5" 357 Magnum / 38 Special 6rd Rev — 127707b 738x513 sha=115cf9e68749
-  + Remington 1911 7-Rd .45 ACP Factory Magazine - B — 138473b 608x884 sha=e666b3c97055
-  + Quality European 17-Rd 9mm Window Magazine For G — 238303b 790x870 sha=cdbcc0d88eec
-  + Stoeger P3000 Feedom Series Defense 12 Gauge 3"  — 66588b 1100x275 sha=c6c9d2fc9af4
-  + Howa M1500 HS Precision 6.5 Creedmoor 22" 4rd Bo — 41212b 710x188 sha=03850051b66d
-  + Radical Firearms Glow-15 Rifle 5.56 NATO 16" 30+ — 21417b 786x471 sha=59ba3152ff89
-  + 50 BMG Ammo - Because Power Prevails — 29700b 574x307 sha=238bf693e296
-  + Sig Sauer P938 9mm 3" 6/7 Rd Pistol, 2-Tone, Ros — 17919b 534x413 sha=000517eb8e03
-  + Winchester Small Pistol Primers, 1-1/2, Qty: 100 — 145264b 784x522 sha=96a5b2d69e80
+  + TX22 BOGO FRT - $38 — 70541b 1026x1061 sha=913fde52a363
+  + Aim Sports 6-Position Collapsible Stock Mil-Spec — 27539b 723x510 sha=832aadbe619d
+  + Pro Mag AR-15 SMG Type 9mm 32 Round Magazine - $ — 16584b 600x398 sha=d915bce6b7ef
+  + Chiappa Rhino 40SAR 4" .357 Magnum Single Action — 22004b 600x376 sha=ef6be39fe1bb
+  + Pietta 1858 Buffalo Texas Black Powder Revolver  — 12281b 667x203 sha=77d8c3d906a2
+  + Derraco - PCPS Precision Micrometer Primer Seate — 82155b 1080x1080 sha=fb33ee963983
+  + FN Herstal DFNS 5.7x28mm 30-Gr. JHP 500 Rnds - $ — 63287b 870x492 sha=58481674ab13
+  + Boonie Hat with Gloves & Neck Gaiter, Men Women  — 29281b 400x500 sha=6305a191e998
+  + $5.99 Realtree Caps + Freebie on $30+ @ Field Su — 69075b 600x600 sha=37b67fb664bc
+  + FN SCAR 16S NRCH 5.56 16.2" 30 rnd MultiCam - $2 — 404970b 1485x503 sha=182ff02f6dbc
+  + Glock G34 G3 9mm 5.3" barrel 17 Rnds Black - $47 — 35712b 825x600 sha=b0eed35548bd
+  + Glock G17 Gen1 9mm 4.49" barrel 17 Rnds - $510.9 — 143710b 1500x1075 sha=e006de6a012a
+  + Glock 40 MOS Gen4 10mm 6.02" Barrel 15-Rounds Ad — 33183b 800x569 sha=a2fbf4a30054
+  + Glock G49 9mm 4.5" barrel 15rd Black - $599.99 — 161648b 1500x969 sha=93395733a6d2
+  + Glock 17L 9mm 6" 17rd Semi-Auto Pistol, Adjustab — 101685b 540x353 sha=6044e75d4c7c
+  + Taurus G3 T.O.R.O. 9mm 4" 17rd Optics Ready - $2 — 85007b 1027x800 sha=5935882f9639
+  + Kel-tec KS7 - $381.99 w/Free shipping — 55295b 1350x700 sha=3404e7164e8d
+  + Tisas 1911 Carry DS 9mm 4.25" Barrel 17-Rounds O — 29091b 691x530 sha=b4c0a658a3d2
+  + 36% off EZshoot 800 Lumens Pistol Light Laser Co — 21539b 500x500 sha=d162d75ef099
+  + 35% off MidTen Rechargeable Bore Sight Laser Kit — 69135b 679x617 sha=834ac964ca6f
+  + 22% off CVLIFE BearMight Multi-Reticle Enclosed  — 14244b 500x500 sha=d42db834f5ef
+  + 41% off CVLIFE Solar Enclosed Red/Green Dot Sigh — 230855b 1500x1500 sha=ec0fae19c244
+  + 30% off CVLIFE Sight Pusher Tool for Glock Squar — 29212b 500x500 sha=52d5b295ca62
+  + 50% off EZshoot Scope Level Scope Bubble Level A — 22001b 459x500 sha=35b13336f7e1
+  + 50% off CVLIFE Bipod for M-Rail 30% Carbon Fiber — 20203b 500x500 sha=1ddfd95361cf
+  ... 25/70  ok=25 fail=0
+  + CVLIFE Solar 0.26" Thin Deck Multi-Reticle Green — 21215b 500x500 sha=be1758c67f82
+  + Sig Sauer ROMEO8T 1X38MM CERTIFIED REFURBISHED B — 33317b 574x659 sha=09ddde5aee7d
+  + Glock 19 Gen5 9mm 4" 15rd Pistol, Dark Earth - $ — 89904b 483x344 sha=4773d03fe669
+  + Luth-AR MBA-5 Carbine Buttstock - Black - $39.95 — 20531b 608x405 sha=680cef365797
+  + AR9 Bolt Carrier Group - Forced Reset Device - M — 14094b 500x500 sha=2603744bae18
+  + Griffin Armament RECCE 7AM .30 Cal/7.62mm Suppre — 71475b 1354x345 sha=dc9e4c3ccd35
+  + Sig Sauer P365 Fuse 9mm 4.3" Nitron 21-Rds - $63 — 41050b 915x634 sha=c1d9dd3e241b
+  + OSight S Enclosed Pistol Red Dot Sight with Magn — 358554b 1500x1000 sha=597c22296fa0
+  + Dirty Bird .750 Low Profile Steel Gas Block - Bl — 26190b 912x635 sha=eeeeb88d8f85
+  + Kaiser Steel Case 7.62x39 123gr FMJ Ammo - Box o — 63420b 1100x734 sha=ad8799ab8328
+  + CMMG Banshee MKGs 9mm 5" 33-Rds Semi-Auto AR-15  — 64798b 1350x732 sha=52db3419d220
+  + HK CC9 9mm 3.32" 10Rd Optics Ready Midnight Bron — 17207b 605x398 sha=7b630e04b719
+  + Holosun HE507COMP-GR Green Dot Aluminum 1 MOA Cl — 46334b 1114x796 sha=4ee02a9026ae
+  + Geissele Super Duty MOD1 5.56 NATO 14.5" 1:7" CH — 32583b 1175x276 sha=9613a8089d68
+  + 16" Billet Slick Side 5.56 Parkerized Mid-Length — 64912b 1500x1000 sha=4987c3cd609b
+  + Otter Creek Labs Titanium 22 .22 LR 1/2x28 - $44 — 15397b 770x629 sha=a691997d1f9f
+  + Smith & Wesson M&P15-22 22 LR 7" 23-Rds AR-Pisto — 58826b 1350x633 sha=a4a2c600dc49
+  + HUXWRX Flow 9K Ti Suppressor, 9MM, Titanium Cons — 21510b 796x638 sha=2e31288993f5
+  + Colt Python 357 Mag 8" 6rd Revolver, Blued - $99 — 44513b 1200x613 sha=af4a5d9d5f8d
+  + Heritage Rough Rider .22 LR 6rd 6.5" Single Acti — 43038b 1200x588 sha=4e14d28ce897
+  + ATI Alpha Maxx, 5.56mm, 7.5" Barrel, 1- 60rd Mag — 225265b 816x508 sha=25b672ea2c69
+  + Davidson-Defense-SK-14638-SOPMOD-Style-Collapsib — 28108b 1000x1000 sha=0ff7a67a7baa
+  + Hexmag Series 2 Shorty Magazine - .223/5.56 - 20 — 67526b 534x800 sha=121963284724
+  + Magpul MAG576-BLK PMAG D-60 5.56x45mm NATO AR-15 — 60649b 612x1000 sha=891fc2eabc46
+  + TROY 9MM 115GR FMJ Ammo, 50rds - $11.99 — 557528b 1000x773 sha=38e50e5572f4
+  ... 50/70  ok=50 fail=0
   x FosTech Outdoors Origin-12 Magazine 12 GA 10-Rou — image not downloadable
   x Burris FastFire E 3.5 MOA Red Dot Sight - $131.7 — image not downloadable
   x Ruger 19100 PC Carbine 9mm Luger 16.12" 17+1 Bla — image not downloadable
@@ -64,8 +72,7 @@
   x UTG 9mm 33 Round Magazine For Glock Handguns - $ — rejected: extreme portrait (173x708)
   x Smith & Wesson Freelancer 8in High Carbon S.S. P — image not downloadable
   x Irregular Design Group Hesychia Sixk 5.56/6ARC S — image not downloadable
-  x Volquartsen 10/22 HP Action Kit Plus for Ruger 1 — image not downloadable
 
-fixed 43, failed 21  (67% success)
-distinct images: 43 across 43 deals
+fixed 50, failed 20  (71% success)
+distinct images: 50 across 50 deals
 PASS — no image shared between products
