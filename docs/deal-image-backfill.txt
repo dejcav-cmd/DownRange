@@ -1,44 +1,56 @@
-600 scanned, 58 need a real image, 4 coupon posts skipped
+600 scanned, 68 need a real image, 4 coupon posts skipped
 
-  + Canik METE SF Doomsday, 9mm, 4.19" Barrel, 15 RD — 91688b 483x342 sha=2ea7b468dbdb
-  + Springfield SA 35 9mm 4" Barrel 15 Round - $649. — 91887b 1280x925 sha=c4cf67edab67
-  + Trinity Force AR-15 Lower Vice Block - $5.95 — 26367b 1000x853 sha=5b3b0a22bfdf
-  + Ruger Mark IV 22/45 .22LR 10-Round Magazine - $2 — 20460b 700x700 sha=72868db14f24
+  + Night Stand with Gun Drawer & Invisible Lock, Be — 28288b 500x500 sha=4a3bfe6c4288
+  + Birchwood Casey Synthetic Gun Oil 6-Ounce Aeroso — 15361b 500x500 sha=5d3856aaafab
+  + Garmin fēnix 8 Pro, 47mm, Sapphire, Titanium, Gr — 53170b 639x672 sha=5474453c2c73
+  + MTech USA Fixed Blade Knife Partially Serrated L — 21797b 500x500 sha=8765e4dfda32
+  + Sparwod 1" /30 mm Scope Rings, Medium Profile Mo — 101887b 1500x942 sha=d1e6cfdd5b26
+  + Timney Competition Replacement Ruger 10/22 Singl — 27202b 559x394 sha=1e246877e61b
+  + Sig Sauer P320 Subcompact 9mm3.6 Inch Barrel (Go — 13324b 676x218 sha=f3282e8a6789
+  + CrogaGear Tactical Battle Belt with Quick Releas — 114587b 1500x777 sha=959d512bcc09
+  + DNT Optics HS225R Hydra-LRF 256x192 25mm Thermal — 12991b 500x173 sha=37cc7644a8e1
+  + Stealth Cam Spectre 4K Pro Dual-Core Cellular Tr — 26807b 500x500 sha=faf21d657b83
+  + YAKEDA Tactical Battle Belt-3 in 1 Rigger Heavy  — 27775b 679x341 sha=9c2b09229d8a
+  + Rosoz Sun Hats for Men Women Boonie Hat UPF 50+  — 17723b 500x346 sha=72dc36d29637
+  + MIMTAC Drastic AR-15 Drop-In Single Stage Trigge — 28168b 524x766 sha=e7e4db6ea122
+  + Vortex Venom Enclosed 3 MOA Green Dot Sight - $1 — 36182b 625x510 sha=1078a708128e
+  + Magnum Research Desert Eagle Mark XIX .50 AE 6"  — 23388b 681x393 sha=24144347c7b4
+  + Ruger-57 Pro 5.7x28mm 4.94" Barrel 20-Rounds Fib — 41876b 800x520 sha=18ff7200adf7
+  + Under Armour Fleece & Jackets 50% Off @ Field Su — 61318b 599x600 sha=727cec64eebb
+  + Ruger 10/22 Carbine Gator Engraved Wood Laminate — 13297b 764x140 sha=440e5be55222
+  + Panzer 12ga 1oz Slug 2 3/4" 5rd - $3.99 — 27179b 546x264 sha=bf9398162888
+  + Smith & Wwsson SDVE Polymer Action ENHANCEMENT T — 19458b 328x596 sha=4c6546efac19
+  + Browning BAR MK4 Hunter Mossy Oak Bottomlands .2 — 10242b 710x124 sha=6a6bf8eadfc8
+  + Omega Stock - Black - $19.95 — 68238b 1052x735 sha=6beee2e17ce2
+  + Ruger RXM 9mm Pistol Don Wick 4″ BBL O.R. 2-15 R — 36108b 746x480 sha=5234a9358ffd
+  + Ruger Security 9 Compact 9mm 3.42" Barrel 10-Rou — 31961b 511x646 sha=d7c35892164a
+  + Sig Sauer Elite V-Crown Nickel Plated Brass .40  — 55379b 551x481 sha=1f720ed29a01
+  ... 25/68  ok=25 fail=0
+  + ATI GSG-16 Carbine .22LR 16" 110 RND Rotary Mag  — 27964b 1042x344 sha=9aacc2858908
+  + Surefire SOCOM556-RC4 5.56 w/ QD Mount - $1472 — 13475b 656x291 sha=a2a9704f0a56
+  + Speer Ammo .357 Mag 125-Gr Gold Dot HP 20rd - $2 — 202136b 1500x1101 sha=cbdcde546162
+  + Henderson Precision GEN 4 ULTIMAX Powered Case T — 66491b 595x450 sha=d078fc9c7d51
+  + CZ Custom Shadow 2 ACCU 9mm 4.89" Barrel 17-Roun — 30442b 588x385 sha=6a56cc6b6183
+  + 50% off EZshoot Two Point Sling Shotgun Sling wi — 49179b 679x680 sha=602fb9d608da
+  + 34% off CVLIFE BearMight Solar Enclosed Red/Gree — 37128b 679x568 sha=95c97c044a9d
+  + 22% off CVLIFE WolfCloak Motion Awake 2 & 32 MOA — 20603b 500x500 sha=e5a4c95051d8
+  + 39% off EZshoot 2500 Lumens Ar Light Laser Combo — 20709b 500x500 sha=9514132f9e2e
+  + 25% off CVLIFE 4x32 Prism Hunting Rifle Scope Re — 24400b 500x500 sha=739d76b5cbea
+  + 40% off CVLIFE Shooting Rest X-Block Bench Rest  — 14881b 500x500 sha=da5a91684409
+  + 31% off CVLIFE Auto-Brightness Red/Green Dot for — 18276b 500x500 sha=b92132ac0a9e
+  + Griffin Armament Revolution 45 Modular 45 ACP Su — 58503b 1500x495 sha=b494c25369dc
+  x Huxwrx Ventum 556 5.56mm Flow-Through Suppressor — image not downloadable
+  + Federal American Eagle .45 ACP 230gr FMJ, AE45US — 95508b 800x588 sha=7ea4e6705852
+  + Factory Blem Magnum Research Desert Eagle Mark X — 94687b 1500x871 sha=06f76ac1c3a9
+  + Sig Sauer 9mm 365 M81 Metal Macro Comp 17rd - $8 — 35339b 629x527 sha=cb0c5761e1ff
+  + Federal Champion No. 205 Small Rifle Primers - 1 — 687317b 1000x702 sha=3494aaf6182a
+  + Canik Prime Radian Gray 9mm 3.8" Barrel 17-Rds O — 99869b 1087x824 sha=4efeb419d10b
+  + G-Force RPX9 Exodus Gray 9mm 4.02" Barrel 15-Rou — 100692b 994x715 sha=3db6d91b7ce2
+  + Geissele Super Dynamic Combat (SD-C) Trigger - $ — 19077b 500x500 sha=2d95c9da21fa
+  + Ruger SR1911 Lightweight 9mm 5" (2)9rd Semi Auto — 94073b 1396x856 sha=dcc55d10f837
+  + Beretta A400 Xcel Sporting 30" 12 Gauge 2Rd Semi — 174074b 1500x1125 sha=a189bb245e05
+  + Uncle Mike's 83011 Sidekick 3"-4" Barrel Vertica — 37272b 536x608 sha=a1bb37abaaaf
   x PTR CR200008 9R *CA Compliant 9mm Luger 10+1 (2) — image not downloadable
-  + Sig Sauer P365 Optic Ready "Guns & Roses" Mongoo — 66064b 664x557 sha=30ef10a5e0cf
-  + CCI Blazer Brass 9mm 115gr FMJ 115 fps 1000/ct C — 69396b 1000x1000 sha=ef9c39a9244a
-  + Moultrie EDGE 2 Cellular Trail Camera - $29.98 — 78676b 1500x1344 sha=4e47a001afc6
-  + Heritage Mfg RR22B4PG Rough Rider .22L.R.Revolve — 28069b 799x423 sha=2a019cdd700a
-  + MOSSBERG 500 Tactical "Just In Case" 12 Gauge 18 — 33645b 900x600 sha=e0c96e627792
-  + WINCHESTER SXP Waterfowl 12 Gauge 3" 28" 4rd Pum — 27082b 1467x226 sha=da3448f25cba
-  + CZ Shadow 2 Carry, 9mm, 4" Barrel, 4- 15rd Magaz — 64406b 911x436 sha=80ad12cfd051
-  + Retay 724 Patrol, 12 Gauge, 18.5" Barrel, 3" Cha — 16012b 884x230 sha=1a179ab9d00c
-  + CVA Cascade SR, .223 Rem, 16.5" Threaded Barrel, — 12471b 878x205 sha=3318e9d6958b
-  + Savage Axis 2, 350 Legend, 18-Inch, 4+1, OD Gree — 13380b 869x267 sha=ddff96c331e7
-  + Kimber Micro 9 250th Anniversary 9mm 7rd 3.15" D — 30877b 652x488 sha=9833b978c2c0
-  + Taurus Raging Hunter, .350 Legend, 10.5 in. Barr — 19045b 882x396 sha=dae5293c32b2
-  + Canik METE MC9LS, 9mm Luger, 3.64", 17+1, Optics — 87836b 960x807 sha=6e11a9cd2bb4
-  + Retay 724 Patrol Pistol Grip, 12 Gauge, 18.5" Ba — 15618b 867x298 sha=b45f7168521f
-  + Sig Sauer P320 XPro Carry 9mm Supr. Night Sight  — 48285b 815x725 sha=395fbf9cb82a
-  + Wilson Combat AR-15 Stripped Forged Lower Receiv — 30079b 1000x666 sha=5cea67166714
-  + Federal American Eagle .300 Blackout Ammo 150GR  — 23201b 386x386 sha=1667a4734047
-  + Frontier Cartridge 300 Blackout 208gr Subsonic F — 322651b 1000x666 sha=61345188f99e
-  + Geissele Super 42 Braided Wire AR-15 Carbine Buf — 26566b 680x510 sha=3f931594d4b3
-  + Precision Armament TiTrex 300Ti, .30 Cal, 6.20"  — 60003b 1236x759 sha=487cd13b2815
-  ... 25/58  ok=24 fail=1
-  + Ridgeback Defense Rhodie 6, 5.56/6MM, 5.50" Leng — 73540b 1280x837 sha=1e2f0011c529
-  + Glock 22 Gen 5 MOS 40 S&W 4.49" 15rd Black - $65 — 98299b 531x450 sha=81e47578d88a
-  + Panzer Arms Jaeger Tactical, Over/Under Shotgun, — 12685b 680x244 sha=09b0c8b8b881
-  + PSA Sabre-15 Forged 8.5" .300 Blackout 1:5 Pisto — 34071b 1000x500 sha=6684e4566292
-  + Panzer ARP9 6.5" Coyote Tan 9mm Pistol & Panzer  — 27124b 571x678 sha=b5a6c60f3add
-  + Used Mossberg 930 Tactical SPX 12 Ga Semi Auto F — 15753b 1000x236 sha=e475f7607a65
-  + Beretta Ultraleggero 12 Ga Over/Under 28" Barrel — 125119b 1195x768 sha=a877f96916e4
-  + Colt Gustave Young 1911 45 ACP Series 70 Governm — 54260b 979x664 sha=7d01d55b9906
-  + Magnum Research Desert Eagle 50 AE Trump MAGA Fi — 139748b 531x336 sha=ba090160b7f3
-  + Pro-Shot R25/6.5KIT Classic Box Kit Rifle .25 Ca — 35635b 328x758 sha=2bbffd672974
-  + Smith & Wesson Limited Edition 2 Piece Folding K — 19127b 491x510 sha=6cf5f4328dfc
-  + Heckler & Koch P8A1 9mm Luger 4.25" Barrel, 15rd — 14596b 380x258 sha=3dad6835c8b7
-  + Hornady Subsonic 300 AAC BlackoutWhisper/ 7.62x3 — 20744b 386x386 sha=911091c93848
   x FosTech Outdoors Origin-12 Magazine 12 GA 10-Rou — image not downloadable
   x Burris FastFire E 3.5 MOA Red Dot Sight - $131.7 — image not downloadable
   x Ruger 19100 PC Carbine 9mm Luger 16.12" 17+1 Bla — image not downloadable
@@ -57,9 +69,7 @@
   x Henry Repeating Arms Varmint Express Large Loop  — image not downloadable
   x 6.5 Grendel 16" Black Nitride M4 Barrel 1:8 Twis — image not downloadable
   x UTG 9mm 33 Round Magazine For Glock Handguns - $ — rejected: extreme portrait (173x708)
-  x Smith & Wesson Freelancer 8in High Carbon S.S. P — image not downloadable
-  x Irregular Design Group Hesychia Sixk 5.56/6ARC S — image not downloadable
 
-fixed 37, failed 21  (63% success)
-distinct images: 37 across 37 deals
+fixed 48, failed 20  (70% success)
+distinct images: 48 across 48 deals
 PASS — no image shared between products
