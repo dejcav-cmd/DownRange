@@ -1,61 +1,87 @@
-600 scanned, 73 need a real image, 3 coupon posts skipped
+600 scanned, 97 need a real image, 3 coupon posts skipped
 
-  + Truglo TFX Handgun Sight Durable Shock-Resistant — 18647b 500x500 sha=d6b0aa5ef5a7
-  + Eberlestock Fade Flex - Concealed Carry Waist Ba — 20266b 500x500 sha=53f637feb3fa
-  + Safariland 6360 Duty Holster, Fits Glock 20/21,  — 20558b 423x500 sha=3a25da3de2cd
-  + Hornady Frontier XM193 5.56 NATO 55 Grain FMJ Am — 469229b 1000x1000 sha=0ed331ec222a
-  + Triberion Paracord Rope 750 lb - 1000ft / 500ft  — 43211b 500x500 sha=e66266983a83
-  + Magpul DAKA Window Pouch Gear Bag, Flat Dark Ear — 13046b 500x500 sha=4542768491c1
-  + North American Arms Black Widow Stainless .22 LR — 26934b 800x494 sha=507b329b63ba
-  + TacFire AR-15 Blowback 9mm 1:10 4150 Chrome Moly — 11553b 485x477 sha=999b81fb3366
-  + Smith & Wesson/Battenfeld Smith and Wesson SWAT  — 22556b 793x160 sha=9bc2325f1080
-  + 10.5 Inch Under Cabinet Lighting, 6 Color Temps  — 27378b 373x500 sha=a8204ba7eec8
-  + Dirty Bird Enhanced NOLO AR-15 Complete Lower Re — 18219b 643x431 sha=2b08c0089c36
-  + Kimber Rampart 9mm 5" barrel 9 Rnds Olive Drab - — 26810b 680x403 sha=69c7ff0aa57a
-  + Daniel Defense DDM4 Complete Lower Receiver Grou — 29087b 818x410 sha=0d1e0b7b0464
-  + Browning Ridgeline Flashlight AAA Batteries Bron — 27852b 681x339 sha=5a42f63f2754
-  + Trijicon RCR Enclosed Red Dot Sight 3.25 MOA Dot — 532264b 1500x1017 sha=fbb2bbe92dfb
-  + Daniel Defense DDM4 V7k, 5.56mm, 10.3" Barrel, S — 20247b 892x330 sha=ae2dd9273cd8
-  + Swiss Schmidt Rubin Model 1889 Rifle, Antique, 7 — 88394b 1000x187 sha=6e49009703a0
-  + Shield Sights Mini Compact RMSc Reflex Red Dot S — 93277b 576x386 sha=cafafd84860b
-  + Stevens 320 Security 20 Gauge 18.5" 5rd Pump Sho — 45614b 680x258 sha=82057056bf43
-  + Vortex Venom Enclosed Red Dot Sight - 6 MOA - $1 — 352274b 1000x666 sha=4ea2858b4fa8
-  + G-Force RPX9 Exo Tactical Nickel / Black 9mm 4.0 — 270951b 1005x657 sha=8a0ce2731768
-  + Crimson Trace RAD MAX / CTS-1400 Picatinny Full  — 106536b 710x481 sha=63cc5b5cdd62
-  + New Year's Eve: The Full Drop @ Field Supply — 61719b 600x600 sha=c034d0a5c9e7
+  + Browning X-Bolt 2 Hunter Composite 7mm PRC 24" 3 — 22134b 1500x227 sha=150d4adf7e6d
+  + Beretta 92X Performance 9mm 4.9" Barrel 15-Rds D — 763674b 1500x939 sha=1520cac2fadf
+  + S&W Shield Plus 30 Super Carry 3.1" 16rd w/Safet — 69664b 1000x816 sha=f653f86b35b3
+  + G-Force Jawbone Battle Field Green 9mm 5" Barrel — 30938b 800x457 sha=734255571ca2
+  + Walther PPQ M2 Black .45 ACP 4.25" 12-Rd Adjusta — 20406b 500x398 sha=1edaf60d0f7b
+  + Derya TM22 .22 LR 18" Barrel 10-Rounds - $99.99 — 11388b 800x217 sha=c7b2a8004d22
+  + Backorder - Vortex Defender-CCW Enclosed Solar M — 99439b 978x578 sha=601496f7f5dd
+  + Trijicon 2500003 SRO31x 5 MOA Dot Red CR2032 Lit — 24728b 620x425 sha=66551ca979c0
+  + Trijicon RMR Type 2 Adjustable LED 3.25 MOA Red  — 33603b 763x514 sha=399db4c7773a
+  + Glock 19 Gen 5 MOS 9mm 4.02" Barrel 10-Rds w/ Ai — 33804b 661x539 sha=26173b0d7663
+  + Ruger American Rifle Stainless .22 LR 22" Barrel — 11721b 785x238 sha=64d0bd1d8fdb
+  + PSA 16" Mid-Length 5.56 NATO 30-Rds 1/7 Phosphat — 26950b 1000x500 sha=a861589e3841
+  + Burris AR-P.E.P.R. 30mm 1.6" AR Scope Mount, Mat — 126157b 1500x969 sha=7b06cb74432a
+  + Dirty Bird AR-15 True Mil-Spec Carbine Receiver  — 333694b 1000x670 sha=3f27a92937c5
+  + Mossberg 590M Breacher Pro 12 Gauge 11.5" 10rd P — 161298b 1020x321 sha=047b01b0bb2c
+  + Duramag Speed AR-15 .223, 5.56mm, .300 Blk 30rd  — 79112b 1200x782 sha=a113b57ceef1
+  + Centurion A4, Semi-Automatic Piston Driven Shotg — 18111b 1000x317 sha=e56249d988a9
+  + Altor Corp Single Shot .380 ACP Pistol 2.9" Barr — 18871b 702x398 sha=280862402144
+  + Panzer Arms BPA12 Semi Auto, Bullpup AUG Style 1 — 138081b 1000x398 sha=514a208b07bb
+  + Camillus Cuda Mini Folding Drop Point Knife, Coy — 42109b 1000x1000 sha=5f4691dbd1c2
+  + Camillus Keto Folding Drop Point Knife, Black -  — 42050b 1000x1000 sha=ea7672d603b3
+  + Gforce Arms GFP3 12 Ga 28" Pump Shotgun Two Barr — 13382b 754x273 sha=f65461ac1fcc
+  + Springfield Echelon 4.5F Comp 9mm 4.5" Barrel (3 — 101098b 1280x1000 sha=247034882ce5
+  + Vortex Venom 3-15x44 FFP 34mm Rifle Scope - EBR- — 45711b 1500x460 sha=f571080417da
+  x Smith & Wesson SW22 Victory Target PC 22LR 6" 10 — image not downloadable
+  + CNC Firearms Colt Python 357 Mag Revolver 4.25"  — 18996b 450x267 sha=4373b276908f
+  + Jaguar CA Shorty 762 Suppressor - $899 — 13629b 542x321 sha=3551e46819e4
+  + Retay Ra22 22lr 25 + 1 Capacity, 8 " Barrel Coll — 23393b 570x570 sha=b5325af45172
+  + PTR Industries PTR-9CT Braced 9mm 8.86" Cold Ham — 53699b 1086x571 sha=f980b4807228
+  + Beretta APX A1 Compact 9mm 3.7" Barrel 10-Rounds — 332625b 1000x675 sha=d91af2a11d06
+  + CCI 22LR 40gr LRN Quiet-22 50/Box - $6.99 — 105643b 1350x900 sha=a80e4b1fcd3b
+  + Vortex Venom 1-6-24 SFP 30mm AR-BDC3 LPVO w/ Spo — 99612b 543x284 sha=09ceba7a4ad9
+  + Outdoor Edge SlideWinder Utility Knife Multitool — 47764b 818x458 sha=f96dd083dacf
+  + VEVOR 6L Sonic Cleaner with Heater Timer & Baske — 736468b 1500x917 sha=2d54f251608d
+  + Federal Syntech 9mm Luger Ammo 124gr TSJFN 50 Ro — 568297b 1136x760 sha=1a5e6fc136bc
+  + Matador Arms MAT-9 Blowback AR Upper Receiver Ni — 17182b 678x255 sha=d8a9d7e13ec2
+  + Nosler Match Grade 9mm 115 Gr JHP Ammo, Brass, 5 — 26040b 880x660 sha=347a574f8aa3
+  + Faxon Firearms 308/6.5 Creedmoor Gen 2 Bolt Carr — 25273b 1000x666 sha=b7bc28219806
+  + Charles Daly 1911 Superior Grade 45 ACP 5" 8rd O — 17862b 500x345 sha=4a80c871d8ef
+  + FMK Firearms AR1 Extreme Black Multi Caliber AR- — 30470b 1000x513 sha=8db921438eec
+  + PSA AK-V 9mm MOE ALG With Soviet Arms 9.25" Boos — 30719b 1000x500 sha=81dd5415df35
+  + PSA 10.5" Pistol-Length 300AAC Blackout 1/8 Nitr — 22366b 1000x500 sha=df5ff3167e62
+  + PSA Classic AR-15 Complete Stealth Pistol Lower  — 34467b 1000x500 sha=31b6a501b0e1
+  + Kimber 2K11 Target 5" 9mm Optic Ready Pistol - B — 28920b 265x265 sha=b390cf7fe69d
+  + Colt Anaconda 8" .45 Colt 6rd Single Action Revo — 12366b 544x352 sha=a1232bf11ed6
+  + Mossberg MC2sc 9mm 3.4" 11&14-Rds Optic Ready Su — 88975b 1350x900 sha=51d7154b0101
+  + Glock G28 .380 ACP 3.43" barrel 10rd Black - $42 — 81557b 1024x659 sha=8cb493e26dd6
+  + Glock G17 MOS Gen5, Orca, 9mm, 4.49" Barrel, Bla — 47580b 894x677 sha=196fdeac0109
+  + CZ 75 SP-01 Tactical 50th Anniversary – 9mm FS 1 — 290648b 913x698 sha=8db1b9bed8ef
+  + Shield Sights Advanced Mini Sight Compact AMSc R — 225078b 678x508 sha=b886f1634a96
+  ... 50/97  ok=49 fail=1
+  + Mossberg SA-28 Turkey 28 Ga Semi Auto 22" Barrel — 134712b 1000x315 sha=291796f54dff
+  + Sig Sauer P365X 9mm X-Series OD Green Optics Rea — 69769b 953x811 sha=aa9972d6c207
+  + Moriarti MA-15 Airlight 11.5" AR-15 Pistol 5.56  — 37558b 1000x1000 sha=a9981e35d6a3
+  + Smith & Wesson 642 Pro Series 38 Spl - $569.0 — 10409b 400x250 sha=394b78dd98cd
+  + Pre-owned Smith & Wesson M&P2.0 9mm NTS Fiber Op — 95069b 888x730 sha=dbd9f77b713f
+  + Taurus Model 66 357 Magnum Revolver - $439.0 — 11113b 522x329 sha=2813d140018e
+  + Armscor Rock Island Armory 9mm FS Tactical 1911  — 104410b 532x381 sha=35a1684c525d
+  + Magnum Research Desert Eagle Mark XIX 50 AE 6 Po — 11989b 493x396 sha=1b0d978cbeef
+  + Thompson 1927A-1 Commando Carbine 45ACP 16.50″,  — 35159b 1500x571 sha=32f9ec9732ee
+  + YAKEDA Quick Release Tactical Laser-Cutting Vest — 31322b 500x500 sha=ec7ea818f907
+  + Klarny Outdoors Blaze Orange Deer Hunting Vest w — 63555b 500x500 sha=75d68f42f34d
+  + CCI Blazer Brass Clean-Fire Suppressor Handgun A — 68789b 800x800 sha=1ba6a818b020
+  x CZ 1012 G2 All-Terrain 12GA 28″ Semi Auto Shotgu — image not downloadable
+  + MYDAYS Tactical Roll Up Padded Shooting Mat,Non- — 31530b 500x500 sha=b85a1ed7f306
+  + Maxim Defense DS-M 5.56 NATO Silencer - $845.27  — 139873b 1302x576 sha=a2d0c7415b12
+  + Rock Island M1911-A1 Tactical II 45 ACP 4.25" 8r — 896548b 1500x1092 sha=2a712e4e50d8
+  + Maxim Defense DS-M 7.62X39 Silencer - $845.27 +  — 139953b 1328x532 sha=9c05c03b297a
+  + Mec-Gar Sig Sauer P226 9mm 20-Round DPS Extended — 20881b 700x700 sha=679738596294
+  + DMA Inc. Tactical Bipod Foregrip BLACK - $16.99 — 25242b 600x599 sha=3980baf35876
+  + Magpul DT-PR Carbine Stock Mil-Spec Black - $51. — 296716b 1500x849 sha=660aa1610c89
+  + Mec-Gar 9mm 20-Round Anti-Friction Magazine for  — 32648b 700x700 sha=252ae7f524c1
+  + Mec-Gar 2011 / Prodigy 9mm 22-Round Anti-Frictio — 52493b 1500x1147 sha=635fd4d5e2e4
+  + ProMag FN SCAR 17S .308 / 7.62x51mm 20-Round Bla — 190230b 580x506 sha=5d69e2246172
+  + ProMag 5.7x28mm 30-Round Extended Magazine For R — 26379b 390x381 sha=efd22ab57947
+  + WOSPORTS Upgraded Night Vision Goggles, 4K Video — 39991b 500x500 sha=7a0c2f7160db
+  ... 75/97  ok=73 fail=2
   x Swiss Schmidt Rubin Model 1889 7.5x53.5mm 30.7"  — image not downloadable
-  + Spandau S2, Semi Auto, Inertia Driven, 12 Gauge, — 67347b 794x330 sha=c68bb6bc58df
-  ... 25/73  ok=24 fail=1
-  + Shield Sights RMS2 Reflex Mini Sight 2.0 Red Dot — 21879b 690x467 sha=4fb80b4742f4
-  + Halo Optics XLR 3000 Rangefinder - $95.08 + FREE — 67077b 680x510 sha=ab51dfb32d69
-  + 50% off CVLIFE Recoil Pad for Shotgun Shoulder P — 19435b 500x500 sha=23d585a78070
-  + 40% off MidTen Bore Sight Laser 9mm/223 5.56mm/3 — 23920b 679x436 sha=fc3bec735bd6
-  + 27% off CVLIFE EagleTalon 25mm Obj Solar Multi-R — 25510b 500x500 sha=839df0ef9e9d
-  + 37% off CVLIFE WildHawk Enclosed Multi-Reticle R — 18726b 500x500 sha=b65422060378
-  + 1 - $1 — 65657b 1087x934 sha=39513e7b0798
-  + 50% off CVLIFE CVLIFE Shotgun Sling with 15 Shel — 19895b 500x500 sha=6c2d160ed081
-  + Springfield Armory SA-35 Gray 9mm 4.7" Barrel 15 — 23934b 600x395 sha=cbb82af9a023
-  + Gerber StrongArm Fixed Blade Knife - $99 — 11388b 670x147 sha=f18ca110fbb0
-  + Rossi R95 Stainless/Grey Laminate .45-70 18" Bar — 12493b 656x147 sha=16c2255e6ebc
-  + Springfield Armory Kuna 9mm 6.2" Barrel 30-Round — 35446b 800x505 sha=1b430206fdcc
-  + Griffin Armament DUAL-LOK 7 Magpul FDE - $931.95 — 19893b 623x518 sha=d5efc6eaba0f
-  + Chiappa Firearms Rhino 60DS OD Green .357 Mag 6" — 21950b 600x327 sha=afdfad30f74d
-  + Springfield Armory 1911 DS Prodigy AOS Coyote Br — 28343b 600x461 sha=4a13d52e154a
   x One Horse 10.5" .300 BLK AR-15 Complete Upper Re — image not downloadable
   x BCA 16" 5.56 NATO M4 Midlength 1:7 Nitride M-LOK — rejected: too small (600x67)
   x BCA 6" 5.56 NATO Heavy Pistol 1:7 Parkerized M-L — rejected: too small (600x105)
   x BCA 10.5" .223 Wylde Stainless 1:7 Carbine M-LOK — rejected: too small (600x81)
-  + ST Suppressor LRS-1 (5.56) - $999.99 — 17258b 938x494 sha=cf6bfb5b66dc
-  + Vortex Venom Enclosed Red Dot Sight 3-MOA - $124 — 380715b 1000x666 sha=0c96e148ec5d
-  + Osight C Pistol Red Dot Sight - Circle Dot - Red — 39537b 735x588 sha=17602d1a077f
-  + NBS Extended Latch AR-15 Charging Handle - Singl — 25503b 1000x853 sha=0c372d25863a
-  + FALCON M1V2.0-650L Thermal Imaging Rifle Scope ( — 401905b 654x654 sha=4c7f5cdf6201
-  + GIRSAN WITNESS2311 SC9 XXX 9MM 3.4IN BARREL 16RD — 116595b 1500x1205 sha=0d0a289da616
-  ... 50/73  ok=45 fail=5
-  + Blackhawk Universal Swift 3-Point Single Black S — 193303b 1000x666 sha=7eafefa8e9c1
-  + BCM Asymmetric Mk2 AR-15 Charging Handle – Large — 151064b 1500x1000 sha=cdaf3aa3aff2
-  + Athlon Talos BTR 1-4X24 GEN2, Direct Dial Fixed  — 19111b 889x453 sha=f357ebdd150c
-  + Century VSKA White Distressed 7.62x39mm 16" Barr — 64526b 1500x443 sha=6f45158aded9
   x Dirty Bird Enhanced Billet Trigger Guard Kit - $ — image not downloadable
   x Savage Axis XP 7mm-08 Rem 4+1 22" Matte Black Ri — image not downloadable
   x Element Optics Visor Titan 5-25X56 FFP EHR-2D MO — image not downloadable
@@ -73,9 +99,7 @@
   x Warfighter Glock 33rd Polymer Stick Magazine - $ — rejected: too small (126x507)
   x Cold Steel Spontoon Hawk Tomahawk 1055 Carbon St — image not downloadable
   x HUXWRX FLOW 22 Ti Suppressor, Titanium, .22 Cali — image not downloadable
-  x Criterion Barrels 18" 6.5 Creedmoor Hybrid Nitri — rejected: too small (1248x103)
-  x ODIN Works .750 Low Profile Adjustable Gas Block — image not downloadable
 
-fixed 49, failed 24  (67% success)
-distinct images: 49 across 49 deals
+fixed 73, failed 24  (75% success)
+distinct images: 73 across 73 deals
 PASS — no image shared between products
